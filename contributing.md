@@ -1,5 +1,3 @@
-# Hi helper!
-
 Welcome! You must be here to make programming accessible to everyone in the world, regardless of language or ability. We're excited to have your help!
 
 This document is your guide for several types of contributions, including development, verification, localization, and more. We don't have documentation for every role yet, but we're working on it.

@@ -21,6 +21,8 @@ If all of those sound right to you, and you're still excited to contribute, let'
 
 ## editing
 
+First, make sure you find the corresponding GitHub issue for the locale, so we can have discussions there about it, and you can find others working on it. That issue won't close until the first draft of the locale is complete, so consider it a long lived place for discussion. (If there isn't an issue for the language you're working on, make one!)
+
 Until we manage to build some better web-based tools for localization, contributing localizations currently requires using the tools that software developers use to build Wordplay.
 This isn't ideal, so hopefully these instructions make it as easy as possible.
 

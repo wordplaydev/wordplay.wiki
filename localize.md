@@ -19,7 +19,7 @@ Let's start with some key principles and then we'll get into the technical detai
 
 If all of those sound right to you, and you're still excited to contribute, let's get started!
 
-## Editing
+## editing
 
 Until we manage to build some better web-based tools for localization, contributing localizations currently requires using the tools that software developers use to build Wordplay.
 This isn't ideal, so hopefully these instructions make it as easy as possible.
@@ -48,7 +48,7 @@ The recommended editing setup is as follows:
 
 Now, let's talk about how these files are structured!
 
-### Locale files
+### locale files
 
 The `[language].json` file mostly refers to text that appears in the Wordplay interface.
 If you (can) hover over any of the terms in this file, you may see some description of what the text should contain. If you don't, it means we're still working on writing those descriptions.
@@ -91,7 +91,7 @@ All strings in the locale file support a **template** syntax, which allows for a
     -   `"]]"`
     -   `"||"`
 
-### Tutorial files
+### tutorial files
 
 The `[language]-tutorial.json` file refers exclusively to the structure of the tutorial. There is no template for this, as tutorials will likely reflect the structure of the English tutorial, which is about 20,000 words of English. Therefore, it's best to copy and paste it or another translation and start from it. You could write an entirely different play, and for some languages and cultures, that might make sense! That said, the structure, content, and sequence of the play was carefully constructed to teach the Wordplay programming language, so it's best to think carefully about how to deviate from its structure.
 
@@ -114,7 +114,7 @@ Finally, a scenes `lines`: this is a list of one of three kinds of things:
     -   All remaining items are individual paragraphs that appear in a character's speech bubble. So if you want a new paragraph, add a separate string in the list. **Note**: all dialog is treated the same as `doc` fields in the locale, so you can format text in all the same ways, including rich text formatting, web links, concept links, and code examples.
 -   **Performance** Just like the performances in the `acts` and `scenes`. The key difference, however, is that these persist: whatever performance is included as a line will be shown until a new performance is reached in the play.
 
-### Rich text
+### rich text
 
 All `doc` fields in the locale (and all dialog) can use the following formatting syntax:
 
@@ -133,7 +133,7 @@ In the locale and tutorial files, you can also separate paragraphs by using an a
 
 Code that is alone in a paragraph shows its output. Code that is inline in a paragraph just shows the code. Create multiline code either by using `\n` in a string, or for better readability, as an array of strings, where each string is on a line: `["a: 'line one'", "b: a + 'line two'"]`.
 
-### Verifying
+### verifying
 
 So you've written a bit of translation and want to make sure you followed all the rules above?
 
@@ -149,7 +149,7 @@ In the terminal, just type
 And a little program will run (and re-run) every time you save your locale or tutorial files, and tell you about any problems, including unwritten strings, code with errors, invalid formatting, invalid concept links, and more.
 Keep chipping away at your translation until there are no more problems.
 
-## Fonts
+## fonts
 
 An important part of supporting a language is finding fonts that support the language. Unfortunately, there aren't many outside the Latin character set. Fortunately, there are Noto fonts for most scripts. Find multiple open and free fonts that are appropriate, including the Noto font that supports the script, and any others you can find. The best place for these is [Google Fonts](https://fonts.google.com).
 
@@ -161,7 +161,7 @@ If you're comfortable with it, download the font, add the metadata to `Fonts.ts`
 
 If the above is outside your skillset, ask someone else to do it before submitting your locale for final revision. We don't want to launch a locale without proper font support!
 
-## Submitting
+## submitting
 
 It's best to submit your revisions in chunks, rather than all at once. After all, a lot can change in the `main` branch while you're editing. Here are a few tips:
 
@@ -181,7 +181,7 @@ Have them read it for any clarity issues before you submit, just as you would fo
 
 If everything looks good, we'll incorporate your draft, update [SupportedLanguages](https://github.com/amyjko/wordplay/blob/main/src/locale/SupportedLanguages.ts) so that the world can see your writing, and then hopefully release it soon.
 
-## Maintaining
+## maintaining
 
 Wait, don't go!
 We really appreciate your contribution, but we're likely going to need ongoing maintenance.

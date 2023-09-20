@@ -34,11 +34,11 @@ This guide is always evolving, so [write Amy](mailto:ajko@uw.edu) if you have id
 There are many ways to contribute to the project. Here are the roles we've sketched out so far:
 
 -   [Design](design)
--   [Development](develop)
--   [Verification](contributing/verification.md)
--   [Localization](contributing/localization.md)
--   [Curation](contributing/curation.md)
--   [Management](contributing/management.md)
+-   [Develop](develop)
+-   [Verify](verify)
+-   [Localize](localize)
+-   [Curate](curate)
+-   [Manage](manage)
 
 Pick one of those, carefully read through all of it, ask questions in #wordplay about it. If it sounds like something you want to do, or learn to do, then:
 

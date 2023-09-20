@@ -15,7 +15,7 @@ Before getting started, ther are several key principles we expect you to follow 
 
 Before you can contribute, there are several things you need to install and configure in order to run Wordplay on your device:
 
-[Setup](contributing/setup.md)
+[Setup](setup)
 
 After you're done with those, come back here!
 

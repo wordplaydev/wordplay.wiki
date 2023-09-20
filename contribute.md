@@ -33,7 +33,7 @@ This guide is always evolving, so [write Amy](mailto:ajko@uw.edu) if you have id
 
 There are many ways to contribute to the project. Here are the roles we've sketched out so far:
 
--   [Design](contributing/design.md)
+-   [Design](design)
 -   [Development](develop)
 -   [Verification](contributing/verification.md)
 -   [Localization](contributing/localization.md)

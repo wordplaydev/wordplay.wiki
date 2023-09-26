@@ -11,7 +11,7 @@ We use the [GitHub Flow](https://docs.github.com/en/get-started/quickstart/githu
 Once you have your environment set up:
 
 1. Review [available issues](https://github.com/amyjko/wordplay/issues), searching for the ones you like. If you're just starting, filter by the `starter` label to find issues that might be easier for someone learning the implementation.
-2. Ask Amy to assign it to you, so everyone knows that you're the point of contact for it.
+2. Comment on the issue, asking Amy to assign it to you, so everyone knows that you're the point of contact for it.
 3. Review the current behavior and the text of the issue. Does it need elaboration, minimal reproduction steps, design work? Make sure everything aligns with the issue templates, adding any information necessary in the main description of the issue. (Only use comments for discussion about the issue, treating the description as the latest summary of the conversation.)
 4. When you're ready to work on the issue, create a branch from `main` in which to do your work. If you're a contributor on the repository, you can create the branch in our repository. If you're not, you can create a fork and make a branch in your fork for later merging through a pull request. Publish it if you like, so that others can work on it with you.
 5. If there is no test that verifies the defect is repaired, write one (there probably isn't one, which is why there's a defect!). If it's a new feature, you may need to write multiple to express all of the feature's requirements. See the [verification](#verification) selection below on test writing for guidance.

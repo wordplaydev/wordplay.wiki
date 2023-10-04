@@ -1,4 +1,6 @@
-We're so excited to have your help curating great examples! This role is all about writing Wordplay projects that illustrate how to use Wordplay, share useful design patterns, and illustrate the platforms principles (accessibility, localization, playfulness).
+We're so excited to have your help curating great examples! This role is all about writing Wordplay projects that illustrate how to use Wordplay, share useful design patterns, and illustrate the platforms principles (accessibility, localization, playfulness). It's also about ensuring that the content on the website follows our content moderation guidelines.
+
+# Curating Examples
 
 Examples are stored directly in the repository, rather than in the cloud, in `static/examples`. This so that we can use the examples you create to help verify Wordplay: all examples are included in tests and help us get greater coverage over its functionality.
 
@@ -10,3 +12,9 @@ Creating performances entails:
 3. Ensure that it has a name and that it's fully localized into at least two languages. This latter goal is part of signaling that this is a platform that centers language inclusion.
 4. Add your example to a gallery in `src/examples/examples.ts`, which creates a set of predefined galleries to include on the gallery page. While you're writing examples, you may want to create new example galleries. Find others who are also working on examples and see if a new gallery is justified.
 5. Commit your example and the change to the galleries it to your local repository, then submit a pull request, following the instructions in the [develop](develop) guidelines. I'll review it for inclusion.
+
+# Moderating Content
+
+When creators create projects, they can make them public or put them in public galleries. When they do so, they promise to ensure that it follows our content moderation guidelines. (You can see our guidelines in the `Rights` page, or in the sharing dialog for a project or gallery). Until a project is moderated, it will show a content warning dialog.
+
+Moderation involves going to the [moderate page](https://wordplaydev/moderate), which will show unmoderated public content. Review the content and decide whether it violates any of the content moderation guidelines, then submit, and you'll see the next unmoderated project. We don't yet have any procedures for doing this work regularly, so reach out to Amy to help set some up.

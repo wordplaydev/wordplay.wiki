@@ -1,6 +1,12 @@
 Thanks for helping verify that Wordplay works as intended!
 
-Wordplay uses [vitest](https://vitest.dev/) for testing. The basic concept behind vitest is that `.test.ts` contain tests, and it will find them wherever they are in our project, and run them. The `npm run test` command defined in `package.json` will watch for changes and re-run tests whose dependencies have changed, so testing is fast and incremental.
+Wordplay uses [vitest](https://vitest.dev/) for testing. You don't have to install anything, other than the Wordplay package, since vitest is already included in that install.
+
+The basic concept behind vitest is that `.test.ts` contain tests, and it will find them wherever they are in our project, and run them. These tests are scattered throughout `src`, and named to mirror the file that they're testing. If you just search for files ending in `.test.ts`, you can see hundreds of test examples.
+
+To run tests, run `npm run test`, which is a command defined in `package.json`. It will watch for changes and re-run tests whose dependencies have changed, so testing is fast and incremental. 
+
+You can read more about [automated testing](https://www.atlassian.com/continuous-delivery/software-testing/automated-testing#:~:text=What%20is%20automated%20testing%3F,include%20automated%20testing%20from%20inception.) and about [vitest](https://vitest.dev/guide/) to start contributing automated tests. (I'm not going to write a tutorial here, since there are already hundreds of tutorials on the web).
 
 Writing good tests involves good coverage; contributing tests means writing tests that increase our coverage of untested aspects of the platform. Our footprint is relatively large, so we don't yet track coverage in a systematic way, so for now, here's the process you should follow for contributing tests:
 

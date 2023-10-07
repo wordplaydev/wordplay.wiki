@@ -33,6 +33,12 @@ Once you're done, go back to step 1 and pick another area to test!
 
 Along the way, you may wonder if your work is of value; after all, there are an infinite number of tests we could write, and not all will catch bugs. The best way to think about it is this: even if all the tests you write pass correctly, and you don't find any defects, the tests you're writing may _prevent_ defects in the future, when we change things. That's the value you're providing.
 
-# Integration and end-to-end tests
+# End-to-end tests
 
-TBD.
+We use [Playwright](https://playwright.dev/) for automating tests of the user experience. These are typically called "end-to-end" tests, in that they test the full user experience, and all the code involved in it. These tests, unlike unit tests, aren't a simple series of raw inputs and verified outputs, but rather a series of user interactions and some expected output provided to the user.
+
+Playwright essentially runs these tests in real Chromium, Firefox, and WebKit browser engines, helping to find cross-browser issues.
+
+All end-to-end tests are stored in `/tests`. Write new ones there, and ensure that new files you create have some coherent scope of functionality that they're testing.
+
+Learn Playwright by reading it's [getting started](https://playwright.dev/docs/writing-tests) guide, and also its [best practices](https://playwright.dev/docs/best-practices) guide. You can also review the tests that have already been written in `/tests` as examples.

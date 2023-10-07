@@ -1,12 +1,22 @@
 Thanks for helping verify that Wordplay works as intended!
 
-Wordplay uses [vitest](https://vitest.dev/) for testing. You don't have to install anything, other than the Wordplay package, since vitest is already included in that install.
+# Manual testing
+
+The easiest way to verify that Wordplay works is to use it. If you find something broken, identify reproduction steps for it and report it as an issue.
+
+The major downside of manual testing is that it's not repeatable: every time Wordplay's implementation changes, you have to do all of that clicking and typing again, in the exact same order, to see if things still work. So we generally want to avoid relying on manual testing alone.
+
+# Unit tests
+
+A unit test is an automated test that verifies that a specific small "unit" of functionality is working. For example, imagine testing a single function that takes some inputs and produces some outputs. A unit test would verify that a specific set of inputs produce the correct output; we might need many unit tests to verify that a single function is correct for many possible inputs.
+
+Wordplay uses [vitest](https://vitest.dev/) for unit testing. You don't have to install anything, other than the Wordplay package, since vitest is already included in that install.
 
 The basic concept behind vitest is that `.test.ts` contain tests, and it will find them wherever they are in our project, and run them. These tests are scattered throughout `src`, and named to mirror the file that they're testing. If you just search for files ending in `.test.ts`, you can see hundreds of test examples.
 
 To run tests, run `npm run test`, which is a command defined in `package.json`. It will watch for changes and re-run tests whose dependencies have changed, so testing is fast and incremental. 
 
-You can read more about [automated testing](https://www.atlassian.com/continuous-delivery/software-testing/automated-testing#:~:text=What%20is%20automated%20testing%3F,include%20automated%20testing%20from%20inception.) and about [vitest](https://vitest.dev/guide/) to start contributing automated tests. (I'm not going to write a tutorial here, since there are already hundreds of tutorials on the web).
+You can read more about [automated testing](https://www.atlassian.com/continuous-delivery/software-testing/automated-testing#:~:text=What%20is%20automated%20testing%3F,include%20automated%20testing%20from%20inception.) and about [vitest](https://vitest.dev/guide/) to start contributing automated unit tests. (I'm not going to write a tutorial here, since there are already hundreds of tutorials on the web).
 
 Writing good tests involves good coverage; contributing tests means writing tests that increase our coverage of untested aspects of the platform. Our footprint is relatively large, so we don't yet track coverage in a systematic way, so for now, here's the process you should follow for contributing tests:
 
@@ -22,3 +32,7 @@ Writing good tests involves good coverage; contributing tests means writing test
 Once you're done, go back to step 1 and pick another area to test!
 
 Along the way, you may wonder if your work is of value; after all, there are an infinite number of tests we could write, and not all will catch bugs. The best way to think about it is this: even if all the tests you write pass correctly, and you don't find any defects, the tests you're writing may _prevent_ defects in the future, when we change things. That's the value you're providing.
+
+# Integration and end-to-end tests
+
+TBD.

@@ -5,3 +5,11 @@ There's no general sequence to management, but here are the activities involved.
 -   **Ensuring that our collection of _issues_ are properly tagged and triaged**. This means commenting on issues that are submitted, gathering more information about them, giving them proper tags to manage their status. This is more than just tidying; our issue set is the ground truth of work to be done and a key source of coordination between our community's different roles. Keeping it consistent, up to date is essential to the project's ongoing success.
 -   **Recruiting and coordinating work of those in other roles**. Suppose there's an issue that's particularly important, but has no one to work on it. Find designers, developers, and verifiers to help with it, building a team and making sure they're working together successfully.
 -   **Identifying gaps in the organization**. This might be gaps in onboarding documentation, gaps in knowledge, gaps in expertise, gaps in products. Addressing these could mean improving infrastructure or creating new infrastructure, changing our collaboration processes, or helping to recruit people or raise funding with Amy.
+
+## Documents
+
+Most content should be stored on GitHub, especially issues, project management, assets used in the actual web application. But there there will be documents that need to be stored elsewhere (e.g., presentations, raw design assets, archives). For this, we have a Google Shared Drive. DM Amy for access it to it; she manages access and file organization for it.
+
+## Project Management
+
+[insert GitHub projects workflow here]

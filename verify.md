@@ -42,3 +42,5 @@ Playwright essentially runs these tests in real Chromium, Firefox, and WebKit br
 All end-to-end tests are stored in `/tests`. Write new ones there, and ensure that new files you create have some coherent scope of functionality that they're testing.
 
 Learn Playwright by reading it's [getting started](https://playwright.dev/docs/writing-tests) guide, and also its [best practices](https://playwright.dev/docs/best-practices) guide. You can also review the tests that have already been written in `/tests` as examples.
+
+To run tests, use `npm run end2end`, which will run all of the Playwright tests. This is also run when a pull request on main is submitted, or a branch is merged into main. See the docs for how to run specific tests.

@@ -4,7 +4,7 @@ Assuming you've done the steps at the top of this guide first, you should have a
 
 After you've learned the architecture, the rest is all process. Here's how we generally work:
 
-First, When working, always have at least four terminals open, one with `npm run dev` (for interactive testing while you build), one with `npm run check` (to show any TypeScript errors), one with `npm run test` to (ensure you know when any tests fail), and one with `npm run locales` (to know when you've violated any localization rules).
+First, when working, always have at least four terminals open, one with `npm run dev` (for interactive testing while you build), one with `npm run check` (to show any TypeScript errors), one with `npm run test` to (ensure you know when any tests fail), and one with `npm run locales` (to know when you've violated any localization rules). These are all important to run, so that you find issues before you commit or push anything.
 
 We use the [GitHub Flow](https://docs.github.com/en/get-started/quickstart/github-flow) branching strategy on this project. Here's what it looks like in practice:
 

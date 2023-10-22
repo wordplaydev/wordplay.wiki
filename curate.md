@@ -1,4 +1,8 @@
-We're so excited to have your help curating great examples! This role is all about writing Wordplay projects that illustrate how to use Wordplay, share useful design patterns, and illustrate the platforms principles (accessibility, localization, playfulness). It's also about ensuring that the content on the website follows our content moderation guidelines.
+We're so excited to have your help curating great examples! Curators have three jobs:
+
+* Writing Wordplay projects that illustrate how to use Wordplay, share useful design patterns, and illustrate the platforms principles (accessibility, localization, playfulness). 
+* It's also about ensuring that the content on the website follows our content moderation guidelines.
+* Moderating our official Discord.
 
 # Curating Examples
 
@@ -17,4 +21,12 @@ Creating performances entails:
 
 When creators create projects, they can make them public or put them in public galleries. When they do so, they promise to ensure that it follows our content moderation guidelines. (You can see our guidelines in the `Rights` page, or in the sharing dialog for a project or gallery). Until a project is moderated, it will show a content warning dialog.
 
-Moderation involves going to the [moderate page](https://wordplaydev/moderate), which will show unmoderated public content. Review the content and decide whether it violates any of the content moderation guidelines, then submit, and you'll see the next unmoderated project. We don't yet have any procedures for doing this work regularly, so reach out to Amy to help set some up.
+Moderation involves going to the [moderate page](https://wordplay.dev/moderate), which will show unmoderated public content. Review the content and decide whether it violates any of the content moderation guidelines, then submit, and you'll see the next unmoderated project. We don't yet have any procedures for doing this work regularly, so reach out to Amy to help set some up.
+
+# Moderating Discord
+
+* Join the [Discord](https://discord.gg/bz8hXDq3TE)
+* DM Amy and ask her to give you the `moderator` role.
+* Regularly monitor #chat, checking for affirming pro-social behavior and checking for rule violations
+* Regularly monitor #help-and-feedback, answering questions, gathering clarifications about bugs and enhancements, and when appropriate, alerting the verification team to bugs and enhancements to report to GitHub.
+* Coordinate with other moderators privately in #moderators

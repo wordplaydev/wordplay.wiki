@@ -20,9 +20,9 @@ Finally -- and this is key -- Wordplay's code and dependencies are always changi
 
 ```
 git pull
-npm update
+npm ci
 ```
 
-They will pull in new Wordplay code from GitHub and also new code that Wordplay depends on. Think of this like any other software update hygiene.
+They will pull in new Wordplay code from GitHub and also new code that Wordplay depends on. Think of this like any other software update hygiene. Note: don't do a `npm update`: that will change the versions of installed dependencies, and we want to do that intentionally. `ci` will preserve dependencies.
 
 If you made it this far, you're all set up! Go back to the page for your role to see next steps.

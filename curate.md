@@ -12,10 +12,11 @@ Creating performances entails:
 
 0. Send a description of what you'd like to make to Amy, then comment on it, and she'll assign it to you. This will represent your work and progress.
 1. Envision a performance that complements the performances in your curated galleries.
+2. Make a branch of `main` to store your example and its edits.
 2. Implement, document, and debug it! The best way to do this is to run Wordplay locally, following the setup instructions for developers, but create a text file in `static/examples` to store the project, rather than storing it in the cloud. The first line of the file is the project name, and the rest of the lines are source files and code. Refer to other examples in the `static/examples` folder to see the structure of the file. You might find yourself editing in the Wordplay editor, than saving by copying and pasting into your text file.
 3. Ensure that it has a name and that it's fully localized into at least two languages. This latter goal is part of signaling that this is a platform that centers language inclusion.
 4. Add your example to a gallery in `src/examples/examples.ts`, which creates a set of predefined galleries to include on the gallery page. While you're writing examples, you may want to create new example galleries. Find others who are also working on examples and see if a new gallery is justified.
-5. Commit your example and the change to the galleries it to your local repository, then submit a pull request, following the instructions in the [develop](develop) guidelines. I'll review it for inclusion.
+5. Commit your example to your branch, and submit your branch as a pull request, proposing to merge it with main. Amy will review and give feedback, and we'll iterate until your branch is ready to merge. You can see instructions for pull requests in the [develop](develop) guidelines.
 
 # Moderating Content
 

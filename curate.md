@@ -10,7 +10,7 @@ Examples are stored directly in the repository, rather than in the cloud, in `st
 
 Creating performances entails:
 
-0. Send a description of what you'd like to make to Amy, then comment on it, and she'll assign it to you. This will represent your work and progress.
+0. Create a GitHub issue with a description of what you'd like to make, tag @amyjko, and she'll assign it to you. This will represent your work and progress.
 1. Envision a performance that complements the performances in your curated galleries.
 2. Make a branch of `main` to store your example and its edits.
 2. Implement, document, and debug it! The best way to do this is to run Wordplay locally, following the setup instructions for developers, but create a text file in `static/examples` to store the project, rather than storing it in the cloud. The first line of the file is the project name, and the rest of the lines are source files and code. Refer to other examples in the `static/examples` folder to see the structure of the file. You might find yourself editing in the Wordplay editor, than saving by copying and pasting into your text file.

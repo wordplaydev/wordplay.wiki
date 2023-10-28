@@ -217,14 +217,48 @@ The final basic value is markup, which behaves identically to text values aside 
 
 This italices the word "world" and puts the exclamation point in extra bold. 
 
-### Compound Values
+## Compound Values
 
 Okay, those were the basic values. Now let's talk about the four built-in compound values (and how to get values out of them).
 
 ### List
-### List Access
-### Spread
 
+Lists are sequences of values:
+
+```
+[]
+[1]
+[1 2 3]
+[1 ø 'yo']
+```
+
+Lists can be constructed from other lists with `:` preceding a list value:
+
+```
+[:[1 2 3] :[4 5 6]]
+```
+
+This evaluates to `[1 2 3 4 5 6]`
+
+Getting values out of lists is just a matter of indexing them. Lists are index from `1` to their length. So this list access produces `5`:
+
+```
+[1 2 3 4 5 6 7 8 9][5]
+```
+
+List indices wrap, so this is `1`
+
+```
+[1 2 3 4 5][6]
+```
+
+And this is also `1`:
+
+```
+[1 2 3 4 5][-5]
+```
+
+The only index that doesn't result in one of the list's values is 0; that evaluates to `ø`. (For convenience, however, this possibility isn't included in a list access's type, as it would require pervasive, and mostly unhelpful checking for `ø`).
 
 ### Set
 ### Set/Map Access

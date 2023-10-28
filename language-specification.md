@@ -143,12 +143,26 @@ This evaluates to `⊤`.
 
 ### Numbers
 
-Numbers are arbitrary precision decimals with optional units. So `1`, `1m` and `1m/s^2` are all valid numbers.
+Numbers are arbitrary precision decimals with optional units, where units are just products and quotients of names:
 
-Units are arbitrary products and quotients of names, with no inherent semantics, other than those specified by basic arithmetic, and the conversions built in. For example, this evaluates to `4m`, because the `s^2` cancel each other out:
+```
+1
+1m
+1m/s
+1m/s^2
+17000kitties
+```
+
+Unit names have no inherent semantics, other than those specified by basic arithmetic, and the conversions built in. For example, this evaluates to `4m`, because the `s^2` cancel each other out:
 
 ```
 2m/s^2 · 2s^2
+```
+
+But this is a type error, because the units aren't compatible:
+
+```
+2kitties + 12kitties/mi
 ```
 
 The unit type system is not arbitrarily sophisticated: when mathematical operators go beyond the semantics of products, sums, and powers, units are dropped.

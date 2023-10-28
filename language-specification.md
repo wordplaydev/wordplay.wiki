@@ -14,6 +14,7 @@ Here are a few key concepts about Wordplay's language design:
 * It's **strongly typed** with optional static typing and type inference, but it's type system is relatively basic, with support for unions and some constant type assertions, but not much more.
 * It's **single-threaded**, in that a program starts and finishes evaluating, and all changes to stream values cause serial reevaluation, though stream value changes can pool causing a single reevaluation.
 * It's **lexically scoped**, of course. I'm not an anarchist.
+* It's **object oriented** in that values contain functions and conversions, and when creator-defined, can also contain named values.
 * It's **localized**. This means that bindings and text values can have an arbitrary number of language-tagged aliases. Text values are selected based on selected locales in the environment.
 
 These will all be clearer with examples, so let's start with the basics.
@@ -110,18 +111,100 @@ Space is not meaningful in tokenization. Spaces and newlines are the only two fo
 
 ## Values
 
-Let's start with values. There are 
+Okay! Now that we've got tokens out of the way, let's talk about values, from most basic to most compound. Conceptually, all values are immutable, and each contain some number of built in functions from which to derive other values. All values contain some number of built in conversion functions as well, accessed with `→`.
 
 ### None
 
+None is declared with `ø`. It's only equal to itself. That's it! Here it is in a program, all by itself:
+
+```
+ø
+```
+
+Guess what that program evaluates to? Yep, `ø`.
+
+But this program?
+
+```
+ø→''
+```
+
+You guessed it, `'ø'`.
+
 ### Booleans
+
+Booleans are declared with `⊤` or `⊥`. The usual Boolean logic applies with operators such as `~` not, `&` and, and `|`. For example:
+
+```
+(⊤ & ⊥) | ~⊥ 
+```
+
+This evaluates to `⊤`.
 
 ### Numbers
 
+Numbers are arbitrary precision decimals with optional units. So `1`, `1m` and `1m/s^2` are all valid numbers.
 
+Units are arbitrary products and quotients of names, with no inherent semantics, other than those specified by basic arithmetic, and the conversions built in. For example, this evaluates to `4m`, because the `s^2` cancel each other out:
+
+```
+2m/s^2 · 2s^2
+```
+
+The unit type system is not arbitrarily sophisticated: when mathematical operators go beyond the semantics of products, sums, and powers, units are dropped.
 
 ### Text
 
+Text values, unlike in other programming languages, are not a single sequence of Unicode code points. Rather, they are unique in two ways:
+
+* They are interpreted as a sequence of graphemes, using a grapheme segmentation algorithm. That means that emojis comprised of multiple Unicode code points are treated as a single symbol when indexing text.
+* They can be language tagged, indicating what language and optional region they are written in 
+* They can have multiple translations, allowing for one to be selected at runtime using the environment's list of preferred locales.
+
+For example, these are all valid text values:
+
+```
+'hi'
+'hi'/en
+'hi'/en-US
+'hi'/en-US'hola'/es-MX
+'hi'/en-US'hola'/es-MX『こんにちは』/ja
+```
+
+If `en-US` were the preferred locale, they would all evaluate to `'hi'`. But in the latter case, if Spanish or Japanese were selected, they would evaluate to `'hola'` or `『こんにちは』`'
+
+Two text values with different text delimiters are considered equivalent:
+
+```
+'hi' = 『hi』
+```
+
+Two text values with different language declarations, however, are not equivalent, even if they have the same graphemes:
+
+```
+'hi'/en = 『hi』/ja
+```
+
 ### Markup
 
-## 
+The final basic value is markup, which behaves identically to text values aside from their delimiters, and the meaning of the delimiters internal to text:
+
+```
+`_hello_ /world/^!^`
+```
+
+This italices the word "world" and puts the exclamation point in extra bold. 
+
+### List
+
+
+### Set
+
+
+### Map
+
+
+### Table
+
+
+### Creator-Defined Structures

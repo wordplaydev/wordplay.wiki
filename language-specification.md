@@ -34,11 +34,11 @@ Some tokens are associated with values:
 * Non-decimal Arabic numberals with a base `/-?([2-9]|1[0-6]);[0-9A-F]+([.,][0-9A-F]+)?%?/`
 * Roman numerals `/(ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩⅪⅫⅬⅭⅮⅯ)+/`
 * Japanese numerals `/-?[0-9]*[一二三四五六七八九十百千万]+(・[一二三四五六七八九分厘毛糸忽]+)?/`,
-* (Future numeral support)
+* (Any future numeral systems we support)
 * `π` pi
 * `∞` infinity
 * `"`, `“`, `”`, `„`, `'`, `‘`, `’`, `‹`, `›`, `«`, `»`, `「`, `」`, `『`, `』` text delimiters used globally
-* `\`` markup text value delimiter
+* `\` markup text value delimiter
 
 Some are associated with reactive values:
 
@@ -109,9 +109,9 @@ Every other possible sequence of Unicode glyphs is interpreted as a name, separa
 
 Space is not meaningful in tokenization. Spaces and newlines are the only two forms of space that are recognized as space; all other forms of Unicode spaces are interpreted as part of names. (Yeah, I know, maybe not a good idea).
 
-## Values
+## Basic Values
 
-Okay! Now that we've got tokens out of the way, let's talk about values, from most basic to most compound. Conceptually, all values are immutable, and each contain some number of built in functions from which to derive other values. All values contain some number of built in conversion functions as well, accessed with `→`.
+Okay! Now that we've got tokens out of the way, let's talk about values. Conceptually, all values are immutable, and each contain some number of built in functions from which to derive other values. All values contain some number of built in conversion functions as well, accessed with `→`. 
 
 ### None
 
@@ -185,6 +185,14 @@ Two text values with different language declarations, however, are not equivalen
 'hi'/en = 『hi』/ja
 ```
 
+It's possible to check whether an environment has a particular locale selected with the locale predicate:
+
+```
+🌎/en
+```
+
+This will return `⊤` if the locale is in the preferred list, and, `⊥` otherwise.
+
 ### Markup
 
 The final basic value is markup, which behaves identically to text values aside from their delimiters, and the meaning of the delimiters internal to text:
@@ -195,16 +203,72 @@ The final basic value is markup, which behaves identically to text values aside 
 
 This italices the word "world" and puts the exclamation point in extra bold. 
 
+### Compound Values
+
+Okay, those were the basic values. Now let's talk about the four built-in compound values (and how to get values out of them).
+
 ### List
+### List Access
+### Spread
 
 
 ### Set
+### Set/Map Access
 
 
 ### Map
 
 
 ### Table
+### Select
+### Update
+### Insert
+### Delete
 
 
-### Creator-Defined Structures
+## Evaluations
+
+### Unary Operator
+### Binary Operators
+### Evaluate
+### Conditional
+### Convert
+
+## Named Values
+
+### Bind
+### Reference
+### Block
+
+### Definitions
+
+There are two kinds of definitions that allow creators to define their own functions and data types: functions and structures.
+
+### Functions
+
+### Structures
+### Property Bind
+### Property Reference
+
+### Conversions
+
+## Reactions
+
+
+### Initial
+### Previous
+### Reaction
+### This
+
+## Documentation
+
+### Placeholder
+### Documented
+
+## Types
+
+Boolean, Formatted, Text, Function, List, Map, Number, Name, None, Set, Stream, Table, Text, Placeholder, Union
+
+### Is
+
+## Evaluation

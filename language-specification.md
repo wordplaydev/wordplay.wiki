@@ -20,143 +20,93 @@ These will all be clearer with examples, so let's start with the basics.
 
 ## Lexical design
 
-Wordplay's lexical grammar contains no keywords, in order to avoid privileging any particular natural language. Instead, it uses a set of single glyph Unicode symbols, each associated with a particular kind of value or expression (and sometimes two or three):
+Wordplay's lexical grammar contains no keywords, in order to avoid privileging any particular natural language. Instead, it uses a set of single glyph Unicode symbols, each associated with a particular kind of value or expression (and sometimes two, since we support a markup notation within comments and markup values).
 
-* `[`, `]' list delimiters
+Some tokens are associated with values:
+
+* `ø` none values and types
+* `⊤` true and `⊥` false
+* `[`, `]` list delimiters
 * `{`, `}` set delimiters
 * `⎡` table open, `⎦` table close
-* `,` name separators
-* `/` language tag and italic delimiters (in markup)
-* `:` value binding symbol
-* `ƒ` function declaration
-* `↓` source import
-* `↑` source export
-* `→`, `->`, `=>` value conversion
-* `ø` none literal
-* `•` type declaration
-* `!` constant type assertion
-* `|` logical OR, union type
-* `⸨`, `⸩` type variable declaration
+* Decimal Arabic numerals `/-?[0-9]+([.,][0-9]+)?%?/
+* Non-decimal Arabic numberals with a base `/-?([2-9]|1[0-6]);[0-9A-F]+([.,][0-9A-F]+)?%?/`
+* Roman numerals `/(ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩⅪⅫⅬⅭⅮⅯ)+/`
+* Japanese numerals `/-?[0-9]*[一二三四五六七八九十百千万]+(・[一二三四五六七八九分厘毛糸忽]+)?/`,
+* (Future numeral support)
+* `π` pi
+* `∞` infinity
+* `"`, `“`, `”`, `„`, `'`, `‘`, `’`, `‹`, `›`, `«`, `»`, `「`, `」`, `『`, `』` text delimiters used globally
+* `\`` markup text value delimiter
+
+Some are associated with reactive values:
+
 * `…`, `...` reaction
 * `◆` initial evaluation predicate
 * `∆` change predicate for stream values
 * `←` previous value operator
 * `_` placeholder expression
 
+Some tokens are associated with names:
+
+* `,` name separators
+* `:` value binding symbol
+
+Some are associated with localization:
+
+* `/` language tag and italic delimiters (in markup)
+* `-` locale declaration
+* `🌎`, `🌍`, `🌏` locale predicate
+
+Some are associated with declarations:
+
+* `ƒ` function declaration
+* `•` type declaration
+
+Some are associated with particular types of expressions:
+
+* `(`, `)` function evaluation
+* `?`, `¿` branch conditional
+* `→`, `->`, `=>` value conversion
+* `.` property access on structures
+* `⎡?` table select, `⎡+` table insert, `⎡-` table delete, `⎡:` table update
+
+Some are operators:
+
+* `+`, `-`, `×`, `·`, `÷`, `%`, `^` arithmetic operators
+* `<`, `≤`, `=`, `≠`, `≥`, `>` inequalities
+* `~`, `&`, `|` boolean operators
+* U+2200-U+22FF math operators
+* U+2A00–U+2AFF supplemental operators
+* U+2190–U+21FF, U+27F0–U+27FF, U+2900–U+297F arrows
+
+Some are associated with type declarations
+* `#` number type
+* `?` boolean type
+* `|` logical OR, union type
+* `\`…\``, `\`...\`` markup type
+* `!` constant type assertion
+* `⸨`, `⸩` type variable declaration
+
+Some are associated with importing and exporting values from source:
+
+* `↓` source import
+* `↑` source export
+
 Wordplay has a secondary notation for markup, entered with `\`\``, in which these tokens are valid:
 
 * `<`, `>' link
-* `/` italics
-* `$` mentions of concepts in documentation
-    // Roman numerals
-    {
-        pattern: /^-?[ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩⅪⅫⅬⅭⅮⅯ]+/,
-        types: [Sym.Number, Sym.RomanNumeral],
-    },
-    // Japanese numbers
-    {
-        pattern:
-            /^-?[0-9]*[一二三四五六七八九十百千万]+(・[一二三四五六七八九分厘毛糸忽]+)?/u,
-        types: [Sym.Number, Sym.JapaneseNumeral],
-    },
-    // Numbers with bases between base 2 and 16
-    {
-        pattern: /^-?([2-9]|1[0-6]);[0-9A-F]+([.,][0-9A-F]+)?%?/,
-        types: [Sym.Number, Sym.Base],
-    },
-    // Tokenize numbers before - gets slurped up, to allow for negative numbers.
-    {
-        pattern: /^-?[0-9]+([.,][0-9]+)?%?/,
-        types: [Sym.Number, Sym.Decimal],
-    },
-    {
-        pattern: /^-?[.,][0-9]+%?/,
-        types: [Sym.Number, Sym.Decimal],
-    },
-    { pattern: /^-?π/, types: [Sym.Number, Sym.Pi] },
-    { pattern: /^-?∞/, types: [Sym.Number, Sym.Infinity] },
-    // Must be after numbers, which can have a leading period.
-    { pattern: PROPERTY_SYMBOL, types: [Sym.Access, Sym.This] },
-    { pattern: TRUE_SYMBOL, types: [Sym.Boolean] },
-    { pattern: FALSE_SYMBOL, types: [Sym.Boolean] },
-    // Match all possible text open and close tokens
-    { pattern: '"', types: [Sym.Text] },
-    { pattern: '“', types: [Sym.Text] },
-    { pattern: '”', types: [Sym.Text] },
-    { pattern: '„', types: [Sym.Text] },
-    { pattern: "'", types: [Sym.Text] },
-    { pattern: '‘', types: [Sym.Text] },
-    { pattern: '’', types: [Sym.Text] },
-    { pattern: '‹', types: [Sym.Text] },
-    { pattern: '›', types: [Sym.Text] },
-    { pattern: '«', types: [Sym.Text] },
-    { pattern: '»', types: [Sym.Text] },
-    { pattern: '「', types: [Sym.Text] },
-    { pattern: '」', types: [Sym.Text] },
-    { pattern: '『', types: [Sym.Text] },
-    { pattern: '』', types: [Sym.Text] },
-    // Match code open/close markers
-    { pattern: CODE_SYMBOL, types: [Sym.Code] },
-    // Finally, catch any leftover single open or close parentheses.
-    { pattern: EVAL_OPEN_SYMBOL, types: [Sym.EvalOpen] },
-    { pattern: EVAL_CLOSE_SYMBOL, types: [Sym.EvalClose] },
-    // Match primtive types after strings since one is a standalone quote symbol.
-    { pattern: MEASUREMENT_SYMBOL, types: [Sym.NumberType] },
-    {
-        pattern: QUESTION_SYMBOL,
-        types: [Sym.BooleanType, Sym.Conditional],
-    },
-    { pattern: '¿', types: [Sym.BooleanType, Sym.Conditional] },
-    // Tokenize formatting symbols before binary ops
-    {
-        pattern: LIGHT_SYMBOL,
-        types: [Sym.Light, Sym.Operator],
-    },
-    {
-        pattern: UNDERSCORE_SYMBOL,
-        types: [Sym.Underline, Sym.Operator],
-    },
-    {
-        pattern: BOLD_SYMBOL,
-        types: [Sym.Bold, Sym.Operator],
-    },
-    {
-        pattern: EXTRA_SYMBOL,
-        types: [Sym.Extra, Sym.Operator],
-    },
-    { pattern: '-', types: [Sym.Operator, Sym.Region] },
-    { pattern: GLOBE1_SYMBOL, types: [Sym.Locale] },
-    { pattern: GLOBE2_SYMBOL, types: [Sym.Locale] },
-    { pattern: GLOBE3_SYMBOL, types: [Sym.Locale] },
-    // Prefix and infix operators are single Unicode glyphs that are surrounded by whitespace that are not one of the above
-    // and one of the following:
-    // - Mathematical operators: U+2200..U+22FF
-    // - Supplementary operators: U+2A00–U+2AFF
-    // - Arrows: U+2190–U+21FF, U+27F0–U+27FF, U+2900–U+297F
-    // - Basic latin operators: +-×·÷%^<≤=≠≥>&|
-    { pattern: OperatorRegEx, types: [Sym.Operator] },
-    { pattern: FORMATTED_TYPE_SYMBOL, types: [Sym.FormattedType] },
-    { pattern: '`...`', types: [Sym.FormattedType] },
-    { pattern: DOCS_SYMBOL, types: [Sym.Doc] },
-    // Must be after docs
-    { pattern: FORMATTED_SYMBOL, types: [Sym.Formatted] },
-    {
-        pattern: new RegExp(`^${ConceptRegEx}`),
-        types: [Sym.Concept],
-    },
-    { pattern: LINK_SYMBOL, types: [Sym.Link] },
+* `/` italics delimiter
+* `\\` code example delimiters
+* `~` light font weight
+* `_` underscore decoration
+* `*` bold font weight
+* `^` extra bold font weight
+* `@` concept mentions and links
 
-    // All other tokens are names, which are sequences of Unicode glyphs that are not one of the reserved symbols above or whitespace.
-    {
-        pattern: NameRegEx,
-        types: [Sym.Name],
-    },
+Every other possible sequence of Unicode glyphs is interpreted as a name, separated by space or one of the tokens above.
 
-    { pattern: SELECT_SYMBOL, types: [Sym.Select] },
-    { pattern: INSERT_SYMBOL, types: [Sym.Insert] },
-    { pattern: DELETE_SYMBOL, types: [Sym.Delete] },
-    { pattern: UPDATE_SYMBOL, types: [Sym.Update] },
-
+Space is not meaningful in tokenization. Spaces and newlines are the only two forms of space that are recognized as space; all other forms of Unicode spaces are interpreted as part of names. (Yeah, I know, maybe not a good idea).
 
 ## Values
 

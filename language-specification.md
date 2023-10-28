@@ -29,7 +29,7 @@ Some tokens are associated with values:
 * `[`, `]` list delimiters
 * `{`, `}` set delimiters
 * `⎡` table open, `⎦` table close
-* Decimal Arabic numerals `/-?[0-9]+([.,][0-9]+)?%?/
+* Decimal Arabic numerals `/-?[0-9]+([.,][0-9]+)?%?/`
 * Non-decimal Arabic numberals with a base `/-?([2-9]|1[0-6]);[0-9A-F]+([.,][0-9A-F]+)?%?/`
 * Roman numerals `/(ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩⅪⅫⅬⅭⅮⅯ)+/`
 * Japanese numerals `/-?[0-9]*[一二三四五六七八九十百千万]+(・[一二三四五六七八九分厘毛糸忽]+)?/`,

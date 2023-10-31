@@ -27,9 +27,11 @@ If there isn't an issue for the language you're working on, make one! Comment on
 
 If you are the leader, here are the key best GitHub practices for starting a locale:
 
-* Create a branch to represent the locale work, so everyone who contributes has a single place they can make commits or submit pull requests
-* Regularly rebase on `main` to pull in any changes to the locale definition
-* Run `npm run locales` regularly and look for yellow squiggles in VS code, to ensure you aren't violating any of the localization rules.
+* Create a single branch to represent the locale work, so everyone who contributes has a single place they can make commits or submit pull requests. There shouldn't be multiple localization branches that have to be merged together later; all of the work should happen in a single branch.
+* Regularly rebase on `main` to pull in any changes to the locale definition. This is key, as new features often generate new keys that need translation.
+* Run `npm run locales` regularly and look for yellow squiggles in VS code, to ensure you aren't violating any of the localization rules. Don't submit a locale for merging that has errors.
+* Push frequently to your branch, so others can pull in your changes.
+* Coordinate with your collaborators on which sections each person is working on; use the keys in the JSON file (e.g. "I'm working on `ui`").
 
 ## editing
 

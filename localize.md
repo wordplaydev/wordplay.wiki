@@ -19,9 +19,19 @@ Let's start with some key principles and then we'll get into the technical detai
 
 If all of those sound right to you, and you're still excited to contribute, let's get started!
 
-## editing
+## collaborating
 
-First, make sure you find the corresponding GitHub issue for the locale, so we can have discussions there about it, and you can find others working on it. That issue won't close until the first draft of the locale is complete, so consider it a long lived place for discussion. (If there isn't an issue for the language you're working on, make one!). Comment on the issue, asking Amy to assign it to you; congratulations, you're now the lead! If someone is already the leader, coordinate with them to figure out how to help.
+First, make sure you find the corresponding GitHub issue for the locale, so we can have discussions there about it, and you can find others working on it, and figure out what branch everyone is working in. That issue won't close until the first draft of the locale is complete, so consider it a long lived place for discussion. 
+
+If there isn't an issue for the language you're working on, make one! Comment on the issue, asking Amy to assign it to you; congratulations, you're now the lead! If someone is already the leader, coordinate with them to figure out how to help.
+
+If you are the leader, here are the key best GitHub practices for starting a locale:
+
+* Create a branch to represent the locale work, so everyone who contributes has a single place they can make commits or submit pull requests
+* Regularly rebase on `main` to pull in any changes to the locale definition
+* Run `npm run locales` regularly and look for yellow squiggles in VS code, to ensure you aren't violating any of the localization rules.
+
+## editing
 
 Until we manage to build some better web-based tools for localization, contributing localizations currently requires using the tools that software developers use to build Wordplay.
 This isn't ideal, so hopefully these instructions make it as easy as possible.

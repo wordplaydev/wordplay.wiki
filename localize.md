@@ -138,7 +138,7 @@ All `doc` fields in the locale (and all dialog) can use the following formatting
 | _Italic_       | `/I am italic/`                                      |
 | **Extra bold** | `^I am extra bold^`                                  |
 | Underline      | `_I am underlined_`                                  |
-| Concept link   | `I am a concept link to @Text`                       |
+| Concept link   | `I am a concept link to @Text`, using keys in `node`, `input`, `output`, or the special concept name `UI` to refer to parts of the user interface. These should not be translated.|
 | Web link       | `I am a web link to <wordplay@https://wordplay.dev>` |
 | New paragraph  | `\n\n`                                               |
 | Wordplay code  | `\1 + 1\`                                            |

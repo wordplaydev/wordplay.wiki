@@ -31,7 +31,7 @@ If you are the leader, here are the key best GitHub practices for starting a loc
 * Regularly rebase on `main` to pull in any changes to the locale definition. This is key, as new features often generate new keys that need translation.
 * Run `npm run locales` regularly and look for yellow squiggles in VS code, to ensure you aren't violating any of the localization rules. Don't submit a locale for merging that has errors.
 * Push frequently to your branch, so others can pull in your changes.
-* Coordinate with your collaborators on which sections each person is working on; use the keys in the JSON file (e.g. "I'm working on `ui`").
+* Coordinate with your collaborators on which sections each person is working on; use the keys in the JSON file (e.g. "I'm working on `ui > page > login`")
 
 ## editing
 
@@ -162,6 +162,8 @@ In the terminal, just type
 
 And a little program will run (and re-run) every time you save your locale or tutorial files, and tell you about any problems, including unwritten strings, code with errors, invalid formatting, invalid concept links, and more.
 Keep chipping away at your translation until there are no more problems.
+
+Finally, part of fully testing your localization is checking strings in the application itself. View them as a creator would and ensure they make sense in context, and don't have layout issues. Correcting these may require changing the application, so either identify and make the needed change yourself or recruit a developer to collaborate with.
 
 ## fonts
 

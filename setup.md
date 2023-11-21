@@ -16,6 +16,12 @@ Once everything above is installed, try this command in a terminal:
 
 That should start a local web server and give you a URL like `localhost:5173` for you to visit in your browser. You should now see the Wordplay website. If you don't, there's either a problem with your setup above or Wordplay. Don't worry, it's not your fault. We'll get through it together.
 
+If you want to be able to test things like login and gallery features, you'll also need to run the Firebase emulator. You can start it with:
+
+```npm run emu```
+
+Almost everything will work like it does on the live website, but some things --- like logging in --- will be different. Write the #contributors channel on Discord if you're stuck.
+
 Finally -- and this is key -- Wordplay's code and dependencies are always changing, so it's important to run these two commands every once in a while:
 
 ```

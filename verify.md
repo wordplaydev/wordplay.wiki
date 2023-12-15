@@ -1,37 +1,42 @@
 Thanks for helping verify that Wordplay works as intended!
 
-# Manual testing
+There are many ways to verify that Wordplay is working. The preferred one is **automated tests**, because they allow us to quickly re-test after every change to the implementation. It isn't always possible to write an automated test, however, so some of our testing will be manual. Your job is to write both kinds of tests.
 
-The easiest way to verify that Wordplay works is to use it. If you find something broken, identify reproduction steps for it and report it as an issue.
+After following all of the instructions in [the contributor guide](contribute], your process is as follows:
 
-The major downside of manual testing is that it's not repeatable: every time Wordplay's implementation changes, you have to do all of that clicking and typing again, in the exact same order, to see if things still work. So we generally want to avoid relying on manual testing alone.
+1. Refer to the test priorities below to decide where to focus your verification efforts. This is a guide of where to prioritize your efforts, based on the current test coverage of the project. Identify a specific piece of functionality to test, either at the _unit_ level (e.g. a particular function or component in the implementation) or at the _end-to-end_ level (a particular use case that a creator might follow that we want to make sure works).
+2. Once you've chosen a unit or activity, research what tests we already have for the unit or activity. Our unit tests end with the `.test.ts` extension in the repository. Our end-to-end tests our stored in `/tests`. Identify some aspect of the unit or activity that is important but not yet tested.
+3. Create an issue to represent the set of tests that you want to write, labeling it a `defect`. Describe the functionality that is not yet tested and the scope of unit or end-to-end tests that you want to build. Assign yourself to the issue.
+4. Design a test. For unit tests, that means identifying a set of inputs into a function that execute some aspect of the function that no test does yet, and identifying the intended output of that function. An end-to-end test identifies a series of user inputs to the application, and a set of expected outputs at particular times that would indicate that the application is or isn't working properly.
+5. Implement a test. Create a branch off of `main` to represent the tests you want to write. Make sure you're running `npm run test` and then write your tests. See the guides below for writing unit and end-to-end tests. You may find that some tests don't pass; that means you've found a bug. Submit the issue with reproduction steps (which you should already have, since you wrote a test with them!). If you like, you can try to fix it, following the [developer](develop) guide.
+6. Once your tests are passing as intended, and cover the scope of tests you planned to write, commit them, including `Fixed #[issue number]` in your commit message, which will close the issue once merged, and submit a pull request for review.
+7. Iterate with the reviewer until your pull request is approved and merged.
 
-# Unit tests
+Once you're done, go back to step 1!
 
-A unit test is an automated test that verifies that a specific small "unit" of functionality is working. For example, imagine testing a single function that takes some inputs and produces some outputs. A unit test would verify that a specific set of inputs produce the correct output; we might need many unit tests to verify that a single function is correct for many possible inputs.
+## Current test priorities
 
-Wordplay uses [vitest](https://vitest.dev/) for unit testing. You don't have to install anything, other than the Wordplay package, since vitest is already included in that install.
+Our current priorities are data storage:
+
+* `ProjectsDatabase`
+* `ProjectHistory`
+* `CreatorDatabase`
+* `GalleryDatabase`
+* `SettingsDatabase`
+
+Every one of these components should work flawlessly, without data loss.
+
+## Writing unit tests
+
+Wordplay uses [vitest](https://vitest.dev/) for unit testing. You don't have to install anything, other than the Wordplay package, since `vitest` is already included in that install.
 
 The basic concept behind vitest is that `.test.ts` contain tests, and it will find them wherever they are in our project, and run them. These tests are scattered throughout `src`, and named to mirror the file that they're testing. If you just search for files ending in `.test.ts`, you can see hundreds of test examples.
 
-To run tests, run `npm run test`, which is a command defined in `package.json`. It will watch for changes and re-run tests whose dependencies have changed, so testing is fast and incremental. 
+To run tests, run `npm run test`, which is a command defined in `package.json`. It will watch for changes and re-run tests whose dependencies have changed, so testing is fast and incremental.
+
+Writing a test just involves either adding tests to an existing `.test.ts` file or creating a new `.test.ts` file and adding tests to it.
 
 You can read more about [automated testing](https://www.atlassian.com/continuous-delivery/software-testing/automated-testing#:~:text=What%20is%20automated%20testing%3F,include%20automated%20testing%20from%20inception.) and about [vitest](https://vitest.dev/guide/) to start contributing automated unit tests. (I'm not going to write a tutorial here, since there are already hundreds of tutorials on the web).
-
-Writing good tests involves good coverage; contributing tests means writing tests that increase our coverage of untested aspects of the platform. Our footprint is relatively large, so we don't yet track coverage in a systematic way, so for now, here's the process you should follow for contributing tests:
-
-1. Find components that do not have test files at all, especially ones that have a large number of dependencies, such as the core programming language and runtime.
-1. Create an issue for the test you'd like to make and Amy will assign it to you.
-2. Once you've found a good area of focus, create a branch off of `main` to represent the tests you want to write.
-3. Create test files where they don't exist
-4. Write tests that attempt to cover all possible ways the component might execute. Wordplay is generally written functionally with immutable data structures, so it should be relatively straightforward to write tests without having to worry about setting up any other state.
-5. As you write tests, you may find defects. Congratulations, you're in the best position to fix them! If you see the issue, go ahead and commit fixes. But you may also need to coordinate with others on the right fix, and optionally submit an issue if it's a particularly hard defect.
-6. Once you have a collection of tests you're happy with (and that all pass, obviously), submit a pull request for merging into `dev`. Iterate with the reviewer on your tests until they're satisfied.
-7. Delete your branch (and fork, if you made one).
-
-Once you're done, go back to step 1 and pick another area to test!
-
-Along the way, you may wonder if your work is of value; after all, there are an infinite number of tests we could write, and not all will catch bugs. The best way to think about it is this: even if all the tests you write pass correctly, and you don't find any defects, the tests you're writing may _prevent_ defects in the future, when we change things. That's the value you're providing.
 
 # End-to-end tests
 
@@ -48,3 +53,9 @@ To run tests, use `npm run end2end`, which will run all of the Playwright tests.
 As with unit testing, our goal is coverage of all possible inputs. But rather than think about inputs to low-level functions, for end-to-end tests, coverage is about UX coverage: we want tests that cover everything a creator can do on the platform.
 
 Writing end-to-end tests has its own challenges, often stemming from re-creating an environment that mimics someone actually using a browser. Playwright has _a lot_ of features to make this possible. Don't try to get creative; lean hard on it's API, as they've probably thought of your use case before. And there are many people on the web who used it to verify web apps.
+
+# Manual testing
+
+If you truly can't write an automated test for something, then you can write a manual test. This is like unit or end-to-end tests, but a natural language description of a sequence of inputs and expected outputs. Because people run these tests rather than a computer, they need to be as unambiguous as possible.,
+
+The major downside of manual testing is that it's not repeatable: every time Wordplay's implementation changes, you have to do all of that clicking and typing again, in the exact same order, to see if things still work. So we generally want to avoid relying on manual testing alone.

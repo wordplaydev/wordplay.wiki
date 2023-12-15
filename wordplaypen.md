@@ -1,0 +1,12 @@
+Welcome to Wordplaypen, the University of Washington local open source community of Wordplay contributors! This page will provide guidance on how to participate this quarter, whether you're registered for credit or volunteering. (If you're not a UW student, but you are local, most of this guide will still be helpful to you).
+
+Read through this whole guide before doing anything else, and ask questions if something is unclear (so we can make it clear).
+
+# Expectations
+
+Let's start with expectations. These are important, because they set norms for your behavior, communication, and conduct in this community. Expect this to grow over time:
+
+* **Be responsive**. All faculty and students involved have multiple responsibilities on campus. You may have multiple classes, and I have multiple jobs in research, teaching, and service. That said, it's hard to make progress if you are unresponsive to communication. Everyone, including me, should reply to GitHub and Discord messages addressed to them within **3 weekdays**, if not sooner. However, I do not expect you to reply during evenings and weekends, unless you want to. Boundaries are important. Have a life outside of work and school.
+* **Read documentation**. There is extensive and growing documentation about every aspect of this project. Not all of it is good, and sometimes it might be wrong, but it does exist. Read it first, and if it doesn't answer your question, then go to the person to is most likely to have the answer.
+* **Seek help**. I know it's scary: help seeking is a signal that you don't know something, and I understand why you might fear being judged for not knowing something. But with software design and development, not knowing something is _normal_. That is the constant state of everyone. It is a kind of work that requires constant learning. So I expect you to seek help, first from documentation, then from contributors in the project. And that includes me: I know more about this project than anyone, and so if you don't come to me for help, you're not doing your job.
+* **Protect each other**. If you're ill, don't come to our gatherings in person. If you see bullying of any kind, stop it. If you see someone attacking another student for their identity, call them out. This has to be a place where everyone is safe, physically, and emotionally. Good work can't happen if we aren't.

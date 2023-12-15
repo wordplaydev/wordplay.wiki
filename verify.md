@@ -16,7 +16,7 @@ Once you're done, go back to step 1!
 
 ## Current test priorities
 
-Our current priorities are data storage:
+One priority is data storage:
 
 * `ProjectsDatabase`
 * `ProjectHistory`
@@ -25,6 +25,8 @@ Our current priorities are data storage:
 * `SettingsDatabase`
 
 Every one of these components should work flawlessly, without data loss.
+
+The other priority is [WCAG 2.2](https://www.w3.org/TR/WCAG22/) compliance. Every user interface in the application should comply with every WCAG guideline.
 
 ## Writing unit tests
 

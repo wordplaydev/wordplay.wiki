@@ -17,7 +17,7 @@ Let's start with expectations. These are important, because they set norms for y
 
 # meetings
 
-We will gather once a week, using the collocated time to build community, make friendships, and help each other. In person gathering is important, because it allows for trust building and learning that's not possible online. If we're doing it right, you should look forward to gathering and when you leave, you should have a sense of being supported, having community, and knowing more than you did before!
+We will gather once a week, using the collocated time to build community, make friendships, and help each other. In person gathering is important, because it allows for trust building and learning that's not possible online. If we're doing it right, you should look forward to gathering and when you leave, you should have a sense of being supported, having community, and knowing more than you did before! As noted above, we expect you at every meeting unless you are ill or have a conflict.
 
 At our first meeting:
 
@@ -34,6 +34,12 @@ At all other meetings:
 * Managers will report the progress of their direct reports.
 * Anyone can share "kudos", which is recognition for something that someone else did to help or support you.
 * After those opening updates, managers and their teams will gather and collaborate and Amy will be available for consultation on anything, including design approvals, implementation insights, and tutoring on any of the languages, frameworks, or other skills needed to make progress.
+
+In the last meeting of the quarter (the week before finals week), we will:
+
+* Have a snack potluck. Bring something to share!
+* Volunteer something you're proud of that you learned or contributed
+* Brainstorm changes to our process for the next quarter
 
 # onboarding
 

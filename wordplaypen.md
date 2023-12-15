@@ -2,11 +2,36 @@ Welcome to Wordplaypen, the University of Washington local open source community
 
 Read through this whole guide before doing anything else, and ask questions if something is unclear (so we can make it clear).
 
-# Expectations
+# expectations
 
 Let's start with expectations. These are important, because they set norms for your behavior, communication, and conduct in this community. Expect this to grow over time:
 
-* **Be responsive**. All faculty and students involved have multiple responsibilities on campus. You may have multiple classes, and I have multiple jobs in research, teaching, and service. That said, it's hard to make progress if you are unresponsive to communication. Everyone, including me, should reply to GitHub and Discord messages addressed to them within **3 weekdays**, if not sooner. However, I do not expect you to reply during evenings and weekends, unless you want to. Boundaries are important. Have a life outside of work and school.
+* **Be responsive**. All faculty and students involved have multiple responsibilities on campus. You may have multiple classes, and faculty have multiple jobs in research, teaching, and service. That said, it's hard to make progress if you are unresponsive to communication. Everyone, including me, should reply to GitHub and Discord messages addressed to them within **3 weekdays**, if not sooner. However, we do not expect you to reply during evenings and weekends, unless you want to. Boundaries are important. Have a life outside of work and school.
+* **Learn**. Making software requires an immense commitment to learning new things. Learning is important, takes time, and counts as progress in this community, even if it doesn't translate immediately into contributions. Find others to learn with, get feedback and help from others who know skills, including Amy.
 * **Read documentation**. There is extensive and growing documentation about every aspect of this project. Not all of it is good, and sometimes it might be wrong, but it does exist. Read it first, and if it doesn't answer your question, then go to the person to is most likely to have the answer.
-* **Seek help**. I know it's scary: help seeking is a signal that you don't know something, and I understand why you might fear being judged for not knowing something. But with software design and development, not knowing something is _normal_. That is the constant state of everyone. It is a kind of work that requires constant learning. So I expect you to seek help, first from documentation, then from contributors in the project. And that includes me: I know more about this project than anyone, and so if you don't come to me for help, you're not doing your job.
+* **Seek help**. We know it's scary: help seeking is a signal that you don't know something, and I understand why you might fear being judged for not knowing something. But with software design and development, not knowing something is _normal_. That is the constant state of everyone. It is a kind of work that requires constant learning. So I expect you to seek help, first from documentation, then from contributors in the project. And that includes me: I know more about this project than anyone, and so if you don't come to me for help, you're not doing your job.
 * **Protect each other**. If you're ill, don't come to our gatherings in person. If you see bullying of any kind, stop it. If you see someone attacking another student for their identity, call them out. This has to be a place where everyone is safe, physically, and emotionally. Good work can't happen if we aren't.
+* **Be present**. Attend in person unless you can't. Good reasons for not attending in person include: 1) being sick or 2) having a scheduling conflict.
+
+# Meetings
+
+We will gather once a week, using the collocated time to build community, make friendships, and help each other. In person gathering is important, because it allows for trust building and learning that's not possible online. If we're doing it right, you should look forward to gathering and when you leave, you should have a sense of being supported, having community, and knowing more than you did before!
+
+At our first meeting:
+
+* Amy will share the vision of the project and the ways you can contribute
+* You will choose an initial role to take on (which you can change at any time)
+* We'll make sure you have access to Discord.
+* We'll make sure you have access to the appropriate team on GitHub.
+* We'll assign managers to teams, and assign a manager to each contributor (no more than 5 direct reports each).
+
+At all other meetings:
+
+* Amy will give brief updates
+* Managers will report the progress of their direct reports.
+* Anyone can share "kudos", which is recognition for something that someone else did to help or support you.
+* After those opening updates, managers and their teams will gather and collaborate and Amy will be available for consultation on anything, including design approvals, implementation insights, and tutoring on any of the languages, frameworks, or other skills needed to make progress.
+
+# Onboarding
+
+Onboarding is the same for anyone that contributes to the project from around the world. Follow the steps on the [contributing](contributing) page to get started. Remember: we expect you to read everything and ask questions _before_ starting contributions. It's part of the onboarding for a reason.

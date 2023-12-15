@@ -21,6 +21,7 @@ We will gather once a week, using the collocated time to build community, make f
 At our first meeting:
 
 * Amy will share the vision of the project and the ways you can contribute
+* We'll network for a bit with icebreakers in smaller groups, to help you meet each other and make friends
 * You will choose an initial role to take on (which you can change at any time)
 * We'll make sure you have access to Discord.
 * We'll make sure you have access to the appropriate team on GitHub.

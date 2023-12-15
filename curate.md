@@ -4,7 +4,7 @@ We're so excited to have your help curating great examples! Curators have three 
 * It's also about ensuring that the content on the website follows our content moderation guidelines.
 * Moderating our official Discord.
 
-# Curating Examples
+## curating examples
 
 Examples are stored directly in the repository, rather than in the cloud, in `static/examples`. This so that we can use the examples you create to help verify Wordplay: all examples are included in tests and help us get greater coverage over its functionality.
 
@@ -19,13 +19,13 @@ Creating performances entails:
 7. Add your example to a gallery in `src/examples/examples.ts`, which creates a set of predefined galleries to include on the gallery page. While you're writing examples, you may want to create new example galleries. Find others who are also working on examples and see if a new gallery is justified.
 8. Commit your example to your branch, and submit your branch as a pull request, proposing to merge it with main. Amy will review and give feedback, and we'll iterate until your branch is ready to merge. You can see instructions for pull requests in the [develop](develop) guidelines.
 
-# Moderating Content
+## moderating content
 
 When creators create projects, they can make them public or put them in public galleries. When they do so, they promise to ensure that it follows our content moderation guidelines. (You can see our guidelines in the `Rights` page, or in the sharing dialog for a project or gallery). Until a project is moderated, it will show a content warning dialog.
 
 Moderation involves going to the [moderate page](https://wordplay.dev/moderate), which will show unmoderated public content. Review the content and decide whether it violates any of the content moderation guidelines, then submit, and you'll see the next unmoderated project. We don't yet have any procedures for doing this work regularly, so reach out to Amy to help set some up.
 
-# Moderating Discord
+## moderating Discord
 
 * Join the [Discord](https://discord.gg/bz8hXDq3TE)
 * DM Amy and ask her to give you the `moderator` role.

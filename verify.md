@@ -38,7 +38,7 @@ Writing a test just involves either adding tests to an existing `.test.ts` file 
 
 You can read more about [automated testing](https://www.atlassian.com/continuous-delivery/software-testing/automated-testing#:~:text=What%20is%20automated%20testing%3F,include%20automated%20testing%20from%20inception.) and about [vitest](https://vitest.dev/guide/) to start contributing automated unit tests. (I'm not going to write a tutorial here, since there are already hundreds of tutorials on the web).
 
-# End-to-end tests
+## End-to-end tests
 
 We use [Playwright](https://playwright.dev/) for automating tests of the user experience. These are typically called "end-to-end" tests, in that they test the full user experience, and all the code involved in it. These tests, unlike unit tests, aren't a simple series of raw inputs and verified outputs, but rather a series of user interactions and some expected output provided to the user.
 
@@ -54,7 +54,7 @@ As with unit testing, our goal is coverage of all possible inputs. But rather th
 
 Writing end-to-end tests has its own challenges, often stemming from re-creating an environment that mimics someone actually using a browser. Playwright has _a lot_ of features to make this possible. Don't try to get creative; lean hard on it's API, as they've probably thought of your use case before. And there are many people on the web who used it to verify web apps.
 
-# Manual testing
+## Manual testing
 
 If you truly can't write an automated test for something, then you can write a manual test. This is like unit or end-to-end tests, but a natural language description of a sequence of inputs and expected outputs. Because people run these tests rather than a computer, they need to be as unambiguous as possible.,
 

@@ -13,6 +13,7 @@ Let's start with expectations. These are important, because they set norms for y
 * **Seek help**. We know it's scary: help seeking is a signal that you don't know something, and I understand why you might fear being judged for not knowing something. But with software design and development, not knowing something is _normal_. That is the constant state of everyone. It is a kind of work that requires constant learning. So I expect you to seek help, first from documentation, then from contributors in the project. And that includes me: I know more about this project than anyone, and so if you don't come to me for help, you're not doing your job.
 * **Protect each other**. If you're ill, don't come to our gatherings in person. If you see bullying of any kind, stop it. If you see someone attacking another student for their identity, call them out. This has to be a place where everyone is safe, physically, and emotionally. Good work can't happen if we aren't.
 * **Be present**. Attend in person unless you can't. Good reasons for not attending in person include: 1) being sick or 2) having a scheduling conflict.
+* **GitHub issues are ground truth**. You're welcome to use other platforms and tools to do your work, but all work should be represented by a GitHub issue. Create issues to represent your work, assign yourself to issues, and keep all of your work embedded in issues, as text and images. There should be no external links to personal accounts; such links break, making them useless for future contributors.
 
 # meetings
 

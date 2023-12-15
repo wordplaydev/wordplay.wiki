@@ -14,7 +14,7 @@ After following all of the instructions in [the contributor guide](contribute], 
 
 Once you're done, go back to step 1!
 
-## Current test priorities
+## priorities
 
 One priority is data storage:
 
@@ -28,7 +28,7 @@ Every one of these components should work flawlessly, without data loss.
 
 The other priority is [WCAG 2.2](https://www.w3.org/TR/WCAG22/) compliance. Every user interface in the application should comply with every WCAG guideline.
 
-## Writing unit tests
+## unit tests
 
 Wordplay uses [vitest](https://vitest.dev/) for unit testing. You don't have to install anything, other than the Wordplay package, since `vitest` is already included in that install.
 
@@ -40,7 +40,7 @@ Writing a test just involves either adding tests to an existing `.test.ts` file 
 
 You can read more about [automated testing](https://www.atlassian.com/continuous-delivery/software-testing/automated-testing#:~:text=What%20is%20automated%20testing%3F,include%20automated%20testing%20from%20inception.) and about [vitest](https://vitest.dev/guide/) to start contributing automated unit tests. (I'm not going to write a tutorial here, since there are already hundreds of tutorials on the web).
 
-## End-to-end tests
+## end-to-end tests
 
 We use [Playwright](https://playwright.dev/) for automating tests of the user experience. These are typically called "end-to-end" tests, in that they test the full user experience, and all the code involved in it. These tests, unlike unit tests, aren't a simple series of raw inputs and verified outputs, but rather a series of user interactions and some expected output provided to the user.
 

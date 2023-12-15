@@ -13,7 +13,7 @@ Let's start with expectations. These are important, because they set norms for y
 * **Protect each other**. If you're ill, don't come to our gatherings in person. If you see bullying of any kind, stop it. If you see someone attacking another student for their identity, call them out. This has to be a place where everyone is safe, physically, and emotionally. Good work can't happen if we aren't.
 * **Be present**. Attend in person unless you can't. Good reasons for not attending in person include: 1) being sick or 2) having a scheduling conflict.
 
-# Meetings
+# meetings
 
 We will gather once a week, using the collocated time to build community, make friendships, and help each other. In person gathering is important, because it allows for trust building and learning that's not possible online. If we're doing it right, you should look forward to gathering and when you leave, you should have a sense of being supported, having community, and knowing more than you did before!
 
@@ -32,6 +32,6 @@ At all other meetings:
 * Anyone can share "kudos", which is recognition for something that someone else did to help or support you.
 * After those opening updates, managers and their teams will gather and collaborate and Amy will be available for consultation on anything, including design approvals, implementation insights, and tutoring on any of the languages, frameworks, or other skills needed to make progress.
 
-# Onboarding
+# onboarding
 
-Onboarding is the same for anyone that contributes to the project from around the world. Follow the steps on the [contributing](contributing) page to get started. Remember: we expect you to read everything and ask questions _before_ starting contributions. It's part of the onboarding for a reason.
+You'll onboard in the same way any non-UW contributor will onboard: by following the steps on the [contributing](contributing) page. Read everything and ask questions _before_ starting contributions. It's part of the onboarding for a reason!

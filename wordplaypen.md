@@ -41,6 +41,26 @@ In the last meeting of the quarter (the week before finals week), we will:
 * Volunteer something you're proud of that you learned or contributed
 * Brainstorm changes to our process for the next quarter
 
+# progress reports
+
+Every week, by the time of our gathering, we expect you to submit a progress report to the Discord channel of the team you're on. It should include things such as:
+
+* Things you learned, if anything
+* Progress you made on an issue (referencing specific issues), if any
+* Help you need to proceed, if any
+
+If you have nothing to report, you should say so, and why.
+
+Your manager will organize these, and use them to facilitate your work with Amy and others in the community.
+
+# credit
+
+If you're registered for credit, we'll compute a grade by giving you `1 point` for every progress point you submit on time. There will be nine progress reports each quarter, for a total of `9 points`. Then, in the final week of the quarter, you'll submit written reflection of about 500 words, focused on what you learned this quarter. This will be worth `1 point`. Both of these submission types are pass/fail: if you do them, you get credit.
+
+We'll divide your total points by `10`, and then convert the percentage using the [Informatics grading scale](https://ischool.uw.edu/programs/informatics/curriculum/grading-scale). If you're registered for credit/no credit, you'll receive credit if: 1) you earned at least 8 points, and 2) you submitted the final reflection.
+
+Note: if you're not registered for credit, we still expect progress reports as part of participating in the commmunity.
+
 # onboarding
 
 You'll onboard in the same way any non-UW contributor will onboard: by following the steps on the [contributing](contributing) page. Read everything and ask questions _before_ starting contributions. It's part of the onboarding for a reason!

@@ -65,4 +65,4 @@ Note: if you're not registered for credit, we still expect progress reports as p
 
 # onboarding
 
-You'll onboard in the same way any non-UW contributor will onboard: by following the steps on the [contributing](contributing) page. Read everything and ask questions _before_ starting contributions. It's part of the onboarding for a reason!
+You'll onboard in the same way any non-UW contributor will onboard: by following the steps on the [contributing](contribute) page. Read everything and ask questions _before_ starting contributions. It's part of the onboarding for a reason!

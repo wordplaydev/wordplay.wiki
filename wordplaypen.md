@@ -43,7 +43,7 @@ In the last meeting of the quarter (the week before finals week), we will:
 
 # progress reports
 
-Every week, by the time of our gathering, we expect you to submit a progress report to the Discord channel of the team you're on. It should include things such as:
+Every week, by the time of our gathering, we expect you to submit a progress report to the Discord channel of the team you're on (e.g., if you're working on verification, you should submit to #verification. It should include things such as:
 
 * Things you learned, if anything
 * Progress you made on an issue (referencing specific issues), if any
@@ -55,11 +55,13 @@ Your manager will organize these, and use them to facilitate your work with Amy 
 
 # credit
 
-If you're registered for credit, we'll compute a grade by giving you `1 point` for every progress point you submit on time. There will be nine progress reports each quarter, for a total of `9 points`. Then, in the final week of the quarter, you'll submit written reflection of about 500 words, focused on what you learned this quarter. This will be worth `1 point`. Both of these submission types are pass/fail: if you do them, you get credit.
+Assessments are kept to a minimum; I want most of your attention to be on your contributions to the project, not on getting a grade.
+
+If you're registered for credit, we'll compute a grade by giving you `1 point` for every progress report you submit to Discord on time. There will be nine progress reports each quarter, for a total of `9 points`. Then, in the final week of the quarter, you'll submit written reflection of about 500 words to the #contributors channel on Discord, focused on what you learned this quarter. This will be worth `1 point`. Both of these submission types are pass/fail: if you do them, you get credit.
 
 We'll divide your total points by `10`, and then convert the percentage using the [Informatics grading scale](https://ischool.uw.edu/programs/informatics/curriculum/grading-scale). If you're registered for credit/no credit, you'll receive credit if: 1) you earned at least 8 points, and 2) you submitted the final reflection.
 
-Note: if you're not registered for credit, we still expect progress reports as part of participating in the commmunity.
+Note: if you're not registered for credit, we still expect progress reports as part of participating in the community.
 
 # onboarding
 

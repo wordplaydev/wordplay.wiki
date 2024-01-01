@@ -45,9 +45,11 @@ In the last meeting of the quarter (the week before finals week), we will:
 
 Every week, by the time of our gathering, we expect you to submit a progress report to the Discord channel of the team you're on (e.g., if you're working on verification, you should submit to #verification. It should include things such as:
 
-* Things you learned, if anything
-* Progress you made on an issue (referencing specific issues), if any
-* Help you need to proceed, if any
+* Everything you learned
+* Progress you made on an issue (referencing specific issues)
+* Help you need to proceed
+* Collaboration you did
+* Work you got approved
 
 If you have nothing to report, you should say so, and why.
 
@@ -57,9 +59,12 @@ Your manager will organize these, and use them to facilitate your work with Amy 
 
 Assessments are kept to a minimum; I want most of your attention to be on your contributions to the project, not on getting a grade.
 
-If you're registered for credit, we'll compute a grade by giving you `1 point` for every progress report you submit to Discord on time. There will be nine progress reports each quarter, for a total of `9 points`. Then, in the final week of the quarter, you'll submit written reflection of about 500 words to the #contributors channel on Discord, focused on what you learned this quarter. This will be worth `1 point`. Both of these submission types are pass/fail: if you do them, you get credit.
+You only have to do two things for credit:
 
-We'll divide your total points by `10`, and then convert the percentage using the [Informatics grading scale](https://ischool.uw.edu/programs/informatics/curriculum/grading-scale). If you're registered for credit/no credit, you'll receive credit if: 1) you earned at least 8 points, and 2) you submitted the final reflection.
+* Submit your weekly reports, starting in week 2 of the quarter, with your last report the last week before finals week. If you submit on time and have something to report, then you get 1 point per report. If its late or you have nothing to report, then you get 0 points.
+* Before our last meeting, submit a ~500 word reflection to #contributors, detailing what worked well about this quarter's workflow, and what should be improved. Amy will read these all in detail to revise the design of the workflow for the next quarter.
+
+Possible points sum to 10; we'll convert to a percent, and then convert to a grad point using the [Informatics grading scale](https://ischool.uw.edu/programs/informatics/curriculum/grading-scale). If you're registered for credit/no credit, you'll receive credit if: 1) you earned at least 8 points, and 2) you submitted the final reflection.
 
 Note: if you're not registered for credit, we still expect progress reports as part of participating in the community.
 

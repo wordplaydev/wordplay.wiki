@@ -40,11 +40,9 @@ There are many ways to contribute to the project:
 -   [Curate](curate)
 -   [Manage](manage)
 
-Pick one of those, carefully read through all of it, and ask questions about the role in the appropriate channel in Discord. If it sounds like something you want to do, or learn to do, then:
+Pick one or more of these, carefully read through the entire documents, and ask questions about the role in the appropriate channel in Discord. If it sounds like something you want to do, or learn to do, then:
 
-1. DM Amy on Discord with your GitHub username and the team you want to join.
-2. Follow the guidance in the corresponding document above to contribute.
+1. [Request contributor permissions](https://forms.gle/xCqCpR1pKi6gKWMG7)
+2. Follow the guidance in the corresponding documents above to contribute.
 
-It's okay to be overwhelmed at this point. There's a lot to learn, but that's okay! You've got a whole community of people here to help.
-
-And if you want to do something else, talk to Amy and we'll figure it out!
+It's okay to be overwhelmed at this point. There's a lot to learn, but that's okay! You've got a whole community of people here to help you onboard and learn.

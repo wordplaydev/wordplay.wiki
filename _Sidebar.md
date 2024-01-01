@@ -1,5 +1,6 @@
 ### Getting started
 
+* [Wordplaypen](wordplaypen)
 * [Contribute](contribute)
 * [Setup](setup)
 

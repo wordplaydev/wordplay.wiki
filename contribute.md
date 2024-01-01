@@ -24,10 +24,10 @@ After you're done with those steps, come back here.
 
 Now that you're set up, there are a few things you should start with:
 
-1.  Go through the entire Wordplay tutorial to learn the programming language and the interface. This is an essential step for any contribution, so you know what you're enhancing, fixing, localizing, etc.
+1.  Do the entire [Wordplay tutorial](https://wordplay.dev/learn) to learn the programming language and the interface. This is an essential step for any contribution, so you know what you're enhancing, fixing, localizing, etc.
 2.  Create an account and make a few Wordplay programs. Get used to what's possible to create with it.
 
-It's okay if you don't feel like you've mastered the language after the tutorial. The important part is that you have a sense of the scope of content, functionality, and possibilities.
+It's okay if you don't feel like you've mastered the language after the tutorial. The important part is that you have a sense of the scope of content, functionality, and possibilities, so you have context for your work.
 
 ## choose a role (~1 hour)
 

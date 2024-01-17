@@ -16,9 +16,10 @@ Once everything above is installed, try this command in a terminal:
 
 That should start a local Vite web server and give you a URL like `https://localhost:5173` for you to visit in your browser. You should now see the Wordplay website running on your device. If you don't, there's either a problem with your setup above or Wordplay. Don't worry, it's not your fault. Read any error messages you see, and ask if you need help.
 
-If you want to be able to test things like login and gallery features, you'll also need to run the Firebase emulator. You can start it with:
+If you want to be able to test things like login and gallery features that require authentication and a database, you'll also need to run the Firebase emulator:
 
-```npm run emu```
+* Install the [Firebase command line tools](https://firebase.google.com/docs/cli).
+* Then, run ```npm run emu``` to start the emulator.
 
 Almost everything will work like it does on the live website, but some things --- like logging in --- will be different. Write the #contributors channel on Discord if you're stuck.
 

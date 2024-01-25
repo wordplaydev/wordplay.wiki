@@ -35,7 +35,7 @@ At all other meetings:
 * Anyone can share "kudos", which is recognition for something that someone else did to help or support you.
 * After those opening updates, managers and their teams will gather and collaborate and Amy will be available for consultation on anything, including design approvals, implementation insights, and tutoring on any of the languages, frameworks, or other skills needed to make progress.
 
-In the last meeting of the quarter (the week before finals week), we will:
+In the last meeting of the quarter (during finals week), we will:
 
 * Have a snack potluck. Bring something to share!
 * Volunteer something you're proud of that you learned or contributed
@@ -43,17 +43,21 @@ In the last meeting of the quarter (the week before finals week), we will:
 
 # progress reports
 
-Every week, by the time of our gathering, we expect you to submit a progress report to the Discord channel of the team you're on (e.g., if you're working on verification, you should submit to #verification. It should include things such as:
+Every week, by the time of our gathering, we expect you to submit a progress report to the Discord channel of the team you're on (e.g., if you're working on verification, you should submit to #verification. It should follow this format:
 
-* Everything you learned
-* Progress you made on an issue (referencing specific issues)
-* Help you need to proceed
-* Collaboration you did
-* Work you got approved
+```
+Week [#, where the first week of the quarter is week 1]
+
+• What I learned: [insert details]
+• Progress: [insert issue #s you worked on ]
+• Help I need: [insert any help you need, if you haven't already posted a request in Discord or an issue]
+• Collaboration I did: [who did you work with?]
+• Work I got approved: [issues triaged, designs approved, PRs merged, etc.]
+```
 
 If you have nothing to report, you should say so, and why.
 
-Your manager will organize these, and use them to facilitate your work with Amy and others in the community.
+Your manager will mark these for credit, and use them to facilitate your work with Amy and others in the community.
 
 # credit
 

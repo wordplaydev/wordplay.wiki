@@ -36,7 +36,7 @@ We use [Playwright](https://playwright.dev/) for automating tests of the user ex
 
 Playwright essentially runs these tests in real Chromium, Firefox, and WebKit browser engines, helping to find cross-browser issues.
 
-All end-to-end tests are stored in `/tests`. Write new ones there, and ensure that new files you create have some coherent scope of functionality that they're testing.
+All end-to-end tests are stored in `/tests` and must end with the extension `test.ts` to be recognized by Playwright as tests. Write new ones there, and ensure that new files you create have some coherent scope of functionality that they're testing.
 
 Learn Playwright by reading it's [getting started](https://playwright.dev/docs/writing-tests) guide, and also its [best practices](https://playwright.dev/docs/best-practices) guide. You can also review the tests that have already been written in `/tests` as examples.
 

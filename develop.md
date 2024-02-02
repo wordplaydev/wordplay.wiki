@@ -6,7 +6,7 @@ Next, read [ARCHITECTURE.md](https://github.com/amyjko/wordplay/blob/main/ARCHIT
 
 After you've learned the architecture, here is how you'll work:
 
-First, when working, always have at least four terminals open, one with `npm run dev` (for interactive testing while you build), one with `npm run check` (to show any TypeScript errors), one with `npm run test` to (ensure you know when any tests fail), and one with `npm run locales` (to know when you've violated any localization rules). These are all important to run, so that you find issues before you commit or push anything.
+First, when working, always have at least four terminals open, one with `npm run dev` (for interactive testing while you build), one with `npm run check` (to show any TypeScript errors), one with `npm run test` to (ensure you know when any tests fail), one with `npm run locales` (to know when you've violated any localization rules), and one with `npm run schemas` (if you're changing any of the locale definitions, this is necessary to update the schemas for error checking). These are all important to run, so that you find issues before you commit or push anything.
 
 We use the [GitHub Flow](https://docs.github.com/en/get-started/quickstart/github-flow) branching strategy on this project. Here's what it looks like in practice:
 

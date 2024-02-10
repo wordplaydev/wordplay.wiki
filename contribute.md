@@ -44,5 +44,6 @@ Pick one or more of these, carefully read through the entire documents, and ask 
 
 1. [Request contributor permissions](https://forms.gle/xCqCpR1pKi6gKWMG7)
 2. Follow the guidance in the corresponding documents above to contribute.
+3. Go to the #choose-roles channel on Discord and indicate the role(s).
 
 It's okay to be overwhelmed at this point. There's a lot to learn, but that's okay! You've got a whole community of people here to help you onboard and learn.

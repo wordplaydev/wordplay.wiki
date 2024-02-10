@@ -12,3 +12,7 @@
 * [Verify](verify)
 * [Localize](localize)
 * [Curate](curate)
+
+### Infrastructure
+
+* [Discord](discord)

@@ -14,6 +14,7 @@ Let's start with expectations. These are important, because they set norms for y
 * **Protect each other**. If you're ill, don't come to our gatherings in person. If you see bullying of any kind, stop it. If you see someone attacking another student for their identity, call them out. This has to be a place where everyone is safe, physically, and emotionally. Good work can't happen if we aren't.
 * **Be present**. Attend in person unless you can't. Good reasons for not attending in person include: 1) being sick or 2) having a scheduling conflict.
 * **GitHub issues are ground truth**. You're welcome to use other platforms and tools to do your work, but all work should be represented by a GitHub issue. Create issues to represent your work, assign yourself to issues, and keep all of your work embedded in issues, as text and images. There should be no external links to personal accounts; such links break, making them useless for future contributors.
+* **Engage**. I expect you to be an engaged part of the community. Join the [UW CREATE](https://create.uw.edu/) and [DUB](https://dub.washington.edu) mailing lists, attend our seminars, and learn more about accessible computing and HCI. Maybe even fall in love with HCI, computing education, and accessibility research!
 
 # meetings
 

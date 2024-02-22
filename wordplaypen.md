@@ -1,8 +1,14 @@
+> [!WARNING]
+Wordplaypen's workflow changes each quarter, as we make improvements. If you're reading this before the quarter has started, expect some things to change to make the community work better.
+
 Welcome to Wordplaypen, the University of Washington local open source community of Wordplay contributors! This page will provide guidance on how to participate this quarter, whether you're registered for credit or volunteering. (If you're not a UW student, but you are local, most of this guide will still be helpful to you).
 
 Read through this whole guide before doing anything else, and ask questions if something is unclear (so we can make it clear).
 
 # expectations
+
+> [!NOTE]
+Don't skim these. They're the most important part of contributing.
 
 Let's start with expectations. These are important, because they set norms for your behavior, communication, and conduct in this community. Expect this to grow over time:
 

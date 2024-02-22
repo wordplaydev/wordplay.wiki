@@ -69,7 +69,7 @@ You only have to do two things for credit:
 * Submit your weekly reports, starting in week 2 of the quarter, with your last report the last week before finals week. If you submit on time and have something to report, then you get 1 point per report. If its late or you have nothing to report, then you get 0 points.
 * Before our last meeting, submit a ~500 word reflection to #contributors, detailing what worked well about this quarter's workflow, and what should be improved. Amy will read these all in detail to revise the design of the workflow for the next quarter.
 
-Possible points sum to 10; we'll convert to a percent, and then convert to a grad point using the [Informatics grading scale](https://ischool.uw.edu/programs/informatics/curriculum/grading-scale). If you're registered for credit/no credit, you'll receive credit if: 1) you earned at least 8 points, and 2) you submitted the final reflection.
+Possible points sum to 10; we'll convert to a percent, and then convert to a grade point using the [Informatics grading scale](https://ischool.uw.edu/programs/informatics/curriculum/grading-scale). If you're registered for credit/no credit, you'll receive credit if: 1) you earned at least 8 points, and 2) you submitted the final reflection.
 
 Note: if you're not registered for credit, we still expect progress reports as part of participating in the community.
 

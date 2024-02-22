@@ -12,6 +12,7 @@
 * [Verify](verify)
 * [Localize](localize)
 * [Curate](curate)
+* [Facilitate](facilitate)
 
 ### Infrastructure
 

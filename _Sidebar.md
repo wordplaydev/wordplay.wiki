@@ -12,7 +12,12 @@
 * [Verify](verify)
 * [Localize](localize)
 * [Curate](curate)
+
+### Leadership roles
+
+* [Coordinate](coordinate)
 * [Facilitate](facilitate)
+
 
 ### Infrastructure
 

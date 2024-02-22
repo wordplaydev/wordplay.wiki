@@ -5,8 +5,8 @@ Here are the (always evolving) responsibilities of the role:
 * Attend the weekly Wordplaypen meetups. Make sure that people without access the building (e.g. non-registered, non-UW students) have access to the space.
 * Gather feedback from contributors about workflows, policies, culture, and more, and synthesize that feedback into revisions on this wiki to describe revised processes and policies.
 * Make Discord a welcoming place to be by welcoming newcomers, helping newcomers them find the right channels to be on and set up their roles, celebrating people's accomplishments, and moderating the space.
-* Collaborate with the research team to gather, analyze, and report insights about the contributor community as part of research projects.
-* Take on any other roles you're excited about as a contributor. This is a good way of seeing the community from other perspectives.
+* Collaborate with the research team to gather, analyze, and report insights about the contributor community as part of research projects, as well as advance other research priorities captured in issues with research tags.
 * Attend LCI research meetings and Wordplay research meetings weekly in order to learn about research, and further the project's research.
+* Take on any other roles you're excited about as a contributor. This is a good way of seeing the community from other perspectives.
 
 This list of responsibilities will likely change and adapt as the project's needs change.

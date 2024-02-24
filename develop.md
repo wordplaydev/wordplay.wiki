@@ -47,7 +47,7 @@ Review [available issues](https://github.com/amyjko/wordplay/issues), searching 
 
 You might also want to look for issues that have no assignee. If you find an issue you're excited about that does have assignees, find them in Discord and see if you can collaborate with them.
 
-> [!NOTE]
+> [!IMPORTANT]
 If an issue is labeled `needs design`, it's not ready to build, so if you want to work on it, you should find a designer to collaborate with, or act as its designer
 
 Once you've found an issue, assign yourself to and comment on the issue, so everyone knows that you're the point of contact for it, and write a comment explaining your plans, so people know that you've chosen it.

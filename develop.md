@@ -18,6 +18,7 @@ There are many things you need to know before you can contribute to the platform
 * Javascript ([learn](https://javascript.info/))
 * TypeScript ([learn](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html))
 * Svelte/SvelteKit ([learn](https://learn.svelte.dev/tutorial/welcome-to-svelte))
+* Git ([learn](https://gitimmersion.com/))
 
 Use the learn links above to make sure you know the key ideas behind each of those languages and technologies.
 
@@ -78,6 +79,8 @@ Fix the defect, or build the feature. Talk to everyone who might have a stake in
 As you work, if you feel you've made progress, make a commit that describes your progress. It's okay to have multiple commits as long as the last one explicitly references the issue you worked on, so that GitHub automatically closes the issue when your fix is merged. The `main` branch is likely to change as you work. 
 
 Regularly switch back to the `main` branch and run `git pull` to get recent changes to main. Switch back to your branch and run `git rebase main` to replay your commits over any changes to main that have happened since you branched from it. You may see merge conflicts; these are cases where you changed something that was also changed in main, so you'll have to communicate with whoever made the changes to ensure you're reconciling the conflicts correctly.
+
+Some issues involve adding or modifying localization strings. If that applies to your issue, make sure to read the [localize](localize) guide, so that you properly mark strings in other locales out of date or unwritten.
 
 Ensure your final commit has `Fixed #[issue number]` in it, so GitHub will automatically close the issue when it is merged into `main`.
 

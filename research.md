@@ -1,7 +1,7 @@
 > [!NOTE]
 This list of responsibilities will likely change and adapt as the project's needs change.
 
-Hello potential facilitator! This page describes the facilitator role. You're only eligible for this role if Amy has invited to as a facilitator, usually as an graduate or undergraduate research assistant. It caries more responsibilities than most roles, and requires more onboarding.
+Hello research! This page describes the research assistant role. You're only eligible for this role if Amy has invited to as a researcher, usually as an undergraduate research assistant. It caries more responsibilities than most roles, and requires more onboarding.
 
 Here are the (always evolving) responsibilities of the role.
 

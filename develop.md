@@ -15,7 +15,7 @@ There are many things you need to know before you can contribute to the platform
 
 * HTML ([learn](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML))
 * CSS ([learn](https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps))
-* Javascript ([learn](https://javascript.info/)]
+* Javascript ([learn](https://javascript.info/))
 * TypeScript ([learn](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html))
 * Svelte/SvelteKit ([learn](https://learn.svelte.dev/tutorial/welcome-to-svelte))
 

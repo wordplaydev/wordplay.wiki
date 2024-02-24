@@ -1,6 +1,6 @@
 We're so excited to have your help curating great examples! Curators have three jobs:
 
-* Writing Wordplay projects that illustrate how to use Wordplay, share useful design patterns, and illustrate the platforms principles (accessibility, localization, playfulness). 
+* Creating Wordplay projects that illustrate how to use Wordplay, share useful design patterns, and illustrate the platforms principles (accessibility, localization, playfulness). 
 * It's also about ensuring that the content on the website follows our content moderation guidelines.
 * Moderating our official Discord.
 

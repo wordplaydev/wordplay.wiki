@@ -1,6 +1,5 @@
 ### Getting started
 
-* [Wordplaypen](wordplaypen)
 * [Contribute](contribute)
 
 ### Roles
@@ -16,7 +15,6 @@
 
 * [Coordinate](coordinate)
 * [Facilitate](facilitate)
-
 
 ### Infrastructure
 

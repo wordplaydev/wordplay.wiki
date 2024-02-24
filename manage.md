@@ -5,7 +5,7 @@ This role is only for students participating in Wordplaypen. Other contributors 
 
 Management, unlike the other roles in the community, has a broad scope, with many different distinct activities involved. What binds them together are the goal of helping others get their work done. It is crucial that you teach responsibility for each of this seriously; others depend on you to model our code of conduct fully in order for the rest of the community to work.
 
-There are **** kinds of responsibilities:
+Here are your responsibilities:
 
 # Support
 

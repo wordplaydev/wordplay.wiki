@@ -33,15 +33,22 @@ Let's start with expectations. These are important, because they set norms for y
 
 - [ ] **Be critical**. This project only improves if you report things that aren't working. That includes things you think are design flaws, usability and accessibility problems, defects, complexities, and even this documentation. It's up to all of us to notice when something could be better. [Report all issues](https://github.com/wordplaydev/wordplay/issues) here in GitHub.
 
-## Learn and set up your environment
+## Learn
 
 Before you can contribute, there are several things you need to install and configure in order to run Wordplay on your device:
 
 - [ ] Complete the entire [Wordplay tutorial](https://wordplay.dev/learn) to learn the programming language and the interface. This is an essential step for any contribution, so you know what you're enhancing, fixing, localizing, etc.
 - [ ] Create an account, explore examples in the galleries, and make a few Wordplay programs. Get used to what's possible to create with it.
-- [ ] [Setup](setup)
 
 It's okay if you don't feel like you've mastered the language after the tutorial. The important part is that you have a sense of the scope of content, functionality, and possibilities, so you have context for your work.
+
+## Setup
+
+Now that you have a sense of the platform
+
+- [ ] Complete the [setup](setup) steps to configure your device with all the necessary software to run Wordplay locally and contribute.
+
+There are a few ways this can go wrong; reach out on Discord `#contributors` if you get stuck.
 
 ## Choose a role
 
@@ -56,9 +63,9 @@ There are many ways to contribute to the project:
 
 Pick one or more of these, carefully read through the entire documents, and ask questions about the role in the appropriate channel in Discord. If it sounds like something you want to do, or learn to do, then:
 
-- [ ] [Request contributor permissions](https://forms.gle/xCqCpR1pKi6gKWMG7)
+- [ ] [Request contributor permissions](https://forms.gle/xCqCpR1pKi6gKWMG7) so you can contribute on GitHub. This is a manual process, so it may take a day or so for us to send an invite.
 - [ ] Read the guidelines for your role(s) the corresponding documents above.
+- [ ] In Discord, update your server nickname in _"Edit Server Profile"_ to `"Your Name (github-username)"` (e.g., Amy's is `"Amy J. Ko (amyjko)` so people can find you between the two platforms.
 - [ ] Go to the #choose-roles channel on Discord and indicate the role(s) you've chosen
-- [ ] In Discord, update your server nickname to `"Your Name (github-username)"` (e.g., Amy's is `"Amy J. Ko (amyjko)` so people can find you between the two platforms.
 
 It's okay to be overwhelmed at this point. There's a lot to learn, but that's okay! You've got a whole community of people here to help you onboard and learn.

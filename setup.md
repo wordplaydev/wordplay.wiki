@@ -23,6 +23,8 @@ That should start a local Vite web server and give you a URL like `https://local
 
 # Stay in Sync
 
+Wordplay's code and dependencies are always changing, so it's important to run these two commands every once in a while, to make sure you're in sync with the `main` branch:
+
 ```
 git pull
 npm ci
@@ -38,8 +40,3 @@ If you want to be able to test things like login and gallery features that requi
 - [ ] Then, run ```npm run emu``` to start the emulator.
 
 Almost everything will work like it does on the live website, but some things --- like logging in --- will be different. Write the #contributors channel on Discord if you're stuck.
-
-Finally -- and this is key -- Wordplay's code and dependencies are always changing, so it's important to run these two commands every once in a while, to make sure you're in sync with the `main` branch:
-
-
-If you made it this far, you're all set up! Go back to the page for your role to see next steps.

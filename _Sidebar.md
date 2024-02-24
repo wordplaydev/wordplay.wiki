@@ -20,5 +20,6 @@
 
 ### Infrastructure
 
+* [Node, VSCode, and Git](setup)
 * [Discord](discord)
 * [Firebase](Firebase)

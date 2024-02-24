@@ -98,12 +98,3 @@ npm ci
 ```
 
 The first command pulls new Wordplay code from GitHub and also new code that Wordplay depends on. Think of this like any other software update. Note: don't do a `npm update`: that will change the versions of installed dependencies, and we want to do that intentionally. `ci` will preserve dependencies.
-
-# Install Firebase (optional)
-
-If you want to be able to test things like login and gallery features that require authentication and a database, you'll also need to run the Firebase emulator:
-
-- [ ] Install the [Firebase command line tools](https://firebase.google.com/docs/cli).
-- [ ] Then, run ```npm run emu``` to start the emulator.
-
-Almost everything will work like it does on the live website, but some things --- like logging in --- will be different. Write the #contributors channel on Discord if you're stuck.

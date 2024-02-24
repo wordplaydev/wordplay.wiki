@@ -1,7 +1,7 @@
-So you want to help manage the project? That's great! There's a lot to manage. 
-
 > [!NOTE]
 This role is only for students participating in Wordplaypen. Other contributors are expected to manage themselves.
+
+So you want to help manage the project? That's great! There's a lot to manage. 
 
 Management, unlike the other roles in the community, has a broad scope, with many different distinct activities involved. What binds them together are the goal of helping others get their work done. It is crucial that you teach responsibility for each of this seriously; others depend on you to model our code of conduct fully in order for the rest of the community to work.
 

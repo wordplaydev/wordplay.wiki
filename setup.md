@@ -1,12 +1,10 @@
-All roles will likely require setting up an environment that lets you run Wordplay locally, on your device. That requires installing a bunch of stuff, including a code editor, the Wordplay repository, and the many dependencies that Wordplay has. Here is the current list of required installs:
+Most roles require setting up an environment on your device that lets you run Wordplay locally. That requires installing a bunch of stuff, including a code editor, the Wordplay repository, and the many dependencies that Wordplay has. Here is the current list of required installs:
 
 >[!NOTE]
 Do each of these steps carefully, reading every prompt and error message. Do not rush. Developer tools tend to be poorly designed, and assume a lot of prior knowledge, so it's important to understand each step and decision in these setups.
 
 # Install
 
-- [ ] Join the [Wordplay Discord](https://discord.gg/Jh2Qq9husy) and make sure you're on the #contributors channel.
-- [ ] If you don't have a GitHub account, create one, and make note of your username.
 - [ ] **Install Node**. If you don't have `node` installed, [install it](https://nodejs.org/en/download). And if you don't know if you do, you probably don't. It won't hurt to install it again. This allows you to install all of the packages that Wordplay depends on to run. Ensure you give Node proper permissions to update and delete packages as necessary; read each prompt carefully.
 - [ ] **Install VS Code**. If you don't have VS Code installed, [install it](https://code.visualstudio.com/). It's a popular code editor, and the one we most recommend for contributing. It also has the best support for TypeScript and Svelte of any editor.
 - [ ] **Install VS Code Extensions**. At a minimum, you'll want "Prettier" (which ensures consistent code formatting) and "Svelte for VS Code" (which adds Svelte language features to VS Code). 
@@ -31,12 +29,3 @@ npm ci
 ```
 
 The first command pulls new Wordplay code from GitHub and also new code that Wordplay depends on. Think of this like any other software update. Note: don't do a `npm update`: that will change the versions of installed dependencies, and we want to do that intentionally. `ci` will preserve dependencies.
-
-# Install Firebase (optional)
-
-If you want to be able to test things like login and gallery features that require authentication and a database, you'll also need to run the Firebase emulator:
-
-- [ ] Install the [Firebase command line tools](https://firebase.google.com/docs/cli).
-- [ ] Then, run ```npm run emu``` to start the emulator.
-
-Almost everything will work like it does on the live website, but some things --- like logging in --- will be different. Write the #contributors channel on Discord if you're stuck.

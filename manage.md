@@ -26,14 +26,6 @@ Tracking work is crucial to open source projects; without this, we can end up du
 
 - [ ] **Create issues**. If you find that a contributor you supervise is doing work, but doesn't have an issue for it, collaborate with them to make an issue, and ensure it has the right assignees and labels. This is crucial to make sure we can track the work being done.
 
-# Facilitate
-
-When we meet in-person, there are many things required for a successful gathering:
-
-- [ ] **Ensure room access**. Before our weekly gathering starts, ensure everyone has access to where we are meeting (since buildings lock). Take turns with other managers to ensure that no one is waiting outside, monitoring Discord for people who are trapped outside. Greet people when they come. You can come down at our start time, and then monitor Discord for any late arrivals.
-
-- [ ] **Facilitate remote participation**. During gatherings, if someone has to be remote because of illness, caregiving, or transportation conflicts, be their avatar during the gathering, so they can engage.
-
 # Improve
 
 We depend on you to identify improvements to the project, since you're closest to seeing what's working and what's not.

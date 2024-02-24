@@ -1,0 +1,1 @@
+Do you find something confusing on this page? Submit a [maintenance issue](https://github.com/wordplaydev/wordplay/issues/new?assignees=&labels=maintainability,needs+triage&projects=&template=maintenance.md&title=), so we can improve it.

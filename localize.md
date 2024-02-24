@@ -1,6 +1,6 @@
-Welcome! Our goal is to support **all of the world's written languages**, and that definitely isn't going to happen without your help.
+Welcome! Our goal is to support **all of the world's written languages**, and that definitely isn't going to happen without your help. This guide will help you contribute.
 
-Let's start with some key principles and then we'll get into the technical details for how to contribute.
+First, let's discuss some key principles:
 
 -   **We expect redesign** as part of localization.
     Every new language is going to surface new defects and new requirements for the platform, which might mean bug fixes, and changes to the interface, interaction design, even to the programming language.
@@ -17,23 +17,34 @@ Let's start with some key principles and then we'll get into the technical detai
     Another example is the need for [plain language](https://www.plainlanguage.gov/about/definitions/), which can be essential for people with cognitive or intellectual disabilities, or low reading literacy.
     That means keeping writing clear, concise, and organized, even when you're writing in the voice of a character (as is often the case in Wordplay).
 
-If all of those sound right to you, and you're still excited to contribute, let's get started!
+Let's talk about how to contribute.
 
-## collaborating
+> [!NOTE]
+We're always trying to find ways to make localization easier. If you think of ideas for how to improve the process below, [report a maintenance issue](https://github.com/wordplaydev/wordplay/issues/new/choose).
 
-First, make sure you find the corresponding GitHub issue for the locale, so we can have discussions there about it, and you can find others working on it, and figure out what branch everyone is working in. That issue won't close until the first draft of the locale is complete, so consider it a long lived place for discussion. 
+# Choose a locale
 
-If there isn't an issue for the language you're working on, make one! Comment on the issue, asking Amy to assign it to you; congratulations, you're now the lead! If someone is already the leader, coordinate with them to figure out how to help.
+Wordplay's localization is organized pairs of languages and regions, which we call **locales**. For example, a locale might be `es-MX`, which means "Mexican Spanish". What language and locale do you want to work on? Ideally, it's one you're fluent in, so you can write high quality labels, documentation, and tutorial content.
 
-If you are the leader, here are the key best GitHub practices for starting a locale:
+# Find collaborators
 
-* Create a single branch to represent the locale work, so everyone who contributes has a single place they can make commits or submit pull requests. There shouldn't be multiple localization branches that have to be merged together later; all of the work should happen in a single branch.
-* Regularly rebase on `main` to pull in any changes to the locale definition. This is key, as new features often generate new keys that need translation.
-* Run `npm run locales` regularly and look for yellow squiggles in VS code, to ensure you aren't violating any of the localization rules. Don't submit a locale for merging that has errors.
-* Push frequently to your branch, so others can pull in your changes.
-* Coordinate with your collaborators on which sections each person is working on; use the keys in the JSON file (e.g. "I'm working on `ui > page > login`")
+Before you do anything else, find out who else might want to work on the locale with you. Having other people to edit your writing is essential to high quality writing, and it's often helpful to discuss translations with others to get multiple perspectives on word choice, concepts, and cultural metaphors and idioms.
 
-## editing
+One way to find others is to join a Wordplaypen meetup and network with the other folks localizing. Another is to write in #localize in Discord and see who else might be working on the locale.
+
+# Find or create an issue
+
+Search the project's issues to see if there is an issue already corresponding to the locale, or a specific issue marking an enhancement or defect. If there isn't one, create an issue, so everyone can know that you're working on it and they can find you. If you create an issue for a whole locale, that issue won't until the first draft of the locale is complete, so consider it a long lived place for discussion. 
+
+Run `npm run locales` to see if there are any unwritten strings for your locale. If there are, create an issue to represent your work, and then follow the steps below to write those strings.
+
+# Branch
+
+Determine if there is already a branch for the issue. If there is, that's where you'll be doing your edits.
+
+If there isn't, identify who is leading the group of people working on the locale, identify the manager in charge, and have them create a branch to represent the locale work, with the format `issuenumber-language-region` (e.g., 323-en-US), so everyone who contributes has a single place they can make commits or submit pull requests. There shouldn't be multiple localization branches that have to be merged together later; all of the work should happen in a single branch.
+
+# Write
 
 Until we manage to build some better web-based tools for localization, contributing localizations currently requires using the tools that software developers use to build Wordplay.
 This isn't ideal, so hopefully these instructions make it as easy as possible.
@@ -62,7 +73,7 @@ The recommended editing setup is as follows:
 
 Now, let's talk about how these files are structured!
 
-### locale files
+## Locale files
 
 The `[language].json` file mostly refers to text that appears in the Wordplay interface.
 If you (can) hover over any of the terms in this file, you may see some description of what the text should contain. If you don't, it means we're still working on writing those descriptions.
@@ -105,7 +116,7 @@ All strings in the locale file support a **template** syntax, which allows for a
     -   `"]]"`
     -   `"||"`
 
-### tutorial files
+## Tutorial files
 
 The `[language]-tutorial.json` file refers exclusively to the structure of the tutorial. There is no template for this, as tutorials will likely reflect the structure of the English tutorial, which is about 20,000 words of English. Therefore, it's best to copy and paste it or another translation and start from it. You could write an entirely different play, and for some languages and cultures, that might make sense! That said, the structure, content, and sequence of the play was carefully constructed to teach the Wordplay programming language, so it's best to think carefully about how to deviate from its structure.
 
@@ -128,7 +139,7 @@ Finally, a scenes `lines`: this is a list of one of three kinds of things:
     -   All remaining items are individual paragraphs that appear in a character's speech bubble. So if you want a new paragraph, add a separate string in the list. **Note**: all dialog is treated the same as `doc` fields in the locale, so you can format text in all the same ways, including rich text formatting, web links, concept links, and code examples.
 -   **Performance** Just like the performances in the `acts` and `scenes`. The key difference, however, is that these persist: whatever performance is included as a line will be shown until a new performance is reached in the play.
 
-### rich text
+## Rich text
 
 All `doc` fields in the locale (and all dialog) can use the following formatting syntax:
 
@@ -147,7 +158,17 @@ In the locale and tutorial files, you can also separate paragraphs by using an a
 
 Code that is alone in a paragraph shows its output. Code that is inline in a paragraph just shows the code. Create multiline code either by using `\n` in a string, or for better readability, as an array of strings, where each string is on a line: `["a: 'line one'", "b: a + 'line two'"]`.
 
-### verifying
+# Stay in sync
+
+As you write, there may be changes to the `main` branch, and others may contribute commits to your locale's branch.
+
+* Regularly run `git pull` in your branch, to pull in changes from your collaborators.
+* Regularly run `git rebase main` while in your branch. This will replay your edits on the latest `main` branch, so that you have the latest code. This is key, as new features often generate new keys that need translation.
+* Run `npm run locales` in a terminal in VS Code and for yellow squiggles in VS code, to ensure you aren't violating any of the localization rules. Don't submit a locale for merging that has errors.
+* Commit and push frequently to your branch, so others can pull in your changes.
+* Coordinate with your collaborators on which sections each person is working on; use the keys in the JSON file (e.g. "I'm working on `ui > page > login`")
+
+# Verifying
 
 So you've written a bit of translation and want to make sure you followed all the rules above?
 
@@ -165,7 +186,7 @@ Keep chipping away at your translation until there are no more problems.
 
 Finally, part of fully testing your localization is checking strings in the application itself. View them as a creator would and ensure they make sense in context, and don't have layout issues. Correcting these may require changing the application, so either identify and make the needed change yourself or recruit a developer to collaborate with.
 
-## fonts
+# Fonts
 
 An important part of supporting a language is finding fonts that support the language. Unfortunately, there aren't many outside the Latin character set. Fortunately, there are Noto fonts for most scripts. Find multiple open and free fonts that are appropriate, including the Noto font that supports the script, and any others you can find. The best place for these is [Google Fonts](https://fonts.google.com).
 
@@ -177,16 +198,10 @@ If you're comfortable with it, download the font, add the metadata to `Fonts.ts`
 
 If the above is outside your skillset, ask someone else to do it before submitting your locale for final revision. We don't want to launch a locale without proper font support!
 
-## submitting
-
-It's best to submit your revisions in chunks, rather than all at once. After all, a lot can change in the `main` branch while you're editing. Here are a few tips:
-
--   Sync with main regularly by doing a `git pull` in the `main` branch, then in your localization branch, running `git rebase main`. That will replay your commits over all the changes that have happened in main since you branched.
-
--   Submit pull requests for chunks of work you finish, as described below.
+# Submit a pull request (PR)
 
 Ready to submit your localization for review?
-We prefer you use a GitHub pull request.
+Submit a GitHub pull request.
 You can set up [an extension in VS Code](https://github.blog/2019-01-07-create-pull-requests-in-vscode/) that makes this a bit easier.
 
 When you write your request, hopefully you've already been in contact with Amy, and so it isn't a surprise (though surprise locales are welcome).
@@ -197,13 +212,4 @@ Have them read it for any clarity issues before you submit, just as you would fo
 
 If everything looks good, we'll incorporate your draft, update [SupportedLanguages](https://github.com/amyjko/wordplay/blob/main/src/locale/SupportedLanguages.ts) so that the world can see your writing, and then hopefully release it soon.
 
-## maintaining
-
-Wait, don't go!
-We really appreciate your contribution, but we're likely going to need ongoing maintenance.
-For example, suppose we add a new language feature, and so there's new documentation to write.
-Or say we change the behavior of some aspect of the language, and so documentation has to change.
-
-When this happens, we'll take all past contributors to localization and ask them to review the changes and update locales accordingly, so text is up to date with any changes.
-
-If you can't contribute anymore, consider seeing if you can recruit someone who can.
+Once you're done, go back to the beginning and do some more localizing!

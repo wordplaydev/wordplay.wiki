@@ -37,18 +37,10 @@ Let's start with expectations. These are important, because they set norms for y
 
 Before you can contribute, there are several things you need to install and configure in order to run Wordplay on your device:
 
-- [ ] Complete the entire [Wordplay tutorial](https://wordplay.dev/learn) to learn the programming language and the interface. This is an essential step for any contribution, so you know what you're enhancing, fixing, localizing, etc.
+- [ ] Complete the [Wordplay tutorial](https://wordplay.dev/learn) to learn the programming language and the interface. This is an essential step for any contribution, so you know what you're enhancing, fixing, localizing, etc.
 - [ ] Create an account, explore examples in the galleries, and make a few Wordplay programs. Get used to what's possible to create with it.
 
 It's okay if you don't feel like you've mastered the language after the tutorial. The important part is that you have a sense of the scope of content, functionality, and possibilities, so you have context for your work.
-
-## Setup
-
-Now that you have a sense of the platform
-
-- [ ] Complete the [setup](setup) steps to configure your device with all the necessary software to run Wordplay locally and contribute.
-
-There are a few ways this can go wrong; reach out on Discord `#contributors` if you get stuck.
 
 ## Choose a role
 
@@ -67,5 +59,3 @@ Pick one or more of these, carefully read through the entire documents, and ask 
 - [ ] Read the guidelines for your role(s) the corresponding documents above.
 - [ ] In Discord, update your server nickname in _"Edit Server Profile"_ to `"Your Name (github-username)"` (e.g., Amy's is `"Amy J. Ko (amyjko)` so people can find you between the two platforms.
 - [ ] Go to the #choose-roles channel on Discord and indicate the role(s) you've chosen
-
-It's okay to be overwhelmed at this point. There's a lot to learn, but that's okay! You've got a whole community of people here to help you onboard and learn.

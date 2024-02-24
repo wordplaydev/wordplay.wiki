@@ -22,6 +22,10 @@ Let's talk about how to contribute.
 > [!NOTE]
 We're always trying to find ways to make localization easier. If you think of ideas for how to improve the process below, [report a maintenance issue](https://github.com/wordplaydev/wordplay/issues/new/choose).
 
+# Setup
+
+Follow the [setup](setup) instructions to configure VS Code and other tools so that you can contribute localizations.
+
 # Choose a locale
 
 Wordplay's localization is organized pairs of languages and regions, which we call **locales**. For example, a locale might be `es-MX`, which means "Mexican Spanish". What language and locale do you want to work on? Ideally, it's one you're fluent in, so you can write high quality labels, documentation, and tutorial content.

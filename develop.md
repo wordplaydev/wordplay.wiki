@@ -19,6 +19,8 @@ There are many things you need to know before you can contribute to the platform
 * TypeScript ([learn](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html))
 * Svelte/SvelteKit ([learn](https://learn.svelte.dev/tutorial/welcome-to-svelte))
 
+Use the learn links above to make sure you know the key ideas behind each of those languages and technologies.
+
 Additionally, you'll need to learn how Wordplay is architected. To do that, read [ARCHITECTURE.md](https://github.com/amyjko/wordplay/blob/main/ARCHITECTURE.md), which overviews all of the major components in the Wordplay implementation. and key dependencies. If you're working in a specific part of Wordplay's implementation, it's okay to just read the subsections that are relevant. 
 
 Finally, you'll want to learn the [GitHub Flow](https://docs.github.com/en/get-started/quickstart/github-flow) branching strategy, since that is how we organize our work. The gist is that we organize our work around issues, we create a branch for the issue we're working on, and when the branch is ready for production, you'll submit a pull request to merge the branch into our `main` branch, for release. (We'll cover this in more detail below).

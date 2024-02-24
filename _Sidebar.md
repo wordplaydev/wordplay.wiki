@@ -14,7 +14,7 @@
 ### Leadership roles
 
 * [Coordinate](coordinate)
-* [Facilitate](facilitate)
+* [Facilitate](research)
 
 ### Infrastructure
 

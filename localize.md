@@ -38,9 +38,13 @@ One way to find others is to join a Wordplaypen meetup and network with the othe
 
 # Find or create an issue
 
-Search the project's issues to see if there is an issue already corresponding to the locale, or a specific issue marking an enhancement or defect. If there isn't one, create an issue, so everyone can know that you're working on it and they can find you. If you create an issue for a whole locale, that issue won't until the first draft of the locale is complete, so consider it a long lived place for discussion. 
+There are three kinds of issues you can work on:
 
-Run `npm run locales` to see if there are any unwritten strings for your locale. If there are, create an issue to represent your work, and then follow the steps below to write those strings.
+* Create an entirely new locale for a language and region pair that isn't yet supported. If you're doing this, ensure there aren't people already working on one by asking in Discord #localize, and checking for existing issues.
+
+* Find defects or unfinished work for the language and region that you want to work on. Search the issues to see if there is an issue already corresponding to the locale, or a specific issue marking an enhancement or defect. 
+
+* Run `npm run locales` to see if there are any unwritten strings for the locale you want to work on. If there are, create an issue to represent your work, and then follow the steps below to write those missing our out of date strings.
 
 # Branch
 

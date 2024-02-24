@@ -2,7 +2,6 @@
 
 * [Wordplaypen](wordplaypen)
 * [Contribute](contribute)
-* [Setup](setup)
 
 ### Roles
 

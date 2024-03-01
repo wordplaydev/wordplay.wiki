@@ -37,9 +37,11 @@ If you are enable to talk to stakeholders directly, study other existing researc
 
 As you research need, you're going to generate concrete ideas. Your job is to envision concrete designs or redesigns that address the problem, and capture them in the GitHub issue's **main body text** (not in comments). Include any sketches as images with descriptions. 
 
-**Do not link PDF**. PDFs are not accessible to people who use screen readers without significant effort, and so anyone trying to read your design with a screen reader will not be able to. Do not link to external web links, as links bit rot and have permissions barriers. Everything must be embedded as accessible text and images in the main body of the issue.
+**Do not link to PDFs**. PDFs are not accessible to people who use screen readers without significant effort, and so anyone trying to read your design with a screen reader will not be able to. Do not link to external web links, as links bit rot and have permissions barriers. Everything must be embedded as accessible text and images in the main body of the issue.
 
-**Do not link Fimga designs**. It's okay to create interface designs in Figma, and include them as images with alt text, but we do not want external links in issues, as permissions change, designs get deleted. We need a self-contained archive of the proposal in an issue.
+**Do not link to Fimga designs unless also including screenshots from GitHub**. It's okay to create interface designs in Figma, and include them as images with alt text, but we do not want external links in issues, as permissions change, designs get deleted. We need a self-contained archive of the proposal in an issue.
+
+**Do not link to Google Docs**. All text and content should be in GitHub issues, so everyone has full context for the discussion and proposals. The communicate can't count on random Google Docs linked to your personal accounts to being available in the future, but we can count on GitHub comments being available.
 
 When you have a design sketch, consult with developers (including Amy) on the feasibility of the design. They may have perspectives on what is and isn't possible, or questions that your sketch does not yet answer.
 

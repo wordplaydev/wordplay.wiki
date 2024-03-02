@@ -1,6 +1,7 @@
 ### Getting started
 
 * [Contribute](contribute)
+* [Governance](governance)
 
 ### Roles
 

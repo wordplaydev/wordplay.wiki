@@ -10,9 +10,9 @@ Organizing all of that is challenging, and always changing, but this is where yo
 
 For transparency, below you'll see our upcoming meeting agendas.
 
-Meeting minutes
+# Meeting minutes
 
-### March 6th, 2024
+## March 6th, 2024
 
 (Asynchronous, Amy traveling)
 

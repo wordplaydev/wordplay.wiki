@@ -16,6 +16,10 @@ For transparency, below you'll see our upcoming meeting agendas.
 
 * CHI 2024 research paper ideas: a community survey to evaluate the justice aspects of the project?
 * Are GitHub, Discord, and Google Drive serving our needs? Do we need to change how we're using them, or change which tools we're using, to better achieve our community goals?
+* Revising weekly progress report practice, changing wording
+* How to assign managers and how to define their roles
+* Improvements to the onboarding slide deck
+* Students dropping off in contributions at end of quarter
 
 ## March 6th, 2024
 

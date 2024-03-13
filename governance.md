@@ -12,14 +12,38 @@ For transparency, below you'll see our upcoming meeting agendas.
 
 # Meeting minutes
 
-## March 13th, 2024
+## Next meeting
 
 * CHI 2024 research paper ideas: a community survey to evaluate the justice aspects of the project?
+
+## March 13th, 2024
+
 * Are GitHub, Discord, and Google Drive serving our needs? Do we need to change how we're using them, or change which tools we're using, to better achieve our community goals?
+  * Pros of Discord: chat for collaboration, organized channels, students knows, bots and plugins
+  * Cons of Discord: no project management, weekly thread management
+  * DECISION (Rayana): Move public section to the top, remove welcome to server message, make a dedicated welcome channel, remove inactive contributors with pruning, manually assign roles after contract accepted, potential bots
 * Revising weekly progress report practice, changing wording
+  * Progress reports have helped with some accountability
+  * DECISION (Amy): One possibility is a weekly 1-sentence celebratory post at the beginning of meetups
+  * DECISION (Amy): Decisions and proposals go in GitHub comments, create Discord channels for issues
+  * DECISION (Amy): Reconsider manager role
 * How to assign managers and how to define their roles
+  * Lots of root causes of lack of motivation for good communication
+  * Some gaps in communication skills
+  * Some create their own structures, but avoid interacting with people not on their issue
+  * Another idea is to have returning contributors serve as managers or people facilitating onboarding
+  * Lots of learning of GitHub that's not well scaffolded
+  * DECISION (Amy): Provide GitHub 101 basics somewhere; still dependent on them to learn.
+  * DECISION (Amy): Think about pre-requisites and how to better articulate them.
+  * DECISION (Amy): Wordplay "peer mentors", returning people to welcome, orient, teach
 * Improvements to the onboarding slide deck
+  * DECISION (Amy): Some bullets instead of paragraphs, post on the wiki
 * Students dropping off in contributions at end of quarter
+  * Some students overcommit
+  * Some students may benefit from more structure, external incentives
+  * Maybe address motivations to contribute?
+  * Some need to address accountability
+  * DECISION (Amy): Students craft contract by week 3-4, Amy and team approves contracts, or asks for revisions, then students who signed up for credit are held to them to provide evidence by the end of the quarter.
 
 ## March 6th, 2024
 

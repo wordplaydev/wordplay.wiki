@@ -1,5 +1,7 @@
 We're so excited to have your help curating great examples! Curators have the overall responsibility of creating content and culture to help our community thrive. You'll have three jobs, described below.
 
+A major part of this role is becoming knowledgeable about how to write programs in Wordplay. This knowledge will help you create examples, answer others' questions about the language, and evaluate the content that others create for content violations. Learning a new programming language takes time, so don't worry if you don't understand it right away!
+
 # Create examples
 
 We want to create rich Wordplay examples that inspire students to create their own projects. Your goal is to create interesting examples that illustrate design patterns, functionality, and ideas not yet illustrated on the platform. This means becoming an expert on the Wordplay programming language and platform.

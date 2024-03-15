@@ -33,6 +33,20 @@ Let's start with expectations. These are important, because they set norms for y
 
 - [ ] **Be critical**. This project only improves if you report things that aren't working. That includes things you think are design flaws, usability and accessibility problems, defects, complexities, and even this documentation. It's up to all of us to notice when something could be better. [Report all issues](https://github.com/wordplaydev/wordplay/issues) here in GitHub.
 
+# Learning together
+
+Contributing to this project will require lots of learning. Don't be surprised if you need to pause, spend some time learning a particular aspect of a tool, programming language, or framework. We view that learning as a normal part of contributing, and hope you will too! There's no shame in taking responsibility for some work, and learning as part of it. In fact, it is entirely appropriate if _most_ of your time is spent learning. Engage the community in this learning, learn together, and teach each other; self-organize study groups, share resources, and ask questions on Discord, and contribute answers if you have them. That requires some vulnerability, but the more vulnerable and supportive we are with each other, the faster we will all learn.
+
+Here are some of the things you might need to learn:
+
+* Git and GitHub functionality
+* VS Code functionality
+* Details of JavaScript, HTML, and CSS syntax and semantics
+* TypeScript, and the more general concept of static typing
+* Svelte and SvelteKit concepts and tools
+* Firebase concepts and functionality (authentication and Firestore in particular)
+
+Obviously, if you know some of these will already, you'll be able to contribute more, but all contributions are valuable, however small and slow. We're just glad you're here.
 
 # Join our community platforms
 

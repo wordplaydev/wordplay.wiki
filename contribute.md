@@ -56,9 +56,15 @@ If you are participating in the Wordplaypen meetups in Seattle, self-organize gr
 
 Now that you've committed to our code of conduct, join the community!
 
-- [ ] Join the [Wordplay Discord](https://discord.gg/Jh2Qq9husy) and make sure you're on the #contributors channel. 
 - [ ] If you don't have a GitHub account, [create one](https://github.com/), and make note of your username.
-- [ ] In Discord, update your server nickname in _"Edit Server Profile"_ to `"Your Name (github-username)"` (e.g., Amy's is `"Amy J. Ko (amyjko)` so people can find you between the two platforms.
+- [ ] Join the [Wordplay Discord](https://discord.gg/Jh2Qq9husy) and make sure you're on the #contributors channel. 
+- [ ] In Discord, update your server nickname in _"Edit Server Profile"_ to `"Your Name (github-username)"` (e.g., Amy's is `"Amy J. Ko (amyjko)` so people can find you on each platform.
+
+> [!IMPORTANT]
+**GitHub** is where we talk about issues; all new issues, design proposals, and discussion about specific issues should go there, so there's a record of decisions for everyone to review, enabling newcomers to have all the context necessary to contribute to the issue.
+
+> [!IMPORTANT]
+**Discord** is where we help each other and coordinate our work. Post in relevant channels with questions, resources, and event information. You're also welcome to create dedicated channels for issues (named [issue]-description, in the "issues" category), to coordinate and collaborate, as long as you ensure that key insights and decisions are captured on GitHub. Archive the channel once the issue is closed.
 
 
 # Learn Wordplay basics

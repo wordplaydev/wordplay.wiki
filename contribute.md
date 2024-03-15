@@ -1,6 +1,10 @@
 Welcome! You must be here to make programming accessible to everyone in the world, regardless of language or ability. We're excited to have your help!
 
-This document is your guide for several types of contributions, including development, verification, localization, and more. We don't have documentation for every role yet, but we're working on it.
+# Welcome
+
+To start, review our welcome slides! We'll present these at the first meeting of our quarterly meetups, but if you aren't attending those, missed the first meeting, or want to see what we'll present before meeting, start here:
+
+- [ ] **Review our [welcome slides](https://docs.google.com/presentation/d/1TEUSsTXGW2y0yv9tt2KcoVQPbkUONejB1zms4H-bEJQ/edit#slide=id.g28dc14f0177_0_21)**
 
 # Commit to our Code of Conduct
 

@@ -43,12 +43,12 @@ Contributing to this project will require lots of learning. Don't be surprised i
 
 Here are some of the things you might need to learn:
 
-* Git and GitHub functionality
-* VS Code functionality
-* Details of JavaScript, HTML, and CSS syntax and semantics
-* TypeScript, and the more general concept of static typing
-* Svelte and SvelteKit concepts and tools
-* Firebase concepts and functionality (authentication and Firestore in particular)
+* Git and GitHub functionality. (_Need to learn? See the [GitHub tutorial](https://docs.github.com/en/get-started/start-your-journey/about-github-and-git)_).
+* VS Code functionality. (_Need to learn? See the [VS Code tutorial](https://code.visualstudio.com/docs/introvideos/basics_).
+* Details of JavaScript, HTML, and CSS syntax and semantics. (_Need to learn? See the [Modern JavaScript tutorial](https://javascript.info/)_).
+* TypeScript, and the more general concept of static typing. (_Need to learn? See the [TypeScript tutorial](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html)_).
+* Svelte and SvelteKit concepts and tools. (_Need to learn? See the [Svelte tutorial](https://learn.svelte.dev/tutorial/welcome-to-svelte)_).
+* Firebase concepts and functionality (authentication and Firestore in particular). (_Need to learn? See [Firebase fundamentals](https://firebase.google.com/docs/projects/learn-more)_).
 
 Obviously, if you know some of these will already, you'll be able to contribute more, but all contributions are valuable, however small and slow. We're just glad you're here.
 

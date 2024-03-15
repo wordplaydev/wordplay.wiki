@@ -35,7 +35,7 @@ Let's start with expectations. These are important, because they set norms for y
 
 # Learning together
 
-Contributing to this project will require lots of learning. Don't be surprised if you need to pause, spend some time learning a particular aspect of a tool, programming language, or framework. We view that learning as a normal part of contributing, and hope you will too! There's no shame in taking responsibility for some work, and learning as part of it. In fact, it is entirely appropriate if _most_ of your time is spent learning. Engage the community in this learning, learn together, and teach each other; self-organize study groups, share resources, and ask questions on Discord, and contribute answers if you have them. That requires some vulnerability, but the more vulnerable and supportive we are with each other, the faster we will all learn.
+Contributing to this project will require lots of learning. Don't be surprised if you need to pause, spend some time learning a particular aspect of a tool, programming language, or framework. We view that learning as a normal part of contributing, and hope you will too! There's no shame in taking responsibility for some work, and learning as part of it. 
 
 Here are some of the things you might need to learn:
 
@@ -48,11 +48,15 @@ Here are some of the things you might need to learn:
 
 Obviously, if you know some of these will already, you'll be able to contribute more, but all contributions are valuable, however small and slow. We're just glad you're here.
 
+In fact, it is entirely appropriate if _most_ of your time is spent learning. Engage the community in this learning, learn together, and teach each other; self-organize study groups, share resources, and ask questions on Discord, and contribute answers if you have them. That requires some vulnerability, but the more vulnerable and supportive we are with each other, the faster we will all learn.
+
+If you are participating in the Wordplaypen meetups in Seattle, self-organize group tutorials. Amy and other contributors can explain concepts and give demos in groups, helping to accelerate learning. We also encourage you to organize your own group tutorials.
+
 # Join our community platforms
 
 Now that you've committed to our code of conduct, join the community!
 
-- [ ] Join the [Wordplay Discord](https://discord.gg/Jh2Qq9husy) and make sure you're on the #contributors channel.
+- [ ] Join the [Wordplay Discord](https://discord.gg/Jh2Qq9husy) and make sure you're on the #contributors channel. 
 - [ ] If you don't have a GitHub account, [create one](https://github.com/), and make note of your username.
 - [ ] In Discord, update your server nickname in _"Edit Server Profile"_ to `"Your Name (github-username)"` (e.g., Amy's is `"Amy J. Ko (amyjko)` so people can find you between the two platforms.
 

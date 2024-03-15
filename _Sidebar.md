@@ -5,7 +5,7 @@
 
 ### Roles
 
-* [Manage](manage)
+* [Mentor](mentor)
 * [Design](design)
 * [Develop](develop)
 * [Verify](verify)

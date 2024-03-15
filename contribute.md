@@ -52,20 +52,28 @@ In fact, it is entirely appropriate if _most_ of your time is spent learning. En
 
 If you are participating in the Wordplaypen meetups in Seattle, self-organize group tutorials. Amy and other contributors can explain concepts and give demos in groups, helping to accelerate learning. We also encourage you to organize your own group tutorials.
 
-# Join our community platforms
+# Join GitHub
 
-Now that you've committed to our code of conduct, join the community!
+**GitHub** is where we talk about issues. All new issues, design proposals, and discussion about specific issues should go there, so there's a record of decisions for everyone to review, enabling newcomers to have all the context necessary to contribute to the issue.
+
+It's also where we manage the project. See our project's [Kanban board](https://github.com/orgs/wordplaydev/projects/7) to check what issues are in our backlog, being actively worked on, or finished.
 
 - [ ] If you don't have a GitHub account, [create one](https://github.com/), and make note of your username.
+
+> [!IMPORTANT]
+**GitHub** be responsive to GitHub comments, especially if someone tags you. It's crucial that you respond to requests within at least a few days, so that others aren't blocked, waiting for information from you. Do not ghost.
+
+# Join Discord
+
+**Discord** is where we help each other and coordinate our work. Post in relevant channels with questions, resources, and event information. 
+
+You're also welcome to create dedicated channels for issues (named [issue]-description, in the "issues" category), to coordinate and collaborate, as long as you ensure that key insights and decisions are captured on GitHub. Archive the channel once the issue is closed.
+
 - [ ] Join the [Wordplay Discord](https://discord.gg/Jh2Qq9husy) and make sure you're on the #contributors channel. 
 - [ ] In Discord, update your server nickname in _"Edit Server Profile"_ to `"Your Name (github-username)"` (e.g., Amy's is `"Amy J. Ko (amyjko)` so people can find you on each platform.
 
 > [!IMPORTANT]
-**GitHub** is where we talk about issues; all new issues, design proposals, and discussion about specific issues should go there, so there's a record of decisions for everyone to review, enabling newcomers to have all the context necessary to contribute to the issue.
-
-> [!IMPORTANT]
-**Discord** is where we help each other and coordinate our work. Post in relevant channels with questions, resources, and event information. You're also welcome to create dedicated channels for issues (named [issue]-description, in the "issues" category), to coordinate and collaborate, as long as you ensure that key insights and decisions are captured on GitHub. Archive the channel once the issue is closed.
-
+Don't use other platforms (e.g., some other Discord server, Slack, Teams, group chats, etc.) to communicate. Discord is where our community is, and if you talk elsewhere, it fragments the community. If you have ideas for how to make the Discord better support your work, suggest ideas in #suggestions.
 
 # Learn Wordplay basics
 

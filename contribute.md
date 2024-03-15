@@ -2,7 +2,7 @@ Welcome! You must be here to make programming accessible to everyone in the worl
 
 # Welcome
 
-To start, review our welcome slides! We'll present these at the first meeting of our quarterly meetups, but if you aren't attending those, missed the first meeting, or want to see what we'll present before meeting, start here:
+To start, review our welcome slides! They provide crucial context for the motivation of the project. We'll present these at the first meeting of our quarterly meetups, but if you aren't attending those, missed the first meeting, or want to see what we'll present before meeting, start here:
 
 - [ ] **Review our [welcome slides](https://docs.google.com/presentation/d/1TEUSsTXGW2y0yv9tt2KcoVQPbkUONejB1zms4H-bEJQ/edit#slide=id.g28dc14f0177_0_21)**
 

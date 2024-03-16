@@ -1,6 +1,6 @@
 Welcome! You must be here to make programming accessible to everyone in the world, regardless of language or ability. We're excited to have your help!
 
-# Welcome
+# Project goals
 
 To start, review our welcome slides! They provide crucial context for the motivation of the project. We'll present these at the first meeting of our quarterly meetups, but if you aren't attending those, missed the first meeting, or want to see what we'll present before meeting, start here:
 

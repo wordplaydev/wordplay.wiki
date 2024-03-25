@@ -15,6 +15,8 @@ For transparency, below you'll see our upcoming meeting agendas.
 ## Next meeting
 
 * CHI 2024 research paper ideas: a community survey to evaluate the justice aspects of the project?
+* Adopt Discord "Forum Channels"?
+* Facilitator roles during meetups?
 
 ## March 13th, 2024
 

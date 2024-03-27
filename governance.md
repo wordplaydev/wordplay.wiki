@@ -12,8 +12,9 @@ For transparency, below you'll see our upcoming meeting agendas.
 
 # Meeting minutes
 
-## Next meeting
+## March 27th, 2024
 
+* Discuss Open Window School visit
 * Review [Researcher](research) role
 * Facilitator roles during meetups?
 * Adopt Discord "Forum Channels"?

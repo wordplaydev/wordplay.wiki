@@ -12,13 +12,22 @@ For transparency, below you'll see our upcoming meeting agendas.
 
 # Meeting minutes
 
+## April 1, 2024
+
+* CHI 2024 research paper ideas: a community survey to evaluate the justice aspects of the project?
+
 ## March 27th, 2024
 
+* Check in on timing of meetings. Is 9am too early?
+  * DECISION: Shifted to April 1st 2:30, April 8th, 2:30, April 15 and on, 2 pm
 * Discuss Open Window School visit
+  * DECISION: Maybe engage AVELA on long term partners
+  * DECISION: Maybe do an Upward Bound class this summer
 * Review [Researcher](research) role
 * Facilitator roles during meetups?
-* Adopt Discord "Forum Channels"?
-* CHI 2024 research paper ideas: a community survey to evaluate the justice aspects of the project?
+* Discord
+  * How to use #welcome
+  * Adopt Discord "Forum Channels"?
 
 ## March 13th, 2024
 

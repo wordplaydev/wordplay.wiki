@@ -8,8 +8,8 @@ We want to create rich Wordplay examples that inspire students to create their o
 
 Creating performances entails:
 
-- [ ] Think of something you'd like to make, alone or with others
-- [ ] Create a GitHub `enhancement` issue describing what you'd like to make and assign yourself. 
+- [ ] Think of something you'd like to make, alone or with others, and create a GitHub `enhancement` issue describing what you'd like to make. If you can't think of something, check for issues with the label `example` for ideas to work on.
+- [ ] Assign yourself to the issue.
 - [ ] Add the `needs design` label and draft your design concept for the example. 
 - [ ] Tag `@amyjko` when you're ready for design review.
 - [ ] Implement, document, and debug it! The best way to do this is to use [wordplay.dev](https://wordplay.dev), as any other creator would. This is also a good way for us to regularly test the experience of using Wordplay. As you work, file any issues for defects or enhancement ideas you find. (You're in the best position to tell us what could be improved).

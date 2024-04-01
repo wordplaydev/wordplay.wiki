@@ -41,7 +41,6 @@ To get moderator privileges, DM your Wordplay username to Amy in Discord, and sh
 We want Discord to be a lively and welcoming place.
 
 * Join the [Discord](https://discord.gg/bz8hXDq3TE)
-* DM Amy and ask her to give you the `moderator` role.
-* Regularly monitor #chat, checking for affirming pro-social behavior and checking for rule violations
+* Regularly monitor #chat, checking for affirming pro-social behavior and checking for rule violations.
+* Report any violations to admins.
 * Regularly monitor #help-and-feedback, answering questions, gathering clarifications about bugs and enhancements, and when appropriate, alerting the verification team to bugs and enhancements to report to GitHub.
-* Coordinate with other moderators privately in #moderators

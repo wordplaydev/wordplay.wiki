@@ -15,6 +15,8 @@ For transparency, below you'll see our upcoming meeting agendas.
 ## April 1, 2024
 
 * CHI 2024 research paper ideas: a community survey to evaluate the justice aspects of the project?
+  * Discussed ICER paper submitted for review and ways we might use it to scaffold evaluation.
+  * Decided to brainstorm guiding questions that would enable to students to think about critiques of Wordplay against the evaluation. 
 
 ## March 27th, 2024
 

@@ -9,15 +9,17 @@ Here's the current flow of design work in this project that we expect you to fol
 
 # Choose an issue
 
+All issues are in this repository, on the [issues](https://github.com/wordplaydev/wordplay/issues) page.
+
 Our current top level design priorities are:
 
 1. WCAG 2.2 compliance (to ensure Wordplay is accessible to everyone, regardless of abilities)
 2. Support all of the world's natural languages (to ensure everyone can use Wordplay, regardless of language fluency)
 3. Enable rich secondary-level teaching and learning experiences (grades 6-12) (to ensure everyone has opportunities to learn computing through school)
 
-Wordplay has an ever growing set of _issues_ that reflect smaller parts of achieving these larger design goals. All of the issues tagged `needs design` are ones that need design work. (There may also be some missing that tag, but also in need of design work. Some are tagged _enhancement_, which means they are new features that could be added to Wordplay. Others are tagged `defect`, which means there's something broken that needs a redesign. Issues that are in the 1.0 backlog are the highest priority. 
+Wordplay's issues reflect smaller parts of achieving these larger design goals. All of the issues tagged `needs design` are ones that need design work. (There may also be some missing that tag, but also in need of design work. Some are tagged _enhancement_, which means they are new features that could be added to Wordplay. Others are tagged `defect`, which means there's something broken that needs a redesign. Issues that are in the 1.0 backlog are the highest priority.
 
-Of course, there many design opportunities in Wordplay that aren't yet issues. If you have an idea for a new feature or an improvement, [create a new issue](https://github.com/wordplaydev/wordplay/issues/new/choose), and we'll review it to see if we should include it.
+Of course, there many design opportunities in Wordplay that aren't yet issues. If you have an idea for a new feature or an improvement, [create a new issue](https://github.com/wordplaydev/wordplay/issues/new/choose), and we'll review it to see if we should include it. We need your voice on the design to make it better!
 
 One you've chosen a `needs design` issue that you'd like to be responsible for (or created one yourself), assign yourself and comment on it the issue, explaining that you'd like to work on it, so everyone knows why you're assigned. Note who else is assigned and coordinate with them on the issue. If you're not also acting as the issue's developer, you may want to find a developer to collaborate with, so you can design around engineering constraints.
 

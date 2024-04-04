@@ -105,8 +105,8 @@ There are many ways to contribute to the project:
 
 Pick one or more of these, carefully read through the entire documents, and ask questions about the role in the appropriate channel in Discord. If it sounds like something you want to do, or learn to do, then:
 
-- [ ] If you are signed up for credit, submit your contract proposal and iterate until its approved. If not, you may [request contributor permissions] directly (https://forms.gle/xCqCpR1pKi6gKWMG7) so you can contribute on GitHub. This is a manual process, so it may take a day or so for us to send an invite.
-- [ ] Go to the #choose-roles channel on Discord and indicate the role(s) you've chosen
+- [ ] **Request to be added to the GitHub team**. If you are signed up for credit, submit your contract proposal and iterate with the team until its approved. If you're volunteering, you may [request contributor permissions directly](https://forms.gle/xCqCpR1pKi6gKWMG7). This is a manual process, so it may take a day or so for us to send an invite.
+- [ ] **Request Discord roles**. Go to the #choose-roles channel on Discord and indicate the role(s) you've chosen
 - [ ] Read the guidelines for your role(s) the corresponding documents above and get started!
 
 # Set up your device

@@ -16,6 +16,20 @@ For transparency, below you'll see our upcoming meeting agendas.
 
 * AERA travel plans
 * Discuss guiding questions brainstorms and evaluation design
+  * Some of the ALTCODE requirements are closer to students than others (e.g., enduring is very distinct)
+  * It does seem like some of these questions are things students could answer from lived experience
+  * Questions vary in how much thought they might require (Wordplay experience, lived experiences)
+  * How deep the answers might be depends a lot on safety, confidentiality. Need to find ways of making them comfortable to answer them.
+* What kind of protocol could overcome these challenges?
+  * Maybe ask students to choose a small subset that resonate with their lived experience and ask them to research and answer them carefully
+  * Make them anonymous to avoid fear of judgement
+* Are we convinced that undergrads are a good position to answer these questions?
+  * Young adults definitely have assets that experts don't!
+  * We could talk to experts too. Or compare against the guidelines in the PL Justice paper.
+* Next steps
+  * Refinement of questions: they should be good coverage of the ideas in the PL justice paper, but they should also be clear. Amy will provide feedback.
+  * Devise a procedure that 1) installs safety in privacy and address fear of judgement, and 2) encourages students research and think deeply, rather than provide superficial answers
+  * 
 
 ## April 1, 2024
 

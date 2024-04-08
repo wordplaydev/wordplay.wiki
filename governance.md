@@ -12,6 +12,11 @@ For transparency, below you'll see our upcoming meeting agendas.
 
 # Meeting minutes
 
+## April 8, 2024
+
+* AERA travel plans
+* Discuss guiding questions brainstorms and evaluation design
+
 ## April 1, 2024
 
 * CHI 2024 research paper ideas: a community survey to evaluate the justice aspects of the project?

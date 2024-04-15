@@ -12,6 +12,26 @@ For transparency, below you'll see our upcoming meeting agendas.
 
 # Meeting minutes
 
+## April 15, 2024
+* Wordplaypen
+  * _contracts_
+    * Some students are doing great with them, some students are vague and don't have clear plans. 
+    * Many didn't provide evidence plans. Could provide an example contract, or even provide a form that structures the contracts. But people will just copy and paste the example.
+    * Stricter on the due date, and also requiring it due earlier (only quarter of contracts in by week 3). 
+    * No due date on Canvas; students very dependent on Canvas for their task management. Good enough for now, but we have to see what the reports look like at the end. Just have them submit it by a date for feedback.
+    * Not clear if people are seeing contract notifications.
+    * Maybe have contracts due _before_ the beginning of the quarter to demonstrate buy-in and interest.
+  * _#updates_. We'll create a dedicated channel that's more celebratory for those weekly moments.
+* Upward Bound class design with Eman, research goals?
+  * Vision was to translate ALTCODE into lesson plans for each week
+  * Some discussion about students using Wordplay, project-learning
+  * Probably should find time to brainstorm and figure out a lot of the details
+* Summer undergrad Wordplay evaluation plans
+  * Do we need to have a separate evaluation? Could the class be an evaluation? Maybe there are two papers, one CHI paper that's on Wordplay and an expert ALTCODE evaluation, and one SIGCSE paper that's on something vaguely about youth critically examining programmable media through an ALTCODE lens by making games.
+  * We need to find 2-3 research design session to really nail down the research question and teaching plans.
+* Summer Wordplaypen
+  * Brainstorm this week, decide next week, then broadcast to students
+
 ## April 8, 2024
 
 * AERA travel plans
@@ -28,8 +48,8 @@ For transparency, below you'll see our upcoming meeting agendas.
   * We could talk to experts too. Or compare against the guidelines in the PL Justice paper.
 * Next steps
   * Refinement of questions: they should be good coverage of the ideas in the PL justice paper, but they should also be clear. Amy will provide feedback.
-  * Devise a procedure that 1) installs safety in privacy and address fear of judgement, and 2) encourages students research and think deeply, rather than provide superficial answers
-  * 
+  * Devise a procedure that 1) instills safety in privacy and address fear of judgement, and 2) encourages students research and think deeply, rather than provide superficial answers
+
 
 ## April 1, 2024
 

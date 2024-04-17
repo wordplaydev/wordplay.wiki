@@ -9,7 +9,6 @@ To start, review our welcome slides! They provide crucial context for the motiva
 > [!NOTE]
 Don't skip these slides. It's crucial that everyone understand's the project's goals.
 
-
 # Commit to our Code of Conduct
 
 Before getting started, there are several key principles we expect you to follow when contributing to the project:
@@ -103,7 +102,6 @@ There are many ways to contribute to the project:
 
 Pick one or more of these, carefully read through the entire documents, and ask questions about the role in the appropriate channel in Discord. If it sounds like something you want to do, or learn to do, then:
 
-- [ ] **Request to be added to the GitHub team**. If you are signed up for credit, submit your contract proposal and iterate with the team until its approved. If you're volunteering, you may [request contributor permissions directly](https://forms.gle/xCqCpR1pKi6gKWMG7). This is a manual process, so it may take a day or so for us to send an invite.
 - [ ] **Request Discord roles**. Go to the #choose-roles channel on Discord and indicate the role(s) you've chosen
 - [ ] Read the guidelines for your role(s) the corresponding documents above and get started!
 

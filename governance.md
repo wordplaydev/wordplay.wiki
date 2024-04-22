@@ -13,7 +13,18 @@ For transparency, below you'll see our upcoming meeting agendas.
 # Meeting minutes
 
 ## April 22, 2024
-* Summer Wordplaypen meeting times
+* New application
+  * What does volunteer followup look like?
+  * What does credit followup look like?
+  * Point to contributors page, point to meeting times, remind them what happens at them
+* Meeting times
+  * Summer Wordplaypen
+  * Autumn Wordplaypen
+  * Shifted it to Tuesday/Thursday 4-5:30
+* Summer RET teachers
+  * Will they be at Wordplaypen meetings?
+  * What would it look like if the teachers came into the Upward Bound classes?
+  * They could offer teaching mentorship, help develop lessons
 
 ## April 15, 2024
 * Wordplaypen

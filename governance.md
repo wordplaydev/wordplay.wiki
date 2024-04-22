@@ -13,7 +13,7 @@ For transparency, below you'll see our upcoming meeting agendas.
 # Meeting minutes
 
 ## April 22, 2024
-* Summer meeting times
+* Summer Wordplaypen meeting times
 
 ## April 15, 2024
 * Wordplaypen

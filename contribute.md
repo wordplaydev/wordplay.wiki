@@ -103,6 +103,7 @@ There are many ways to contribute to the project:
 Pick one or more of these, carefully read through the entire documents, and ask questions about the role in the appropriate channel in Discord. If it sounds like something you want to do, or learn to do, then:
 
 - [ ] **Request Discord roles**. Go to the #choose-roles channel on Discord and indicate the role(s) you've chosen
+- [ ] If you did not specify your requested roles in the application above, DM Amy and request invites to the role teams on GitHub, to get required permissions. 
 - [ ] Read the guidelines for your role(s) the corresponding documents above and get started!
 
 # Set up your device

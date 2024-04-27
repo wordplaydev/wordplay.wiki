@@ -25,7 +25,9 @@ Based on these, identify some aspect of the unit or activity that is important b
 
 # Create an issue
 
-Create an issue to represent the set of tests that you want to write, labeling it a `defect`. Describe the functionality that is not yet tested and the scope of unit or end-to-end tests that you want to build. Assign yourself to the issue, and any other collaborators you're working with.
+First, verify that there isn't an existing issue for the verifications needed by searching the GitHub issues. If you find one, and it's not assigned, you can assign yourself. If contributors are already assigned, comment on the issue and ask if you can join the team and help.
+
+If you don't find an issue, create an issue to represent the set of tests that you want to write, labeling it a `defect`. Describe the functionality that is not yet tested and the scope of unit or end-to-end tests that you want to build. Assign yourself to the issue, and any other collaborators you're working with.
 
 # Design a test
 

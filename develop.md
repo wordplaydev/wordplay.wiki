@@ -28,7 +28,6 @@ Finally, you'll want to learn the [GitHub Flow](https://docs.github.com/en/get-s
 
 Learning all of the above takes time, and that's okay! You've got a whole community of contributors who are here to help. Consider everyone a resource, and use Discord to ask questions to accelerate your learning.
 
-
 # IDE configuration
 
 Once you feel like you've learned the basics — you don't have to have mastered everything — you'll want to set up your VS Code work environment.
@@ -48,7 +47,7 @@ Review [available issues](https://github.com/amyjko/wordplay/issues), searching 
 * `buildable`: This label indicates that someone has done design work that has been approved, and so it is ready to develop. There may be some issues that are unintentionally missing this tag; if you spot one, tag Amy in a comment to see if it is buildable.
 * `starter`: This label indicates that we believe the issue should be easy, at least relative to other issues. 
 
-You might also want to look for issues that have no assignee. If you find an issue you're excited about that does have assignees, find them in Discord and see if you can collaborate with them.
+You might also want to look for issues that have no assignee. If you find an issue you're excited about that does have assignees, find them in Discord and ask if you can collaborate with them.
 
 > [!IMPORTANT]
 If an issue is labeled `needs design`, it's not ready to build, so if you want to work on it, you should find a designer to collaborate with, or act as its designer

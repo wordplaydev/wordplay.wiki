@@ -12,6 +12,25 @@ For transparency, below you'll see our upcoming meeting agendas.
 
 # Meeting minutes
 
+## April 29, 2024
+* Summer research project brainstorms
+  * RQ: How is Wordplay meeting and not meeting ALTCODE requirements
+  * RQ: How can we teach middle school students about accessible computing?
+  * RQ: How might we present Wordplay to students in computing learnings contexts?
+  * RQ: How might we Wordplay work for multilingual students?
+  * RQ: How might we engage middle school students in localizing Wordplay?
+  * RQ: How do neurodiverse kids learn computing (in Wordplay)?
+  * RQ: What do middle schoolers want to make with interactive language and how does that interact with their different identities?
+  * RQ: How does learning in first languages change their perception of learning computer science?
+  * RQ: What is hard about teaching functional programming languages to middle schoolers?
+  * RQ: What kinds of learning tensions arise when sharing computers to create?
+  * RQ: What kinds of learning tensions and opportunities arise in multilingual teaching and collaboration between students?
+  * RQ: What's hard about teachers learning functional programming languages from teaching perspective?
+  * RQ: How do students feel about colonization and decolonization in the context of programming language design?
+  * RQ: How can we combine human and machine translation to account for regional dialects to localize Wordplay and Wordplay programs?
+* Most interesting questions to the group are questions about whether the design is successful, and how to make it successful. Lots to understand about what success mean.
+
+
 ## April 22, 2024
 * New application
   * What does volunteer followup look like?

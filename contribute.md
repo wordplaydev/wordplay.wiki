@@ -70,9 +70,9 @@ It's also where we manage the project. See our project's [Kanban board](https://
 
 # Join Discord
 
-**Discord** is where we help each other and coordinate our work. Post in relevant channels with questions, resources, and event information. 
+**Discord** is where we help each other and coordinate our work. Post in relevant channels with questions, resources, and event information.
 
-You're also welcome to create dedicated channels for issues (named [issue]-description, in the "issues" category), to coordinate and collaborate, as long as you ensure that key insights and decisions are captured on GitHub. Archive the channel once the issue is closed.
+We encourage you to create dedicated channels for issues (named [issue]-description, in the "Issues" category), to coordinate and collaborate, as long as you ensure that key insights and decisions are captured on GitHub. Archive the channel once the issue is closed.
 
 - [ ] Join the [Wordplay Discord](https://discord.gg/Jh2Qq9husy) and make sure you're on the #contributors channel. 
 - [ ] In Discord, update your server nickname in _"Edit Server Profile"_ to `"Your Name (github-username)"` (e.g., Amy's is `"Amy J. Ko (amyjko)` so people can find you on each platform.

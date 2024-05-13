@@ -12,6 +12,10 @@ For transparency, below you'll see our upcoming meeting agendas.
 
 # Meeting minutes
 
+## May 13, 2024
+* Summer research
+  * #394 Speech input
+
 ## April 29, 2024
 * Summer research project brainstorms
   * RQ: How is Wordplay meeting and not meeting ALTCODE requirements

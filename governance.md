@@ -14,7 +14,10 @@ For transparency, below you'll see our upcoming meeting agendas.
 
 ## May 13, 2024
 * Summer research
-  * #394 Speech input
+  * #394 Speech input. Would really require partnerships with students who need speech input. That's likely not our teachers this summer.
+  * RQ: How can curricula, units, etc. be designed for a constantly evolving set of cultures and identities from year to year? (Could we create a way for students to create lessons for their classmates, which teachers could later use?)
+  * RQ: How can programmable media support students with emerging fluencies in language and computers? (Is it possible to have a tutorial without words?) (Could we embed definitions of words outside of reading levels?) (What about a crowdsourced model, where students can request definitions, and provide definitions, in different languages?) 
+  * We will think about this, try to refine them, and share with teachers this week.
 
 ## April 29, 2024
 * Summer research project brainstorms

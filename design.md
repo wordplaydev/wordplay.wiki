@@ -56,8 +56,15 @@ When you have a design sketch, consult with developers (including Amy) on the fe
 
 # Iterate
 
-When you have a design ready for review, [tag Amy](https://github.blog/2011-03-23-mention-somebody-they-re-notified/) for design review. 
-Iterate with her until you get her blessing; once she approves, she will remove `needs design` and add the tag `buildable`, which signals to developers that it's ready for engineering. 
+When you have a design ready for review, [tag Amy or other design leads](https://github.blog/2011-03-23-mention-somebody-they-re-notified/) for design review. 
+
+Expect our design review to go as follows:
+
+- [ ] We'll check to ensure the design specification in the main issue body, not in a comment, and ask you to move it there if it's out of place.
+- [ ] We'll read the design specification and generate a list of ambiguities, inconsistencies within the existing design, and violations of the project's core design goals, writing a comment to describe them.
+- [ ] You'll iteratively address design issues until the list is empty 🙂
+
+Once there are no more concerns, we will remove `needs design` and add the tag `buildable`, which signals to developers that it's ready for engineering.
 
 # Build
 

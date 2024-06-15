@@ -48,11 +48,9 @@ There are three kinds of issues you can work on:
 
 If you're working on an existing issue, be sure to check if there are other assignees already working on it and which fork they are working in. If there are none, write a comment on the issue, tagging a [maintainer](maintain) to request assignment.
 
-# Branch
+# Fork, Branch, and Pull Request
 
-Determine if there is already a branch for the issue by checking the issue and seeing if anyone has already created a fork for the issue. If there is, that's where you'll be doing your edits. Talk to the person maintaining the fork to get access.
-
-If there isn't a fork yet, identify who is leading the group of people working on the locale, identify the manager in charge, and have them create a branch to represent the locale work, with the format `issuenumber-language-region` (e.g., 323-en-US), so everyone who contributes has a single place they can make commits or submit pull requests. There shouldn't be multiple localization branches that have to be merged together later; all of the work should happen in a single branch. This requires coordination.
+To prepare to work on the issue, follow the [pull request](pr) instructions.
 
 # Write
 

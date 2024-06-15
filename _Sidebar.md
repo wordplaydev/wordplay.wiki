@@ -15,7 +15,6 @@
 ### Leadership roles
 
 * [Maintain](maintain)
-* [Coordinate](coordinate)
 * [Research](research)
 
 ### Infrastructure

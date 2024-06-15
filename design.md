@@ -21,11 +21,10 @@ Wordplay's issues reflect smaller parts of achieving these larger design goals. 
 
 Of course, there many design opportunities in Wordplay that aren't yet issues. If you have an idea for a new feature or an improvement, [create a new issue](https://github.com/wordplaydev/wordplay/issues/new/choose), and we'll review it to see if we should include it. We need your voice on the design to make it better!
 
-One you've chosen a `needs design` issue that you'd like to be responsible for (or created one yourself), assign yourself and comment on it the issue, explaining that you'd like to work on it, so everyone knows why you're assigned. Note who else is assigned and communicate with them, asking to join the team if they are looking for helpers. If you're not also acting as the issue's developer, you may want to find a developer to collaborate with, so you can design around engineering constraints.
+One you've chosen a `needs design` issue that you'd like to be responsible for (or created one yourself), note who else is assigned and communicate with them, asking to join the team if they are looking for helpers. If you're not also acting as the issue's developer, you may want to find a developer to collaborate with, so you can design around engineering constraints. When you're ready to request to join, tag a [maintainer](maintain), explaining that you'd like to work on it, so everyone knows why you're assigned; they will assign you, or have a discussion with you about whether it's a good fit for your skills and goals. 
 
 > [!IMPORTANT]
 Some issues are tagged `needs research`. These are issues that may require 6+ months of full time research to successfully resolve, and may have no solution. They are best left to undergraduate research assistants, doctoral students, postdocs, and other researchers, who can invest a significant amount of time of reading, invention, study, and scholarship.
-
 
 # Research the problem
 

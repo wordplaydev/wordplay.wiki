@@ -48,9 +48,9 @@ There are three kinds of issues you can work on:
 
 If you're working on an existing issue, be sure to check if there are other assignees already working on it and which fork they are working in. If there are none, write a comment on the issue, tagging a [maintainer](maintain) to request assignment.
 
-# Fork, Branch, and Pull Request
+# Set up a draft pull request for the issue
 
-To prepare to work on the issue, follow the [pull request](pr) instructions.
+To prepare to work on the issue, follow the [pull request](pull-request) instructions.
 
 # Write
 
@@ -206,11 +206,10 @@ If you're comfortable with it, download the font, add the metadata to `Fonts.ts`
 
 If the above is outside your skillset, ask someone else to do it before submitting your locale for final revision. We don't want to launch a locale without proper font support!
 
-# Submit a pull request (PR)
+# Submit your pull request (PR)
 
 Ready to submit your localization for review?
-Submit a GitHub pull request.
-You can set up [an extension in VS Code](https://github.blog/2019-01-07-create-pull-requests-in-vscode/) that makes this a bit easier.
+Submit your GitHub pull request.
 
 When you write your request, hopefully you've already been in contact with Amy, and so it isn't a surprise (though surprise locales are welcome).
 The team will review the localization for any technical problems and chat with you about how you want to be credited.

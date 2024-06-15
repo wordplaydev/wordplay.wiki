@@ -5,7 +5,6 @@
 
 ### Roles
 
-* [Maintainer](maintainer)
 * [Mentor](mentor)
 * [Design](design)
 * [Develop](develop)
@@ -15,6 +14,7 @@
 
 ### Leadership roles
 
+* [Maintain](maintain)
 * [Coordinate](coordinate)
 * [Research](research)
 

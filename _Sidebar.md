@@ -5,6 +5,7 @@
 
 ### Roles
 
+* [Maintainer](maintainer)
 * [Mentor](mentor)
 * [Design](design)
 * [Develop](develop)

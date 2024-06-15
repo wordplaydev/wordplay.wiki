@@ -17,8 +17,10 @@ Maintainers also have the following responsibilities:
 * Upholding and enforcing the community code of conduct
 * Creating a welcoming community of contributors
 
-Here are the current maintainers:
+Here are the current maintainers and their core resonsibilities:
 
-* Amy Ko `@amyjko`
+* Amy Ko `@amyjko` (pull requests)
+* Isabel Amaya (design review)
+* Rayana Lyons (design review)
 
 Do you want to become a maintainer? Find us on Discord in #maintainers and ask us questions!

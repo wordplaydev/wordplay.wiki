@@ -29,6 +29,10 @@ First, verify that there isn't an existing issue for the verifications needed by
 
 If you don't find an issue, create an issue to represent the set of tests that you want to write, labeling it a `defect`. Describe the functionality that is not yet tested and the scope of unit or end-to-end tests that you want to build. Assign yourself to the issue, and any other collaborators you're working with.
 
+# Fork, Branch, and Pull Request
+
+To prepare to work on the issue, follow the [pull request](pr) instructions.
+
 # Design a test
 
 For unit tests, that means identifying a set of inputs into a function that execute some aspect of the function that no test does yet, and identifying the intended output of that function. You don't need to write any code to design your test; all you really need to do is identify inputs and outputs that should be expected when evaluating a particular function.

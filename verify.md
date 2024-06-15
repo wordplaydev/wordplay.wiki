@@ -29,9 +29,9 @@ First, verify that there isn't an existing issue for the verifications needed by
 
 If you don't find an issue, create an issue to represent the set of tests that you want to write, labeling it a `defect`. Describe the functionality that is not yet tested and the scope of unit or end-to-end tests that you want to build. Assign yourself to the issue, and any other collaborators you're working with.
 
-# Fork, Branch, and Pull Request
+# Set up a draft pull request for the issue
 
-To prepare to work on the issue, follow the [pull request](pr) instructions.
+To prepare to work on the issue, follow the [pull request](pull-request) instructions.
 
 # Design a test
 
@@ -86,7 +86,7 @@ To write a manual test, create a branch for your test(s), create a `.md` text fi
 
 If your tests are successful, they may reveal bugs. Your job is to diagnose and fix them. Seek help if you get stuck debugging them or need more knowledge about how Wordplay is architected to identify a fix.
 
-# Submit a pull request (PR)
+# Submit your pull request (PR)
 
 Once your tests are passing as intended, and cover the scope of tests you planned to write, commit them, including `Fixed #[issue number]` in your commit message, which will close the issue once merged, and submit a pull request for review.
 

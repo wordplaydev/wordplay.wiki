@@ -5,6 +5,11 @@ Hello researcher! This page describes the research assistant role. You're only e
 
 Here are the (always evolving) responsibilities of the role.
 
+Our current researchers are:
+
+* Isabel Amaya (`@joonpiter`)
+* Rayana Lyons (`@thesmolcoder`)
+
 # Welcome
 
 - [ ] Attend the weekly Wordplaypen meetups. 

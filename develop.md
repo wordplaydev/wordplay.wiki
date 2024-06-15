@@ -63,9 +63,9 @@ Learn what code is relevant to the issue. Tagging Amy in a comment is the best w
 > [!NOTE]
 It's important to fully understand how everything is build _before_ you start writing code. This is the only way to ensure that what you build is consistent with the existing architecture.
 
-# Branch
+# Fork, Branch, and Pull Request
 
-When you're ready to work on the issue, create a branch from `main` in your fork in which to do the work. Format the branch name as `[issue #]-[descriptive name]`, so we know what the branch concerns. For example, if you were working on hypothetical issue number 27, and it concerned fancy colors, you might call your branch `27-fancy-colors`. If you're a contributor on the repository, you can create the branch in our repository. If you're not, you can create a fork and make a branch in your fork for later merging through a pull request. Publish it, so that others can work on it with you, and then add a GitHub link to your branch in the issue, so others can find the branch and collaborate with you.
+To prepare to work on the issue, follow the [pull request](pr) instructions.
 
 # Test
 

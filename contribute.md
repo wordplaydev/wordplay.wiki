@@ -102,6 +102,6 @@ There are many ways to contribute to the project:
 
 Pick one or more of these, carefully read through the entire documents, and ask questions about the role in the appropriate channel in Discord. If it sounds like something you want to do, or learn to do, then:
 
-- [ ] **Request Discord roles**. Go to the #choose-roles channel on Discord and indicate the role(s) you've chosen
-- [ ] If you did not specify your requested roles in the application above, DM Amy on Discord and request invites to your chosen GitHub role teams, to get required permissions. You can also request invitations on the [teams pages](https://github.com/orgs/wordplaydev/teams) directly.
-- [ ] Read the guidelines for your role(s) the corresponding documents above and get started!
+- [ ] **Request Discord roles**. Go to the #choose-roles channel on Discord and indicate the role(s) you've chosen, so everyone on Discord knows your role.
+- [ ] **Add your GitHub username to your server name in Discord**. This helps everyone associate you on Discord with your username here on GitHub.
+- [ ] **Read the guidelines** for your role(s) the corresponding documents above and get started!

@@ -63,9 +63,9 @@ Learn what code is relevant to the issue. Tagging Amy in a comment is the best w
 > [!NOTE]
 It's important to fully understand how everything is build _before_ you start writing code. This is the only way to ensure that what you build is consistent with the existing architecture.
 
-# Fork, Branch, and Pull Request
+# Set up a draft pull request for the issue
 
-To prepare to work on the issue, follow the [pull request](pr) instructions.
+To prepare to work on the issue, follow the [pull request](pull-request) instructions.
 
 # Test
 
@@ -85,7 +85,7 @@ Ensure your final commit has `Fixed #[issue number]` in it, so GitHub will autom
 
 # Submit a pull request (PR)
 
-When you believe your work is done, submit a pull request, requesting your fork's branch be merged into the Wordplay `main` branch. Write a detailed explanation of the issue, the work you did, and any issues or decisions you had to make that the reviewer might need to consider. The reviewer may come back with feedback for you to address before your work is merged to `main`. This includes automated feedback, such as tests that have failed. Expect to iterate several times before its approved.
+When you believe your work is done, submit your pull request, requesting your fork's branch be merged into the Wordplay `main` branch. Write a detailed explanation of the issue, the work you did, and any issues or decisions you had to make that the reviewer might need to consider. The reviewer may come back with feedback for you to address before your work is merged to `main`. This includes automated feedback, such as tests that have failed. Expect to iterate several times before its approved.
 
 Once your work is done, we'll schedule it for the next weekly release to production.
 

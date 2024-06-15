@@ -52,7 +52,7 @@ You might also want to look for issues that have no assignee. If you find an iss
 > [!IMPORTANT]
 If an issue is labeled `needs design`, it's not ready to build, so if you want to work on it, you should find a designer to collaborate with, or act as its designer
 
-Once you've found an issue, assign yourself to and comment on the issue, so everyone knows that you're the point of contact for it, and write a comment explaining your plans, so people know that you've chosen it.
+Once you've found an issue, comment on the issue, tagging a [maintainer](maintain) to request being assigned, and so everyone knows that you're the point of contact for it. In your comment, include your plans, so people know that you've chosen it.
 
 # Understand the issue
 

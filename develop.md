@@ -65,7 +65,7 @@ It's important to fully understand how everything is build _before_ you start wr
 
 # Branch
 
-When you're ready to work on the issue, create a branch from `main` in which to do your work with the format `[issue #]-[descriptive name`, so we know what the branch concerns. For example, if you were working on hypothetical issue number 27, and it concerned fancy colors, you might call your branch `27-fancy-colors`. If you're a contributor on the repository, you can create the branch in our repository. If you're not, you can create a fork and make a branch in your fork for later merging through a pull request. Publish it, so that others can work on it with you.
+When you're ready to work on the issue, create a branch from `main` in your fork in which to do the work. Format the branch name as `[issue #]-[descriptive name]`, so we know what the branch concerns. For example, if you were working on hypothetical issue number 27, and it concerned fancy colors, you might call your branch `27-fancy-colors`. If you're a contributor on the repository, you can create the branch in our repository. If you're not, you can create a fork and make a branch in your fork for later merging through a pull request. Publish it, so that others can work on it with you, and then add a GitHub link to your branch in the issue, so others can find the branch and collaborate with you.
 
 # Test
 
@@ -85,7 +85,7 @@ Ensure your final commit has `Fixed #[issue number]` in it, so GitHub will autom
 
 # Submit a pull request (PR)
 
-When you believe your work is done, submit a pull request, requesting your branch be merged into `main`. Write a detailed explanation of the issue, the work you did, and any issues or decisions you had to make that the reviewer might need to consider. The reviewer may come back with feedback for you to address before your work is merged to `main`. This includes automated feedback, such as tests that have failed. Expect to iterate several times before its approved.
+When you believe your work is done, submit a pull request, requesting your fork's branch be merged into the Wordplay `main` branch. Write a detailed explanation of the issue, the work you did, and any issues or decisions you had to make that the reviewer might need to consider. The reviewer may come back with feedback for you to address before your work is merged to `main`. This includes automated feedback, such as tests that have failed. Expect to iterate several times before its approved.
 
 Once your work is done, we'll schedule it for the next weekly release to production.
 

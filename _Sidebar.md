@@ -2,6 +2,8 @@
 
 * [Contribute](contribute)
 * [Governance](governance)
+* [Setup](setup)
+* [Pull Requests](pr)
 
 ### Roles
 
@@ -19,6 +21,5 @@
 
 ### Infrastructure
 
-* [Setup](setup)
 * [Discord](discord)
 * [Firebase](Firebase)

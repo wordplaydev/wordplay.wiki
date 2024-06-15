@@ -1,6 +1,8 @@
 > [!NOTE]
 Read the instructions below carefully, and return to them regularly to ensure that you're following our process.
 
+First, follow the [setup](setup) instructions for development.
+
 Verification is about ensuring that Wordplay works as intended. Your goal in this role is to write automated unit and end-to-end tests that help us know when something is broken, as well as run manual tests that can't be automated. Success in this role means 1) writing automated tests, 2) finding and reporting defects in high quality issues, and 3) helping successfully fix defects. Verification is essential to our project's success, because if things are broken, teachers and students won't use it!
 
 Here's our verification process.

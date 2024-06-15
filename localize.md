@@ -46,6 +46,8 @@ There are three kinds of issues you can work on:
 
 * Run `npm run locales` to see if there are any unwritten strings for the locale you want to work on. If there are, create an issue to represent your work, and then follow the steps below to write those missing our out of date strings.
 
+If you're working on an existing issue, be sure to check if there are other assignees already working on it and which fork they are working in. If there are none, write a comment on the issue, tagging a [maintainer](maintain) to request assignment.
+
 # Branch
 
 Determine if there is already a branch for the issue by checking the issue and seeing if anyone has already created a fork for the issue. If there is, that's where you'll be doing your edits. Talk to the person maintaining the fork to get access.

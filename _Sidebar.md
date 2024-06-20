@@ -3,7 +3,7 @@
 * [Contribute](contribute)
 * [Governance](governance)
 * [Setup](setup)
-* [Pull Requests](pr)
+* [Pull Requests](pull-requests)
 
 ### Roles
 

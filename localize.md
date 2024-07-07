@@ -166,6 +166,12 @@ In the locale and tutorial files, you can also separate paragraphs by using an a
 
 Code that is alone in a paragraph shows its output. Code that is inline in a paragraph just shows the code. Create multiline code either by using `\n` in a string, or for better readability, as an array of strings, where each string is on a line: `["a: 'line one'", "b: a + 'line two'"]`.
 
+# Machine translation
+
+Machine learning tools can be reasonable at providing a first draft of translations. We have some basic support for this built in to the `verify-locales.ts` script; if logged in to a Google Cloud account locally, the script will attempt to translate any unwritten strings `$?` from English into the target locales. It's far from perfect; not only is the writing often above the reading level we intend, but it also breaks our template syntax occasionally. Think of this is as a first draft, which you then heavily edit it. We tag all machine translated text with `$~`, so anything with that prefix should be reviewed and edited by someone fluent in the language.
+
+Want some help setting up Google Cloud? Ask a maintainer.
+
 # Stay in sync
 
 As you write, there may be changes to the `main` branch, and others may contribute commits to your locale's branch.

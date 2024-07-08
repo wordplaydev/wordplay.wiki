@@ -51,6 +51,14 @@ npm ci
 
 The first command pulls new Wordplay code from GitHub and ensures your fork has its updates. (Think of this like a software update). The second command installs any new library updates that Wordplay depends on locally on your machine. Do this regularly (e.g., every time you do some work), so you don't fall so far behind that you have a big pile of conflicts between your code and the main repository.
 
-Note: don't do a `npm update`: that will change the versions of installed dependencies, and we want to do that intentionally. `ci` will preserve dependencies.
+If you made a branch in your fork for the issue you're working on, then you'll likely also want to rebase your branch on `main`:
+
+```
+git rebase main
+```
+
+This will replay commits since the last time you fetched from main. If you changed something that someone else changed, you might have some conflicts. Talk to the person you had a conflict with to figure out how to resolve the conflicts. (Don't just revert all the changes their made; you might break something).
+
+Finally, don't do a `npm update`: that will change the versions of installed dependencies, and we want to do that intentionally. `ci` will preserve dependencies.
 
 Follow your role's guidelines to work on your issue.

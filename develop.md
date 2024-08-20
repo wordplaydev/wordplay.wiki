@@ -65,11 +65,11 @@ It's important to fully understand how everything is build _before_ you start wr
 
 # Set up a draft pull request for the issue
 
-To prepare to work on the issue, follow the [pull request](pull-request) instructions.
+To prepare to work on the issue, follow the [pull request](pull requests) instructions.
 
 # Test
 
-If there is no automated test that verifies the defect is repaired, or there is a new feature you're adding, attempt to write at least one test, to help you track whether your code is working. Ff it's a new feature, you may need to write multiple to express all of the feature's requirements. See [verification](verification) for guidance on writing tests.
+If there is no automated test that verifies the defect is repaired, or there is a new feature you're adding, attempt to write at least one test, to help you track whether your code is working. Ff it's a new feature, you may need to write multiple to express all of the feature's requirements. See [verification](verify) for guidance on writing tests.
 
 # Code
 

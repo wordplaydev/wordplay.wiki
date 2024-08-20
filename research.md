@@ -8,7 +8,7 @@ Here are the (always evolving) responsibilities of the role.
 Our current researchers are:
 
 * Isabel Amaya (`@joonpiter`)
-* Rayana Lyons (`@thesmolcoder`)
+* Rayana Lyons (`@chiisanadev`)
 
 # Welcome
 

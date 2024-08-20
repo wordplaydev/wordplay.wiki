@@ -45,3 +45,4 @@ We want Discord to be a lively and welcoming place.
 * Identify needs for new channels or other ways for contributors to engage.
 * Report any violations to admins.
 * Regularly monitor #help-and-feedback, answering questions, gathering clarifications about bugs and enhancements, and when appropriate, alerting the verification team to bugs and enhancements to report to GitHub.
+* Update this list of practices to help future moderators

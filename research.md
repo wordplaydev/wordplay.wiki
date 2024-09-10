@@ -10,9 +10,13 @@ Our current researchers are:
 * Isabel Amaya (`@joonpiter`)
 * Rayana Lyons (`@chiisanadev`)
 
-# Welcome
+# Communicate
+- [ ] Attend the weekly leadership huddle with Amy
+- [ ] Post weekly progress reports on the LCI Slack #research channel
 
-- [ ] Attend the weekly Wordplaypen meetups. 
+# Inclusion
+
+- [ ] Attend the weekly Wordplaypen meetups.
 - [ ] Ensure people without access the building (e.g. non-registered, non-UW students) have access to the space.
 - [ ] Make Discord a welcoming place to be by welcoming newcomers, helping newcomers them find the right channels to be on and set up their roles, celebrating people's accomplishments, and moderating the space.
 
@@ -32,4 +36,4 @@ Our current researchers are:
 - [ ] Identify research questions, design research plans, and conduct research, in collaboration with Amy
 - [ ] Select an issue with a `research` label to work on
 - [ ] Attend LCI research meetings and Wordplay research meetings weekly in order to learn about research, and further the project's research.
-- [ ] Take on any other contributor roles you're excited about. This is a good way of seeing the community from other perspectives.
+- [ ] Take on any other contributor roles in alignment with the project's strategic goals (particularly development needs, as this is most often the biggest gap in the community's expertise).

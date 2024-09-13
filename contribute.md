@@ -7,14 +7,14 @@ To start, review our welcome slides! They provide crucial context for the motiva
 - [ ] **Review our [welcome slides](https://docs.google.com/presentation/d/1TEUSsTXGW2y0yv9tt2KcoVQPbkUONejB1zms4H-bEJQ/edit#slide=id.g28dc14f0177_0_21)**
 
 > [!NOTE]
-Be sure to complete these slides. Everyone must understand the project's goals.
+Could you be sure to complete these slides? Everyone must understand the project's goals.
 
 # Commit to our Code of Conduct
 
 Before getting started, there are several key principles we expect you to follow when contributing to the project:
 
 > [!NOTE]
-You don't need to skim these. They're the most important part of contributing.
+You don't need to skim these. They're the most essential part of contributing.
 
 Let's start with expectations. These are important because they set norms for behavior, communication, and conduct in this community. Please read each one carefully, and make sure to do each of them.
 
@@ -26,15 +26,15 @@ Let's start with expectations. These are important because they set norms for be
 
 - [ ] **Seek help**. Asking for help can be scary: it's a signal that you don't know something, and we understand why you might fear being judged for not knowing something. But with software design and development, not knowing something is _normal_. That is the constant state of everyone. It is a work that requires constant learning. So, I would like you to look for help, first from documentation and then from contributors to the project. That includes me: I know more about this project than anyone, so if you don't come to me for help, you're not doing your job. If it's about a particular issue on GitHub, tag someone in a comment. If it's about something more general, post it on the appropriate channel in Discord. Default to posting publicly because it's almost certain that someone else has the same question. You can only use private questions if it is a confidential topic.
 
-- [ ] ** Protect each other **. If you're ill, don't come to our gatherings in person. If you see bullying of any kind, stop it. If you see someone attacking another student for their identity, call them in and hold them accountable for being kind. This has to be a place where everyone is safe, physically and emotionally. Good work can't happen if we aren't. We want everyone who engages here to leave feeling smarter, more capable, more welcome, and more valued.
+- [ ] ** Protect each other **. If you're ill, don't come to our gatherings in person. If you see bullying of any kind, stop it. If you see someone attacking another student for their identity, call them in and hold them accountable for being kind. This has to be a place where everyone is safe, physically and emotionally. Good work can only happen if we are. We want everyone who engages here to leave feeling smarter, more capable, more welcome, and more valued.
 
-- [ ] **Keep everything in GitHub (eventually)**. You're welcome to use other platforms and tools to do your work, but a GitHub issue should represent all work, and all work should eventually end up in GitHub. Create issues to represent your work, assign yourself to issues, and keep your work embedded using GitHub markdown. There should be no external links to content hosted elsewhere; such links break or become inaccessible, making them useless for future contributors.
+- [ ] **Keep everything in GitHub (eventually)**. You're welcome to use other platforms and tools to do your work, but a GitHub issue should represent all work, and all work should eventually end up in GitHub. Create topics to describe your work, assign yourself to issues, and keep your work embedded using GitHub markdown. There should be no external links to content hosted elsewhere; such links break or become inaccessible, making them useless for future contributors.
 
 — [ ] **Engage**. If you're a student at UW, I expect you to be an engaged part of the community. For those who signed up for credit at UW, we expect attendance at the weekly meetup. Join the [UW CREATE](https://create.uw.edu/) and [DUB](https://dub.washington.edu) mailing lists, attend our seminars and learn more about accessible computing and HCI. Maybe even fall in love with HCI, computing education, and accessibility research!
 
 - [ ] **Attend to details**. Don't take shortcuts or ignore design details; work on them or detail the work to be done later. This is important in any engineering and design work, which demands detail in both building and verification. Still, it also matters greatly for our project goals of decolonization, justice, and equity in programming. Details of the mundane are where many injustices often live because they are easiest to ignore.
 
-- [ ] **Be consistent**. This project has a large number of established architectural and interaction design patterns. Most of them were consciously chosen to support some design goal; some may have been accidents or poorly thought through. Before you begin design or engineering work, study how things have been done and do them like that. If you want to deviate from things' work, pause, talk to others, and make sure that the deviation is a good idea. Don't deviate just because it's the easier path.
+- [ ] **Be consistent**. This project has a large number of established architectural and interaction design patterns. Most were consciously chosen to support some design goal; some may have been accidents or poorly thought through. Before you begin design or engineering work, study how things have been done and do them like that. If you want to deviate from things' work, pause, talk to others, and ensure that deviation is a good idea. Don't deviate just because it's the easier path.
 
 - [ ] **Be critical**. This project only improves if you report things that aren't working. That includes things you think are design flaws, usability and accessibility problems, defects, complexities, and even this documentation. It's up to all of us to notice when something could be better. [Report all issues](https://github.com/wordplaydev/wordplay/issues) here in GitHub.
 
@@ -53,26 +53,26 @@ Here are some of the things you might need to learn:
 
 If you know some of these will already, you'll be able to contribute more, but all contributions are valuable, however small and slow. We're just glad you're here.
 
-In fact, it is entirely appropriate if most of your time is spent learning. Engage the community in this learning, learn together, and teach each other; self-organize study groups, share resources, ask questions on Discord and contribute answers if you have them. That requires some vulnerability, but the more vulnerable and supportive we are with each other, the faster we will all learn.
+It is entirely appropriate if most of your time is spent learning. Engage the community in this learning, learn together, and teach each other; self-organize study groups, share resources, ask questions on Discord and contribute answers if you have them. That requires some vulnerability, but the more vulnerable and supportive we are with each other, the faster we will all learn.
 
-If you are participating in the Wordplaypen meetups in Seattle, self-organize group tutorials. Amy and other contributors can explain concepts and give group demos, helping accelerate learning. We also encourage you to organize your own group tutorials.
+Suppose you are participating in the Wordplaypen meetups in Seattle. You can self-organize group tutorials. Amy and other contributors can explain concepts and give group demos, helping accelerate learning. We also encourage you to organize your group tutorials.
 
 # Join GitHub
 
-**GitHub** is where we discuss issues. All new issues, design proposals, and discussions about specific issues should go there, so there's a record of decisions for everyone to review, enabling newcomers to have all the context necessary to contribute to the issue.
+**GitHub** is where we discuss issues. All the new problems, design proposals, and discussions about specific topics should go there, so there's a record of decisions for everyone to review, enabling newcomers to have all the context necessary to contribute to the problem.
 
 It's also where we manage the project. See our project's [Kanban board](https://github.com/orgs/wordplaydev/projects/7) to check what issues are in our backlog, being actively worked on, or finished.
 
 - [ ] If you don't have a GitHub account, [create one](https://github.com/), and make a note of your username.
 
 > [!IMPORTANT]
-**GitHub** Be responsive to GitHub comments, especially if someone tags you. It's crucial that you respond to requests within at least a few days so that others are allowed and waiting for information from you. Do not ghost.
+**GitHub** Be responsive to GitHub comments, especially if someone tags you. You must respond to requests within at least a few days so that others are allowed and waiting for your information. Do not ghost.
 
 # Join Discord
 
 **Discord** is where we help each other and coordinate our work. Could you post questions, resources, and event information in relevant channels?
 
-We encourage you to create dedicated channels for issues (named [issue]-description, in the "Issues" category) to coordinate and collaborate, as long as you ensure that key insights and decisions are captured on GitHub. Could you archive the channel once the issue is closed?
+We encourage you to create dedicated channels for issues (named [issue]-description, in the "Issues" category) to coordinate and collaborate as long as you ensure that critical insights and decisions are captured on GitHub. Could you archive the channel once the issue is closed?
 
 - [ ] Join the [Wordplay Discord](https://discord.gg/Jh2Qq9husy) and make sure you're on the #contributors channel. 
 - [ ] In Discord, update your server nickname in _"Edit Server Profile"_ to `"Your Name (GitHub-username)"` (e.g., Amy's is `"Amy J. Ko (amyjko)` so people can find you on each platform.

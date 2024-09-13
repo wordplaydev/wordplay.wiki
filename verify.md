@@ -1,9 +1,9 @@
 > [!NOTE]
-Please read the instructions below carefully and return to them regularly to ensure you follow our process.
+Please read the instructions below carefully and return to them regularly to make sure you follow our process.
 
 First, you'll need to follow the [setup](setup) instructions for development.
 
-Verification is about ensuring that Wordplay works as intended. Your goal in this role is to write automated unit and end-to-end tests that help us know when something is broken and run manual tests that can't be automated. Success in this role means 1) writing automated tests, 2) finding and reporting defects in high-quality issues, and 3) helping fix defects. Verification is essential to our project's success because teachers and students won't use it if things are broken!
+Verification is about ensuring that Wordplay works as intended. Your goal in this role is to write automated unit and end-to-end tests that help us know when something is broken and run manual tests that can't be automated. Success in this role means 1) writing automated tests, 2) finding and reporting defects in high-quality issues, and 3) helping fix defects. Verification is essential to our project's success because teachers and students will only use it if things are fixed!
 
 Here's our verification process.
 
@@ -27,13 +27,13 @@ Based on these, identify some important but not yet tested aspects of the unit o
 
 # Create an issue
 
-First, search the GitHub issues to verify that there isn't an existing issue for the verifications needed. If you find one and it's not assigned, you can assign it yourself. If contributors are already assigned, comment on the issue and ask if you can join the team and help.
+First, you can just search the GitHub issues to verify that there isn't an existing issue for the verifications needed. If you find one and it's not assigned, you can assign it yourself. If contributors are already assigned, could you comment on the issue and ask if you can join the team and help?
 
-If you don't find an issue, create one to represent the set of tests you want to write, labeling it a `defect`. Describe the functionality that has not yet been tested and the unit's scope or end-to-end tests you want to build. Assign yourself to the issue and any other collaborators you're working with.
+If you don't find an issue, create one to represent the set of tests you want to write, labeling it a `defect.` Describe the functionality that has not yet been tested and the unit's scope or end-to-end tests you want to build. Assign yourself to the issue and any other collaborators you're working with.
 
 # Set up a draft pull request for the issue
 
-Please follow the [pull request](pull-request) instructions to get ready to work on the issue.
+Please follow the [pull request](pull-request) instructions so you can get ready to work on the issue.
 
 # Design a test
 
@@ -46,7 +46,7 @@ It's essential to think of test design as a different activity than test impleme
 
 # Implement tests
 
-Create a branch of `main` representing the tests you want to write. Ensure you're running the `npm run test` in a terminal to monitor test passes and failures. Running end-to-end tests is a bit slower, so you'll want to manually run those with `npm run end2end`.
+Create a branch of `main` representing the tests you want to write. Ensure you're running the `npm run test` in a terminal to monitor test passes and failures. Running end-to-end tests is a bit slower, so you'll want to run those with `npm run end2end manually`.
 
 ## Unit tests
 
@@ -62,11 +62,11 @@ You can read more about [automated testing](https://www.atlassian.com/continuous
 
 ## End-to-end tests
 
-We use [Playwright](https://playwright.dev/) to automate user experience tests. These are typically called "end-to-end" tests because they test the full user experience and all the code involved in it. Unlike unit tests, these tests aren't a simple series of raw inputs and verified outputs but rather a series of user interactions and some expected output provided to the user.
+We use [Playwright](https://playwright.dev/) to automate user experience tests. These are typically called "end-to-end" tests because they test the whole user experience and all the code involved. Unlike unit tests, these tests aren't a simple series of raw inputs and verified outputs but rather a series of user interactions and some expected output provided to the user.
 
 Playwright runs these tests in real Chromium, Firefox, and WebKit browser engines, helping to find cross-browser issues.
 
-All end-to-end tests are stored in `/tests` and must end with the extension `test.ts` to be recognized by Playwright as tests. Write new ones there, and ensure that the latest files you create have some coherent scope of functionality that they're testing.
+All end-to-end tests are stored in `/tests` and must end with the extension `test.ts` to be recognized by Playwright as tests. Please write new ones there, and make sure that the latest files you create have some coherent scope of functional that they're testing.
 
 Learn Playwright by reading its [getting started](https://playwright.dev/docs/writing-tests) guide and also its [best practices](https://playwright.dev/docs/best-practices) guide. You can also review the tests already written in `/tests` as examples.
 
@@ -74,13 +74,13 @@ To run tests, use `npm run end2end`, which will run all Playwright tests. This i
 
 As with unit testing, our goal is coverage of all possible inputs. But rather than think about inputs to low-level functions, for end-to-end tests, coverage is about UX coverage: we want tests that cover everything a creator can do on the platform.
 
-Writing end-to-end tests has its challenges, often stemming from re-creating an environment that mimics someone using a browser. The playwright has a lot of features to make this possible. Don't try to get creative; lean hard on its API, as they've probably thought of your use case before. Many people on the web have used it to verify web apps.
+Writing end-to-end tests has its challenges, often stemming from re-creating an environment that mimics someone using a browser. The playwright has many features to make this possible. Don't try to get creative; lean hard on its API, as they've probably thought of your use case before. Many people on the web have used it to verify web apps.
 
 ## Manual Tests
 
 If you genuinely can't write an automated test for something, you can write a manual one. This is like unit or end-to-end tests but a natural language description of a sequence of inputs and expected outputs because people run these tests rather than a computer need to be as unambiguous as possible.
 
-The major downside of manual testing is that it's not repeatable: every time Wordplay's implementation changes, you have to do all that clicking and typing again, in the same order, to see if things still work. So, we generally want to avoid relying on manual testing alone.
+The major downside of manual testing is that it's not repeatable: every time Wordplay's implementation changes, you have to do all that clicking and typing again, in the same order, to see if things still work. So, we avoid relying on manual testing alone.
 
 To write a manual test, create a branch for your test(s), create a `.md` text file in `tests/manual/` in the central repository, and follow the template in the `README.md` file in that folder.
 
@@ -90,7 +90,7 @@ If your tests are successful, they may reveal bugs. Your job is to diagnose and 
 
 # Submit your pull request (PR)
 
-Once your tests pass as intended and cover the scope of tests you planned to write, commit them, including `Fixed #[issue number]` in your commit message. Once merged, this will close the issue. Then, submit a pull request for review.
+Once your tests pass as intended and cover the scope of tests you planned to write, commit them, including `Fixed #[issue number]` in your commit message. Once merged, the issue will be closed. Then, submit a pull request for review.
 
 Revise your tests until approved. Iterate with the PR reviewer until your pull request is approved and merged.
 

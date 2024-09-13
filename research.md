@@ -1,9 +1,9 @@
 > [!NOTE]
 This list of responsibilities will likely change and adapt as the project's needs change.
 
-Hello researcher! This page describes the research assistant role. You're only eligible for this role if Amy has invited to as a researcher, usually as an undergraduate research assistant. It caries more responsibilities than most roles, and requires more onboarding.
+Hello researcher! This page describes the research assistant role. You're only eligible for this role if Amy has invited you to be a researcher, usually as an undergraduate research assistant. It has more responsibilities than most roles and requires more onboarding.
 
-Here are the (always evolving) responsibilities of the role.
+Here are the (constantly evolving) responsibilities of the role.
 
 Our current researchers are:
 
@@ -17,8 +17,8 @@ Our current researchers are:
 # Inclusion
 
 - [ ] Attend the weekly Wordplaypen meetups.
-- [ ] Ensure people without access the building (e.g. non-registered, non-UW students) have access to the space.
-- [ ] Make Discord a welcoming place to be by welcoming newcomers, helping newcomers them find the right channels to be on and set up their roles, celebrating people's accomplishments, and moderating the space.
+- [ ] Ensure people without access to the building (e.g., non-registered, non-UW students) have access to the space.
+- [ ] Make Discord a welcoming place by welcoming newcomers, helping newcomers find the right channels to be on and set up their roles, celebrating people's accomplishments, and moderating the space.
 
 # Improve
 
@@ -33,7 +33,7 @@ Our current researchers are:
 
 # Research
 
-- [ ] Identify research questions, design research plans, and conduct research, in collaboration with Amy
+- [ ] Identify research questions, design research plans, and conduct research in collaboration with Amy
 - [ ] Select an issue with a `research` label to work on
-- [ ] Attend LCI research meetings and Wordplay research meetings weekly in order to learn about research, and further the project's research.
+- [ ] Attend weekly LCI research meetings and Wordplay research meetings to learn about and further the project's research.
 - [ ] Take on any other contributor roles in alignment with the project's strategic goals (particularly development needs, as this is most often the biggest gap in the community's expertise).

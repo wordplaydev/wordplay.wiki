@@ -1,4 +1,4 @@
-A **maintainer** is a person who has one or more the following privileges on the project:
+A **maintainer** is a person who has one or more of the following privileges on the project:
 
 * Assigning people to issues
 * Approving pull requests and merging them into the `main` branch
@@ -8,9 +8,9 @@ Maintainers also have the following responsibilities:
 
 * Triaging new issues
 * Set project vision
-* Form and managing partnerships with organizations on and off campus, including teachers and partner organizations
+* Form and manage partnerships with organizations on and off campus, including teachers and partner organizations
 * Recruiting, hire, onboard, and train other maintainers
-* Fundraise for the project in order to pay for project needs
+* Fundraise for the project to pay for project needs
 * Review pull requests to ensure code quality
 * Review design proposals to ensure design quality
 * Educate contributors about design, engineering, and other topics necessary for the project's success

@@ -70,7 +70,7 @@ It's also where we manage the project. See our project's [Kanban board](https://
 
 # Join Discord
 
-**Discord** is where we help each other and coordinate our work. Could you post questions, resources, and event information in relevant channels?
+**Discord** is where we help each other and coordinate our work. Post questions, resources, and event information in relevant channels in #contributors, or more specific channels relevant to your topic.
 
 We encourage you to create dedicated channels for issues (named [issue]-description, in the "Issues" category) to coordinate and collaborate as long as you ensure that critical insights and decisions are captured on GitHub. Could you archive the channel once the issue is closed?
 

@@ -7,7 +7,7 @@ To start, review our welcome slides! They provide crucial context for the motiva
 - [ ] **Review our [welcome slides](https://docs.google.com/presentation/d/1TEUSsTXGW2y0yv9tt2KcoVQPbkUONejB1zms4H-bEJQ/edit#slide=id.g28dc14f0177_0_21)**
 
 > [!NOTE]
-Could you be sure to complete these slides? Everyone must understand the project's goals.
+Be sure to complete these slides so that you understand the project's goals.
 
 # Commit to our Code of Conduct
 

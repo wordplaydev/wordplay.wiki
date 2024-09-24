@@ -20,7 +20,7 @@ First, let's discuss some key principles:
 Let's talk about how to contribute.
 
 > [!NOTE]
-We're always trying to find ways to make localization easier. If you think of ideas for how to improve the process below, [report a maintenance issue](https://github.com/wordplaydev/wordplay/issues/new/choose).
+We're always trying to find ways to make localization easier. If you think of ideas for how to improve the process below, [report a maintenance issue](https://github.com/wordplaydev/wordplay/issues/new/choose). The current next version of localization workflow is described in issue [437 Contextualized Localization](https://github.com/wordplaydev/wordplay/issues/437); contribute ideas there.
 
 # Setup
 

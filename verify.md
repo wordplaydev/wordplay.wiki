@@ -1,9 +1,9 @@
 > [!NOTE]
 Please read the instructions below carefully and return to them regularly to ensure you follow our process.
 
-First, you'll need to follow the [setup](setup) instructions for development.
-
 Verification is about ensuring that Wordplay works as intended. Your goal in this role is to write automated unit and end-to-end tests that help us know when something is broken and run manual tests that can't be automated. Success in this role means 1) writing automated tests, 2) finding and reporting defects in high-quality issues, and 3) helping fix defects. Verification is essential to our project's success because teachers and students won't use it if things are broken!
+
+Start by ensuring you've completed the local [setup](setup) instructions.
 
 Here's our verification process.
 
@@ -14,7 +14,7 @@ Our current verification priorities are:
 * [WCAG 2.2](https://www.w3.org/TR/WCAG22/) compliance. Every user interface in the application should comply with every WCAG guideline.
 * Performance. Wordplay should be reasonably performant, even on older devices and slow internet connections.
 
-Based on the priorities above, discuss with your manager and the rest of the verification team and decide where to focus your verification efforts. Identify a specific functionality to test, either at the _unit_ level (e.g., a particular function or component in the implementation) or at the _end-to-end_ level (a specific case of use that a creator might follow that we want to ensure works). Work with your manager to coordinate with others and avoid duplicating work. Think of yourself as part of a larger testing team.
+Based on the priorities above, discuss with maintainers and the rest of the verification contributors where to focus your verification efforts. Identify a specific functionality to test, either at the _unit_ level (e.g., a particular function or component in the implementation) or at the _end-to-end_ level (a specific case of use that a creator might follow that we want to ensure works). Work with your manager to coordinate with others and avoid duplicating work. Think of yourself as part of a larger testing team.
 
 # Examine existing tests
 
@@ -86,7 +86,7 @@ To write a manual test, create a branch for your test(s), create a `.md` text fi
 
 # Fix bugs
 
-If your tests are successful, they may reveal bugs. Your job is to diagnose and fix them. Please help if you get stuck debugging them or need more knowledge about how Wordplay is architected to identify a fix.
+If your tests are successful, they may reveal bugs. Your job is to diagnose and fix them, per the [develop](develop) role guidelines. Please help if you get stuck debugging them or need more knowledge about how Wordplay is architected to identify a fix.
 
 # Submit your pull request (PR)
 
@@ -94,4 +94,4 @@ Once your tests pass as intended and cover the scope of tests you planned to wri
 
 Revise your tests until approved. Iterate with the PR reviewer until your pull request is approved and merged.
 
-Once you're done, go back to step 1 and write more tests!
+Once you're done, go write more tests!

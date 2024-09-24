@@ -28,7 +28,7 @@ Some issues are tagged `needs research`. These issues may require 6+ months of f
 
 # Research the problem
 
-You can find the other people who've contributed to it, or even those who suggested it, and start researching. What problem is it addressing? Should the problem scope be more significant or more minor? Who's needs would it address? Capture all of this in the main body of the issue (not a comment), and revise it as you learn so there's clear documentation about the need. Ensure you understand how any existing Wordplay functionality works in depth before redesigning anything. Please do not assume that the research on the issue is correct or complete; it's your job to fully understand the nature of the problem before proposing designs.
+You can find the other people who've contributed to it, or even those who suggested it, and start researching. What problem is it addressing? Should the problem scope be more significant or more minor? Who's needs would it address? Capture all of this in comments, and revise them so there's clear documentation about the need. Ensure you understand how any existing Wordplay functionality works in depth before redesigning anything. Please do not assume that the research on the issue is correct or complete; it's your job to fully understand the nature of the problem before proposing designs.
 
 One reasonable part of research is engaging with stakeholders (e.g., youth and teachers). If you want to do this (and for most design issues, you should), do not go rogue: consult with the leadership team about how. Talking to youth requires careful planning, talking to teachers requires careful consideration of their limited time, and talking to partners such as not-for-profit organizations requires long-term professional communication and engagement planning. Please do not take these kinds of outreach lightly; poor interaction with a person, community, or organization can permanently harm our ability to learn with communities. That's why we manage these relationships centrally.
 
@@ -36,14 +36,14 @@ If you cannot talk to stakeholders directly, study other existing research, lear
 
 # Propose designs
 
-As you research the need, you'll generate concrete ideas. Your job is to envision concrete designs or redesigns that address the problem and capture them in the GitHub issue's main body text (not in comments). 
+As you research the need, you'll generate concrete ideas. Your job is to envision concrete designs or redesigns that address the problem and post them as **new comments on an issue**.
 
 Which tools to use to do design depends on what you are designing. Some designs might be programming language features; you only need text code examples to sketch designs. Some might be user interface designs; you might use [Figma](https://www.figma.com/). Another design might be writing; you can write text in GitHub. You can choose the tool that best enables you to express your vision.
 
-All designs should be embedded in the GitHub issue they're designed for. If you need to include an image, include a description so contributors who rely on descriptions of visuals can understand what you're proposing.
+All designs should be embedded in the GitHub issue comment. If you need to include an image, include a description so contributors who rely on descriptions of visuals can understand what you're proposing.
 
 > [!IMPORTANT]
-**Do not link to PDFs**. PDFs are not accessible to people who use screen readers without significant effort, so anyone trying to read your design with a screen reader will be unable to. Please don't link to external web links, as links bit rot and have permissions barriers. Everything must be embedded as accessible text and images in the main body of the issue.
+**Do not link to PDFs**. PDFs are not accessible to people who use screen readers without significant effort, so anyone trying to read your design with a screen reader will be unable to. Please don't link to external web links, as links bit rot and have permissions barriers. Everything must be embedded as accessible text and images.
 
 > [!IMPORTANT]
 **Do not link to Fimga designs unless you include screenshots from GitHub**. It's okay to create interface designs in Figma, and include them as images with alt text, but we do not want external links in issues, as permissions change, designs get deleted. We need a self-contained archive of the proposal in an issue.
@@ -59,7 +59,7 @@ When you have a design ready for review, [tag Amy or other design leads](https:/
 
 Expect our design review to go as follows:
 
-- [ ] We'll check to ensure the design specification is in the main issue body, not in a comment, and ask you to move it there if it needs to be put in the right place.
+- [ ] We'll check to ensure the design specification complies with the guidelines above.
 - [ ] We'll read the design specification and generate a list of ambiguities, inconsistencies within the existing design, and violations of the project's core design goals, writing a comment to describe them.
 - [ ] You'll iteratively address design issues until the list is empty 🙂
 

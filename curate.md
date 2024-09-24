@@ -11,7 +11,7 @@ Creating performances entails:
 - [ ] Think of something you'd like to make, alone or with others, and create a GitHub `enhancement` issue describing what you'd like to make. If you can't think of something, check for issues with the label `example` for ideas to work on.
 - [ ] Request to be assigned the issue.
 - [ ] Add the `needs design` label and draft your design concept for the example. 
-- [ ] Tag `@amyjko` when you're ready for design review.
+- [ ] Tag a [maintainer](maintain) when you're ready for design review.
 - [ ] Implement, document, and debug it! The best way to do this is to use [wordplay.dev](https://wordplay.dev), as any other creator would. This is also a good way for us to regularly test the experience of using Wordplay. As you work, file any issues for defects or enhancement ideas you find. (You're in the best position to tell us what could be improved).
 - [ ] When you have a prototype, make it public and post a link to it in #curate on Discord. Get feedback from the community and improve it!
 - [ ] Make sure your project has a name, that each of its source files has a reasonable name, and that it has language tags in at least one one language.

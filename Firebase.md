@@ -7,7 +7,7 @@ If you want to be able to test things like login and gallery features that requi
 - [ ] Install the [Firebase command line tools](https://firebase.google.com/docs/cli).
 - [ ] Then, run ```npm run emu``` to start the emulator.
 
-Almost everything will work like it does on the live website, but some things --- like logging in --- will be different. Write the #contributors channel on Discord if you're stuck.
+Almost everything will work like it does on the live website, but some things &mdash; like logging in &mdash; will be different. Write the #contributors channel on Discord if you're stuck.
 
 
 # Releasing

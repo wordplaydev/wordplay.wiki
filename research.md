@@ -7,7 +7,6 @@ Here are the (constantly evolving) responsibilities of the role.
 
 Our current researchers are:
 
-* Isabel Amaya (`@joonpiter`)
 * Rayana Lyons (`@chiisanadev`)
 
 # Communicate

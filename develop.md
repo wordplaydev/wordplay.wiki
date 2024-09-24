@@ -71,11 +71,11 @@ Fix the defect or build the feature. Talk to everyone who might have a stake in 
 
 If you feel you've made progress as you work, make a commitment that describes your progress. It's okay to have multiple commits as long as the last one explicitly references the issue you worked on so that GitHub automatically closes the issue when your fix is merged. The `main` branch is likely to change as you work.
 
-Ensure you regularly pull updates into your fork.
+Ensure you regularly pull updates into your fork, following the [synchronization guidelines](https://github.com/wordplaydev/wordplay/wiki/setup#stay-in-sync).
 
-Some issues involve adding or modifying localization strings. If that applies to your issue, could youcalize](localize) guide so that you properly mark strings in other locales as outdated or unwritten.
+Some issues involve adding or modifying localization strings. If that applies to your issue, [localize](localize) guide so that you properly mark strings in other locales as outdated or unwritten.
 
-Ensure you? The final commit has `Fixed #[issue number]`, so GitHub will automatically close the issue when it is merged into `main`.
+Ensure your final commit has `Fixed #[issue number]`, so GitHub will automatically close the issue when it is merged into `main`.
 
 # Submit a pull request (PR)
 
@@ -83,8 +83,6 @@ When you believe your work is done, submit your pull request, requesting your fo
 
 Once your work is done, we'll schedule it for the next weekly release to production.
 
-# Cleanup
-
-Once your pull request is accepted, delete your branch if it hasn't been deleted already so we have a tidy set of branches. (Your commits are saved; it's just the branch that's gone.)
+# Next steps
 
 Once you're done, pick another issue to work on!

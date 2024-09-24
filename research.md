@@ -10,8 +10,9 @@ Our current researchers are:
 * Rayana Lyons (`@chiisanadev`)
 
 # Onboard
-- [ ] Have Amy add you as a collaborator to GitHub
-- [ ] Ensure you've joined the Discord server and Amy gives you the `research assistant` role.
+- [ ] Give Amy your GitHub username so she can add you as a collaborator.
+- [ ] Ensure you've joined the Discord server and claim the `research assistant` role.
+- [ ] Give Amy your student # so she can give you access to MGH 015
 
 # Communicate
 - [ ] Attend the weekly leadership huddle with Amy

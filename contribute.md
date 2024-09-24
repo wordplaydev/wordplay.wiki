@@ -14,7 +14,7 @@ Be sure to complete these slides so that you understand the project's goals.
 Before getting started, there are several key principles we expect you to follow when contributing to the project:
 
 > [!NOTE]
-You don't need to skim these. They're the most essential part of contributing.
+Don't skim these. They're the most essential part of contributing.
 
 Let's start with expectations. These are important because they set norms for behavior, communication, and conduct in this community. Please read each one carefully, and make sure to do each of them.
 

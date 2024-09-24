@@ -9,6 +9,10 @@ Our current researchers are:
 
 * Rayana Lyons (`@chiisanadev`)
 
+# Onboard
+- [ ] Have Amy add you as a collaborator to GitHub
+- [ ] Ensure you've joined the Discord server and Amy gives you the `research assistant` role.
+
 # Communicate
 - [ ] Attend the weekly leadership huddle with Amy
 - [ ] Post weekly progress reports on the LCI Slack #research channel

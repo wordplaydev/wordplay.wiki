@@ -16,7 +16,7 @@ Our current researchers are:
 
 # Communicate
 - [ ] Attend the weekly leadership huddle with Amy
-- [ ] Post weekly progress reports on the LCI Slack #research channel
+- [ ] Post weekly progress reports on the [https://lcicenter.slack.com](LCI Slack) #research channel
 
 # Inclusion
 

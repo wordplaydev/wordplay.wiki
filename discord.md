@@ -1,6 +1,6 @@
 # Discord
 
-We use Discord for our contributor community, as well as for creators. Below are a few details about how we've configured it.
+We use [Discord](https://discord.gg/Jh2Qq9husy) for our contributor community, as well as for creators. Below are a few details about how we've configured it.
 
 ## Self-Assigned Roles
 

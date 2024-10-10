@@ -50,7 +50,7 @@ If you're working on an existing issue, be sure to check if there are other assi
 
 # Set up a draft pull request for the issue
 
-To prepare to work on the issue, follow the [pull request](pull-request) instructions.
+To prepare to work on the issue, follow the [pull request](pull-requests) instructions.
 
 # Write
 

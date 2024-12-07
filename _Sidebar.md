@@ -1,6 +1,7 @@
 ### Getting started
 
 * [Contribute](contribute)
+* [Code of Conduct](conduct)
 * [Governance](governance)
 * [Setup](setup)
 * [Pull Requests](pull-requests)

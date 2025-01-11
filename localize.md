@@ -166,7 +166,13 @@ Code that is alone in a paragraph shows its output. Code that is inline in a par
 
 # Machine translation
 
-Machine learning tools can be reasonable at providing a first draft of translations. We have some basic support for this built in to the `verify-locales.ts` script; if logged in to a Google Cloud account locally, the script will attempt to translate any unwritten strings `$?` from English into the target locales. It's far from perfect; not only is the writing often above the reading level we intend, but it also breaks our template syntax occasionally. Think of this is as a first draft, which you then heavily edit it. We tag all machine translated text with `$~`, so anything with that prefix should be reviewed and edited by someone fluent in the language.
+Machine learning tools can be reasonable at providing a first draft of translations. If you're starting from scratch on a locale, you can use the following command to generate an initial translation. For example, if you wanted to generate Punjabi, you would find the locale and region for the language (`pa-IN`), then run:
+
+```
+npm run translate-locales pa-IN
+```
+
+For this to work, you need to download Google Cloud command line tools, create an account, link a credit card, log in on the command line, and then run the command above. The script will attempt to translate any unwritten strings `$?` from English into the target locales. It's far from perfect; not only is the writing often above the reading level we intend, but it also breaks our template syntax occasionally. Think of this is as a first draft, which you then heavily edit it. We tag all machine translated text with `$~`, so anything with that prefix should be reviewed and edited by someone fluent in the language. Expect many errors as well, as sometimes Google Translate mangles the syntax of our markup language.
 
 Want some help setting up Google Cloud? Ask a maintainer.
 

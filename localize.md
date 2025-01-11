@@ -68,9 +68,7 @@ That means you're the first to work on it!
 You'll find a folder `static/locales/example` that contains templates to start from.
 
 -   Copy that folder and rename it and its files to the language code that you want to work on, or copy an existing locale and start from it (being careful to keep track of which strings aren't yet translated).
--   Then find `Locale.ts` and find the `EventuallySupportedLocales` variable. Add the locale you're working on to that list; make sure it matches the name and region you give for the locale file. This will make it so that you can switch to the locale locally, even though the locale isn't supported yet.
-
-Before you can test your edits in the interface, you need to add the locale you're editing to the "eventually" supported locales. These are stored in `Locale.ts`, in a constant near the top of the file. Add it there, and you'll be able to see that option in the language chooser.
+-   Then find `SupportedLocales.ts` and find the `EventuallySupportedLocales` variable. Add the locale code you're working on to that list; make sure it matches the name and region you give for the locale file. This will make it so that you can switch to the locale locally, even though the locale isn't supported yet.
 
 The recommended editing setup is as follows:
 

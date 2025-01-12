@@ -44,7 +44,7 @@ There are three kinds of issues you can work on:
 
 * Find defects or unfinished work for the language and region that you want to work on. Search the issues to see if there is an issue already corresponding to the locale, or a specific issue marking an enhancement or defect. 
 
-* Run `npm run locales` to see if there are any unwritten strings for the locale you want to work on. If there are, create an issue to represent your work, and then follow the steps below to write those missing our out of date strings.
+* Run `npm run locales` to see if there are any unwritten strings for the locale you want to work on or other errors to fix. If there are, create an issue to represent your work, and then follow the steps below to write those missing our out of date strings.
 
 If you're working on an existing issue, be sure to check if there are other assignees already working on it and which fork they are working in. If there are none, write a comment on the issue, tagging a [maintainer](maintain) to request assignment.
 
@@ -169,7 +169,7 @@ Code that is alone in a paragraph shows its output. Code that is inline in a par
 Machine learning tools can be reasonable at providing a first draft of translations. If you're starting from scratch on a locale, you can use the following command to generate an initial translation. For example, if you wanted to generate Punjabi, you would find the locale and region for the language (`pa-IN`), then run:
 
 ```
-npm run translate-locales pa-IN
+npm run translate pa-IN
 ```
 
 For this to work, you need to download Google Cloud command line tools, create an account, link a credit card, log in on the command line, and then run the command above. The script will attempt to translate any unwritten strings `$?` from English into the target locales. It's far from perfect; not only is the writing often above the reading level we intend, but it also breaks our template syntax occasionally. Think of this is as a first draft, which you then heavily edit it. We tag all machine translated text with `$~`, so anything with that prefix should be reviewed and edited by someone fluent in the language. Expect many errors as well, as sometimes Google Translate mangles the syntax of our markup language.

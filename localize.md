@@ -44,7 +44,7 @@ There are three kinds of issues you can work on:
 
 * Find defects or unfinished work for the language and region that you want to work on. Search the issues to see if there is an issue already corresponding to the locale, or a specific issue marking an enhancement or defect. 
 
-* Run `npm run locales` to see if there are any unwritten strings for the locale you want to work on or other errors to fix. If there are, create an issue to represent your work, and then follow the steps below to write those missing our out of date strings.
+* Run `npm run locales` to see if there are any unwritten strings for the locale you want to work on or other errors to fix. If there are, create an issue to represent your work, and then follow the steps below to write those missing or machine translated strings.
 
 If you're working on an existing issue, be sure to check if there are other assignees already working on it and which fork they are working in. If there are none, write a comment on the issue, tagging a [maintainer](maintain) to request assignment.
 
@@ -110,7 +110,7 @@ You'll see different sections of this file:
 All strings in the locale file support a **template** syntax, which allows for a few kinds of dynamic behavior.
 
 -   **Unwritten**. To indicate that the string has not yet been written, write an `"$?"` at the beginning of it. This will help you keep track of what's not yet written.
--   **Out of date**. To indicate that the string might be out of date with respect to the primary English translation, write an `"$!"` at the beginning of it. Any time someone makes a change to the English translation, they should add these to every other translation so that others know to check them.
+-   **Revised**. To indicate that the string might was revised, meaning that other strings need to be re-translated with respect to other translations, write an `"$!"` at the beginning of it. This will indicate that other locales may need to be revised.
 -   **Inputs**. Some strings take inputs, as noted in their documentation. To refer to an input value, use a $, followed by the number of the input desired, starting from 1. For example, if a string took one input, and that input happened to be `Amy` you could say `"Hello, my name is $1"` and that would generate the text `"Hello, my name is Amy"` at runtime.
 -   **Terminology** Remember the `term` field above? To refer to a term, `$` followed by any number of word characters (in regex, `/\$\w/`). `"To create a new $program, click here."`
 -   **Conditions** To conditionally select a string, use `??`, followed by an input that is either a boolean or possibly undefined value, and true and false cases:

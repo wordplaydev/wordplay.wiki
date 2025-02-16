@@ -2,6 +2,18 @@ We're so excited to have your help curating great examples! Curators have the ov
 
 A major part of this role is becoming knowledgeable about how to write programs in Wordplay. This knowledge will help you create examples, answer others' questions about the language, and evaluate the content that others create for content violations. Learning a new programming language takes time, so don't worry if you don't understand it right away!
 
+# Create "how to" content
+
+Wordplay has a section of it's documentation called "how to", which contains a collection of content for how to do things with its language and APIs. Each of these how to guides should be more than just explaining a single language construct or API, but less than a full example project. Think of these as little reusable, adaptable design patterns for achieving behaviors that creators want to make.
+
+To make one:
+
+- [ ] Make sure there isn't an 'how to' for the design pattern already
+- [ ] Create a file in `static/locales/en-US/how` (or any other locale if you want to create a locale-specific example). You'll need to choose a unique identifier for it.
+- [ ] Add that identifier to `HowTo.ts`, which has an object that should contain the ID. Specify a valid category for the design pattern.
+- [ ] Write the how to document in your text file. The first line should be a title, the last line one more or related how to IDs (at least one is required), and everything else in between should be Wordplay markdown syntax. Follow the other examples for the tone and content.
+- [ ] When you want feedback, submit a draft pull request and we can iterate on it until the content is ready.
+
 # Create examples
 
 We want to create rich Wordplay examples that inspire students to create their own projects. Your goal is to create interesting examples that illustrate design patterns, functionality, and ideas not yet illustrated on the platform. This means becoming an expert on the Wordplay programming language and platform.

@@ -17,7 +17,7 @@ Our current top-level design priorities are:
 2. Support all of the world's natural languages (to ensure everyone can use Wordplay, regardless of language fluency)
 3. Enable rich secondary-level teaching and learning experiences (grades 6-12) (to ensure everyone has opportunities to learn computing through school)
 
-Wordplay's issues reflect smaller parts of achieving these larger design goals. All of the issues tagged `needs design` need design work. (There may also be some missing that tag, but it also needs design work.) Some are tagged _enhancement_, which means they are new features that could be added to Wordplay. Others are tagged `defect,` which means there's something broken that needs a redesign. Issues in the 1.0 backlog are the highest priority.
+Wordplay's issues reflect smaller parts of achieving these larger design goals. All of the issues tagged `needs design` need design work. (There may also be some missing that tag, but it also needs design work.) Some have the issue type `improvement`, which means they are new features that could be added to Wordplay. Others have the issue type `defect,` which means there's something broken that needs a redesign. Issues in the 1.0 backlog are the highest priority.
 
 Of course, many design opportunities in Wordplay still need to be resolved. If you have an idea for a new feature or an improvement, [create a new issue](https://github.com/wordplaydev/wordplay/issues/new/choose), and we'll review it to see if we should include it. We need your voice on the design to make it better!
 

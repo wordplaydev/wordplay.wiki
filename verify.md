@@ -29,7 +29,7 @@ Based on these, identify some important but not yet tested aspects of the unit o
 
 First, search the GitHub issues to verify that there isn't an existing issue for the verifications needed. If you find one and it's not assigned, you can assign it yourself. If contributors are already assigned, comment on the issue and ask if you can join the team and help.
 
-If you don't find an issue, create one to represent the set of tests you want to write, labeling it a `defect`. Describe the functionality that has not yet been tested and the unit's scope or end-to-end tests you want to build. Assign yourself to the issue and any other collaborators you're working with.
+If you don't find an issue, create a `defect` issue to represent the set of tests you want to write. Describe the functionality that has not yet been tested and the unit's scope or end-to-end tests you want to build. Assign yourself to the issue and any other collaborators you're working with.
 
 # Set up a draft pull request for the issue
 

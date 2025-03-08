@@ -65,10 +65,9 @@ These are separate files primarily for efficiency: because tutorial can be large
 
 You may not see a folder for the language code you want to work on.
 That means you're the first to work on it!
-You'll find a folder `static/locales/example` that contains templates to start from.
 
--   Copy that folder and rename it and its files to the language code that you want to work on, or copy an existing locale and start from it (being careful to keep track of which strings aren't yet translated).
--   Then find `SupportedLocales.ts` and find the `EventuallySupportedLocales` variable. Add the locale code you're working on to that list; make sure it matches the name and region you give for the locale file. This will make it so that you can switch to the locale locally, even though the locale isn't supported yet.
+-   Ask Amy to generate the language files for the language, and a draft machine translation from English. She'll use the `npm run translate` command to do that, but using her Google account, which pays for the translation.
+-   Find `SupportedLocales.ts` and find the `EventuallySupportedLocales` variable. Add the locale code you're working on to that list; make sure it matches the name and region you give for the locale file. This will make it so that you can switch to the locale locally, even though the locale isn't supported yet.
 
 The recommended editing setup is as follows:
 

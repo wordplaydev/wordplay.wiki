@@ -148,8 +148,17 @@ Pick one or more of these, carefully read through the entire document, and ask q
 
 Once you have a role, you should have everything you need to get started!
 
+# 4. Join a team
 
-# 4. Get compensated
+You can always work solo on ad hoc issues, but consider joining a team to work on one of the project's current priorities. They are:
+
+* *How to team* (Discord #how-to-guide). There is a how to guide on the platform that contains simple example tutorials for common, reusable design patterns in Wordplay projects. This supplements the tutorial and language code, bridging the gap between core language and API features and full projects. Joining this team means becoming an expert on the Wordplay language and writing content for the how to guide to teach others.
+* *Accessibility team*. There’s a growing list of defects to resolve to move towards full WCAG 2.1 AA compliance. Join this team to become an expert at accessibility and screen readers, and help us find and fix accessibility defects.
+* *Localization team*. We aspire to support all of the world's languages, at reading levels appropriate for 11-15 year olds. Join this team if you have a non-English language you want to make great on the platform!
+* *Mobile team*. This team's goal is to make the Wordplay interaction design function well on phones and tablets. We have many issues labeled `mobile`; join the developer team and let's fix these.
+* *Programming language team*. Interested in helping develop the programming language itself? Join this developer team and work with Amy to help close out language bugs and features.
+
+# 5. Get compensated
 
 There are a few ways to gain recognition for your contributions.
 

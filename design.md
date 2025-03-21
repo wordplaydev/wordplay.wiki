@@ -28,15 +28,18 @@ Some issues are tagged `needs research`. These issues may require 6+ months of f
 
 # Research the problem
 
-Read the issue and its history closely. Find the other people who've contributed to the issue. Should the problem scope be more significant or more minor? Who's needs would it address? Capture all of this in comments, and revise them so there's clear documentation about the need. Ensure you understand how any existing Wordplay functionality works in depth before redesigning anything. Please do not assume that the research on the issue is correct or complete; it's your job to fully understand the nature of the problem before proposing designs.
+Read the issue and its history closely. Make sure you understand what its about, and if you don't understand it, ask someone (by posting a comment, or in the meetup). Find the other people who've contributed to the issue. Should the problem scope be more significant or more minor? Who's needs would it address? Capture all of this in comments, and revise them so there's clear documentation about the need. Ensure you understand how any existing Wordplay functionality works in depth before redesigning anything. Please do not assume that the research on the issue is correct or complete; it's your job to fully understand the nature of the problem before proposing designs.
 
 One reasonable part of research is engaging with stakeholders (e.g., youth and teachers). If you want to do this (and for most design issues, you should), **do not go rogue**: consult with maintainers about how to engage community. Talking to youth requires careful planning, talking to teachers requires careful consideration of their limited time, and talking to partners such as not-for-profit organizations requires long-term professional communication and engagement planning. Please do not take these kinds of outreach lightly; poor interaction with a person, community, or organization can permanently harm our ability to learn with communities. That's why we manage these relationships centrally.
 
-If you cannot talk to stakeholders directly, study other existing research, learn from online communities discussing the issue, and consult the leadership team for suggested resources. There's a lot of knowledge in the world that can be gained about a problem. (If you're an Informatics student, INFO 300 Research Methods is the best preparation for this work.)
+If you cannot talk to stakeholders directly, study other existing research, learn from online communities discussing the issue, and consult the leadership team for suggested resources. Perhaps do a usability study, if there is a usability issue. There's a lot of knowledge in the world that can be gained about a problem. (If you're an Informatics student, INFO 300 Research Methods is the best preparation for this work.)
 
 # Propose designs
 
-As you research the need, you'll generate concrete ideas. Your job is to envision concrete designs or redesigns that address the problem and post them as **new comments on an issue**.
+As you research the need, you'll generate concrete ideas. Your job is to envision concrete designs or redesigns that address the problem and post them as **new comments on an issue**. Here are some solid designs others in the community have contributed:
+
+* [Large deletion confirmation](https://github.com/wordplaydev/wordplay/issues/499#issuecomment-2489926145):
+* [Email only login compliant with privacy laws](https://github.com/wordplaydev/wordplay/issues/628#issuecomment-2700235279)
 
 Which tools to use to do design depends on what you are designing. Some designs might be programming language features; you only need text code examples to sketch designs. Some might be user interface designs; you might use [Figma](https://www.figma.com/). Another design might be writing; you can write text in GitHub. You can choose the tool that best enables you to express your vision.
 

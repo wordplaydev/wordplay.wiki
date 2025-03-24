@@ -67,7 +67,8 @@ The meetups involve:
 
 * Welcoming newcomers
 * Updates on the project
-* Huddles by contribution role
+* Community building activities
+* Team huddles
 * Lots of peer learning, peer teaching, and problem solving together on project priorities!
 
 We sometimes have food, depending on project funding.

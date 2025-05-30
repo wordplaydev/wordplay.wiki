@@ -3,7 +3,7 @@ Welcome! Our vision is to make programming accessible to everyone, regardless of
 * Designing and redesigning the language and platform
 * Implementing and refining user interface features
 * Improving correctness and reliability of current features
-* Localizing to one or more of the world's languages<
+* Localizing to one or more of the world's languages
 * Writing automated tests
 * Creating Wordplay examples to inspire youth
 * Verifying accessibility

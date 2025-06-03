@@ -57,7 +57,7 @@ After you fill out the application, we'll reach out with an email that details h
 ## Join a meetup
 
 > [!NOTE]
-Spring 2025 meetups are in meets in **Odegaard Undergraduate Library 136, Wednesdays 5:30-6:50pm**. Our first day April 2nd and our last is June 4th. The library has restricted access; for non-UW visitors, you'll need to [fill out this form](https://forms.gle/3Bhw4MXJpe7Qrvr19) on the Thursday before the meetup in order to have access.
+Summer 2025 meetups are online on [Zoom](https://washington.zoom.us/my/amyjko), Wednesdays 5:00-6:00pm**. Our first day is June 18th and our last is August 27th. The library has restricted access; for non-UW visitors, you'll need to [fill out this form](https://forms.gle/3Bhw4MXJpe7Qrvr19) on the Thursday before the meetup in order to have access.
 
 We currently hold meetups once a week on Wednesday evenings on the University of Washington campus. We use the collocated time to build community, make friendships, and help each other. In person gathering is
 important, because it allows for trust building and learning that's not

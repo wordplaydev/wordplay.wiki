@@ -40,7 +40,7 @@ There many ways to contribute! You can:
 * 🤝 Organize and support contributors to help them succeed
 * 👩🏻‍🏫 Serve as a maintainer
 
-# 1. Apply
+# ✍️ Apply
 
 To ensure everyone who contributes understands the project goals, we ask you do a bit of homework.
 
@@ -53,7 +53,7 @@ We review these roughly once a week.
 
 
 
-# 2. Connect
+# 🗣️ Connect
 
 ## Discord
 
@@ -91,7 +91,7 @@ Attendance is not mandatory to be a contributor. You're welcome to contribute as
 
 
 
-# 3. Orient
+# 📖 Orient
 
 Now that you're connected, let's get you oriented.
 
@@ -119,7 +119,7 @@ Before you can contribute, learn the Wordplay programming language.
 
 It's okay if you don't feel like you've mastered the language after the tutorial. The important part is that you have a sense of the scope of content, functionality, and possibilities, so you have context for your work.
 
-## Choose a role
+## Learn about roles
 
 There are many ways to contribute to the project:
 
@@ -130,12 +130,13 @@ There are many ways to contribute to the project:
 -   [Curate](curate)
 -   [Mentor](mentor)
 
-Pick one or more of these roles, carefully read its documentation, and ask for clarifications in the appropriate channel in Discord.
-Each role provides guidance on how to get started.
+Browse the roles above and ask for clarifications in the appropriate channel in Discord.
 
-# 4. Join a team
+# 👫 Get started
 
-You can always work solo on ad hoc issues, but consider joining a team to work on one of the project's current priorities. They are:
+Start by picking one of the roles above and carefully reading its guide to get started.
+
+You might work solo on an issue, or you could consider joining or creating a team to work on one of the project's current priorities. The current priorities are:
 
 * *How to team* (Discord #how-to-guide). There is a how to guide on the platform that contains simple example tutorials for common, reusable design patterns in Wordplay projects. This supplements the tutorial and language code, bridging the gap between core language and API features and full projects. Joining this team means becoming an expert on the Wordplay language and writing content for the how to guide to teach others.
 * *Accessibility team*. There’s a growing list of defects to resolve to move towards full WCAG 2.1 AA compliance. Join this team to become an expert at accessibility and screen readers, and help us find and fix accessibility defects.
@@ -143,7 +144,7 @@ You can always work solo on ad hoc issues, but consider joining a team to work o
 * *Mobile team*. This team's goal is to make the Wordplay interaction design function well on phones and tablets. We have many issues labeled `mobile`; join the developer team and let's fix these.
 * *Programming language team*. Interested in helping develop the programming language itself? Join this developer team and work with Amy to help close out language bugs and features.
 
-# 5. Get compensated
+# ✅ Get compensated
 
 There are a few ways to gain recognition for your contributions.
 

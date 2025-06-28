@@ -1,17 +1,19 @@
-Hello! Wordplay is an open source project hosted at the University of Washington, facilitated by professor [Amy Ko](https://amyko.phd/). Our vision is to:
+# 👋🏻 Hello!
 
-> make programming accessible to everyone, regardless of language, culture, class, or ability, but particularly to youth and their teachers.
+[Wordplay](https://wordplay.dev) is an open source project educational programming language and platform hosted at the University of Washington. The project is facilitated by professor [Amy Ko](https://amyko.phd/). 
 
-We are a _community-led_ project: power lives primarily within youth and teacher needs, meaning they primarily determine our design priorities. That doesn't mean they dictate everything: we combine their insights with our community's expertise on web development, programming language design, and technical constraints to try to co-design Wordplay into something that reflects and evolves our emerging needs. Our current approach to this is:
+Our vision is to **make programming accessible to everyone, regardless of language, culture, class, or ability, but particularly to youth and their teachers**.
 
-* Amy tries to build partnerships with teachers and their students around Puget Sound, fundraising to support their summer participation in the project. This sometimes involves youth advisory boards, when we have the funding to support them.
+We are a **community-led** project: power lives primarily within youth and teacher needs, meaning they primarily determine our design priorities. That doesn't mean they dictate everything: we combine their insights with our community's expertise on web development, programming language design, and technical constraints to try to co-design Wordplay into something that reflects and evolves our emerging needs. Our current approach to this is:
+
+* Amy builds partnerships with teachers and their students around Puget Sound, fundraising to support their summer participation in the project. This sometimes involves youth advisory boards, when we have the funding to support them.
 * We organize a community of local open-source contributors, mostly undergraduates around Puget Sound, to realize the vision of youth and teachers.
 * Amy and any research assistants she has meet weekly to discuss challenges in the community, platform, our processes and governance, and set design priorities.
 
 You can see [all of your past meeting agendas](https://docs.google.com/document/d/1SewECJcXD5s6cQIFw3OREUCxqxAte2PpBDIET7QrR6c/edit?usp=sharing) and comment on them, as well as see our next meeting agenda, and suggest items for it.
 
+Wordplay is always looking for help and **anyone in the world, at any level of experience**, is welcome to help, as long as they share our mission and follow our [code of conduct](conduct). Read on to decide if you want to help.
 
-Wordplay is always looking for help and **anyone in the world, at any level of experience**, is welcome to help, as long as they share our mission and follow our [code of conduct](conduct).
 
 # 🤨 Why contribute?
 

@@ -14,11 +14,8 @@
 * [Verify](verify)
 * [Localize](localize)
 * [Curate](curate)
-
-### Leadership roles
-
-* [Maintain](maintain)
 * [Research](research)
+* [Maintain](maintain)
 
 ### Infrastructure
 

@@ -1,40 +1,36 @@
-Welcome! Our vision is to make programming accessible to everyone, regardless of language, culture, class, or ability. We're excited to have your help on activities such as:
+Hello! Wordplay is an open source project hosted at the University of Washington, facilitated by professor [Amy Ko](https://amyko.phd/).
 
-* Designing and redesigning the language and platform
-* Implementing and refining user interface features
-* Improving correctness and reliability of current features
-* Localizing to one or more of the world's languages
-* Writing automated tests
-* Creating Wordplay examples to inspire youth
-* Verifying accessibility
-* Moderating in our online community
-* Teaching peers, including programming, testing, software engineering, and design skills
+Our vision is to make programming accessible to everyone, regardless of language, culture, class, or ability, but particularly to youth and their teachers.
 
-Anyone in the world, at any level of experience, is welcome to help, as long as they share our mission and follow our [code of conduct](conduct).
+Wordplay is always looking for help and **anyone in the world, at any level of experience**, is welcome to help, as long as they share our mission and follow our [code of conduct](conduct).
 
+Why contribute?
 
-# Why contribute?
-
-Aside from supporting the project's goals, there are many reasons.
-
-If you're a **student**:
-
-* You can learn technologies like [Typescript](https://www.typescriptlang.org/), [SvelteKit](https://kit.svelte.dev/), and [Firebase](https://firebase.google.com/).
-* You can gain practical skills in software engineering, including bug triage,
-Git workflows, code reviews, verification, and programming languages.
-* Amy will write you a letter of recommendation about your contributions to the
+* If you're a **🧑‍🎓 student**...
+  * You can learn HTML, JavaScript, CSS, [Typescript](https://www.typescriptlang.org/), [SvelteKit](https://kit.svelte.dev/), and [Firebase](https://firebase.google.com/), and other web technologies.
+  * You can gain practical skills in software engineering, including bug triage,
+Git workflows, code reviews, testing, and programming language design and implementation.
+  * Amy will write you a letter of recommendation about your contributions to the
 community.
-* If you're a student at the University of Washington, you can earn elective credit.
+  * If you're a student at the University of Washington, you can earn elective credit through directed research group INFO 494 credit.
+* If you're a **👩🏾‍🏫 teacher**...
+  * Can can shape a platform to work better for your and your students.
+  * You can engage your students in shaping the platform as well, giving them a chance to guide the community's work and shape platforms that are responsive to their interests, needs, and goals.
+* If you're a **👾 developer**...
+  * Advance a not-for-profit, justice-centered open source project that supports teachers, students, and schools.
+  * Tackle challenging design and engineering challenges at the intersection of programming languages, tools, and learning.
 
-If you're a **teacher**:
+There many ways to contribute! You can:
 
-* We need your voice to shape a platform that works for you and your students.
-* We'd love to engage your students in directly shaping the platform as well, giving them a chance to guide the community's work and shape platforms that are responsive to their interests, needs, and goals.
+* 🎨 Design and redesign the language and platform
+* 🖱️ Implement and refining user interfaces
+* 🐞 Test and verify features, accessibility, and content
+* ✍️ Localize the language and platform into the world's languages
+* 📄 Create Wordplay examples, document, and other content to inspire youth and support teachers
+* 💭 Moderate Discord and published Wordplay content
+* 🤝 Organize and support contributors to help them succeed
+* 👩🏻‍🏫 Serve as a maintainer
 
-If you're a **developer**:
-
-* Advance a not-for-profit, justice-centered open source project that supports teachers, students, and schools
-* Tackle challenging design and engineering challenges at the intersection of programming languages, tools, and learning.
 
 
 # 1. Apply
@@ -42,44 +38,19 @@ If you're a **developer**:
 To ensure everyone who contributes understands the project goals, we ask you do a bit of homework.
 
 Fill out the [Wordplay application](https://forms.gle/8iKs2CqAWzxNYVcG8).
-It is extensive, requiring reading, writing, and reflection, and some
-careful planning about your time and commitments. We recommend skimming
-the application first, seeing what's required, and making sure you
-actually want to commit to volunteering. The effort this application
-requires is intentional: we want volunteers who are invested in the
-vision and the project's success, and will be reliable, sustained
-contributors for at least 3 months, if not much longer. 
+The effort this application requires is intentional: 
+we want volunteers who are invested in the vision and the project's success, and will be reliable, sustained contributors for at least 3 months, if not much longer.
 
-After you fill out the application, we'll reach out with an email that details how to engage (or with questions, if you didn't do your homework). We review these roughly once a week, but you're welcome to read ahead below to get started.
+After you fill out the application, we'll reach out with an email that details how to engage (or with questions, if you didn't do your homework). 
+We review these roughly once a week.
 
-# 2. Engage the community
 
-## Join a meetup
 
-> [!NOTE]
-Summer 2025 meetups are online on [Zoom](https://washington.zoom.us/my/amyjko), **Wednesdays 5:00-6:00pm**. Our first day is June 18th and our last is August 27th. The library has restricted access; for non-UW visitors, you'll need to [fill out this form](https://forms.gle/3Bhw4MXJpe7Qrvr19) on the Thursday before the meetup in order to have access.
+# 2. Connect
 
-We currently hold meetups once a week on Wednesday evenings on the University of Washington campus. We use the collocated time to build community, make friendships, and help each other. In person gathering is
-important, because it allows for trust building and learning that's not
- possible online. If we're doing it right, you should look forward to gathering and when you leave, you should have a sense of being supported, having community, and knowing more than you did before!
+## Discord
 
-The meetups involve:
-
-* Welcoming newcomers
-* Updates on the project
-* Community building activities
-* Team huddles
-* Lots of peer learning, peer teaching, and problem solving together on project priorities!
-
-We sometimes have food, depending on project funding.
-
-Our meetups are structured quarterly and we generally expect contributors to complete project commitments at the end of each quarter.
-
-Attendance is not mandatory to be a contributor; you're welcome to contribute asynchronously and remotely or organize your own local meetups. But we do find that collaborating with people, in person, is the best way to contriute.
-
-## Join Discord
-
-**Discord** is where we help each other and coordinate our work. Post questions, resources, and event information in relevant channels in #chat, or more specific channels relevant to your topic.
+**Discord** is where we help each other and coordinate our work. Join it and post questions, resources, and event information in relevant channels in #chat, or more specific channels relevant to your topic.
 
 We encourage you to create dedicated channels for issues (named [issue]-description, in the "Issues" category) to coordinate and collaborate as long as you ensure that critical insights and decisions are captured on GitHub. Archive the channel once the issue is closed.
 
@@ -87,28 +58,39 @@ We encourage you to create dedicated channels for issues (named [issue]-descript
 - [ ] In Discord, update your server nickname in _"Edit Server Profile"_ to `"Your Name (GitHub-username)"` (e.g., Amy's is `"Amy J. Ko (amyjko)` so people can find you on each platform.
 
 > [!IMPORTANT]
-Don't use other platforms (e.g., some other Discord server, Slack, Teams, group chats, etc.) to communicate. Discord is where our community is; if you talk elsewhere, it fragments it. If you have ideas for how to make Discord better support your work, suggest ideas in #chat.
+Don't use other platforms (e.g., some other Discord server, Slack, Teams, group chats, etc.) to communicate. Discord is where our community is; if you talk elsewhere, it fragments it. If you have ideas for how to make Discord better support your work, suggest ideas in Discord #chat.
 
-
-## Join GitHub (required)
+## Join GitHub
 
 **GitHub** is where we discuss issues. All new problems, design proposals, and discussions about specific topics should go there, so there's a record of decisions for everyone to review, enabling newcomers to have all the context necessary to contribute to the problem.
 
-It's also where we manage the project. See our project's [Kanban board](https://github.com/orgs/wordplaydev/projects/7) to check what issues are in our backlog, being actively worked on, or finished.
-
-- [ ] If you don't have a GitHub account, [create one](https://github.com/), and make a note of your username.
+- [ ] If you don't have a GitHub account, [create one](https://github.com/), and make a note of your username, and include it in your Discord server profile, as noted in the Discord section above.
 
 > [!IMPORTANT]
-**GitHub** Be responsive to GitHub comments, especially if someone tags you; try to reply within a few weekdays, even if it's just to say that you'll reply with more detail soon. Ghosting breaks collaboration.
+Be responsive to GitHub comments, especially if someone tags you. Try to reply within a few weekdays, even if it's just to say that you'll reply with more detail soon. Ghosting breaks collaboration and makes other sad :(
+
+## Meetups
+
+> [!NOTE]
+Summer 2025 meetups are online on [Zoom](https://washington.zoom.us/my/amyjko), **Wednesdays 5:00-6:00pm**. Our first day is June 18th and our last is August 27th. See Discord #announcements for day-of updates.
+
+<!-- # The library has restricted access; for non-UW visitors, you'll need to [fill out this form](https://forms.gle/3Bhw4MXJpe7Qrvr19) on the Thursday before the meetup in order to have access. -->
+
+The goal of our meetups is to help you orient, get answers to questions, and find collaborators.
+
+Our meetups are structured quarterly and we generally expect contributors to complete project commitments at the end of each quarter.
+
+Attendance is not mandatory to be a contributor. You're welcome to contribute asynchronously and remotely or organize your own local meetups. But we do find that collaborating with people synchronously is the best way to learn.
 
 
-# 3. Orient to the project
 
-Now that you're connected, you have some learning to do!
+# 3. Orient
 
-## Learn technologies
+Now that you're connected, let's get you oriented.
 
-Contributing to this project will require lots of learning. Don't be surprised if you need to pause and spend some time learning a particular aspect of a tool, programming language, or framework. We view learning as a regular part of contributing, and we hope you will, too! There's no shame in taking responsibility for some work and learning as part of it.
+## Learn web technologies
+
+Contributing to this project will require lots of learning. Don't be surprised if you need to pause and spend some time learning a particular aspect of a tool, programming language, or framework. We view learning as a regular part of contributing, and we hope you will, too!
 
 Here are some of the things you might need to learn:
 
@@ -121,13 +103,12 @@ Here are some of the things you might need to learn:
 
 It is entirely appropriate if most of your time is spent learning. Organize group tutorials, learn with each other.
 
-
 ## Learn Wordplay
 
 Before you can contribute, learn the Wordplay programming language.
 
-- [ ] Complete the [Wordplay tutorial](https://wordplay.dev/learn) to learn the programming language and the interface. This is an essential step for any contribution, so you know what you're enhancing, fixing, localizing, etc. Alternatively, read its documentation and review the many examples in its galleries.
-- [ ] Create an account and make a few Wordplay programs. Get used to what's possible to create with it. As you do this, report what you find confusing or wrong as issues, so we know to improve them.
+- [ ] Complete the [Wordplay tutorial](https://wordplay.dev/learn) to learn the programming language and the interface. This is an essential step for any contribution, so you know what you're enhancing, fixing, localizing, etc. Alternatively, read the [Wordplay guide](https://wordplay.dev/guide) or review the many examples in (https://wordplay.dev/galleries).
+- [ ] Create an account and make a few Wordplay projects. Get used to what's possible to create with it. As you do this, report what you find confusing or wrong as issues, so we know to improve them.
 
 It's okay if you don't feel like you've mastered the language after the tutorial. The important part is that you have a sense of the scope of content, functionality, and possibilities, so you have context for your work.
 
@@ -142,12 +123,8 @@ There are many ways to contribute to the project:
 -   [Curate](curate)
 -   [Mentor](mentor)
 
-Pick one or more of these, carefully read through the entire document, and ask questions about the role in the appropriate channel in Discord. Once you've chosen a role:
-
-- [ ] **Add your GitHub username to your server name in Discord**. This helps everyone associate you on Discord with your username here on GitHub.
-- [ ] **Read the guidelines** for your role(s) the corresponding documents above and get started!
-
-Once you have a role, you should have everything you need to get started!
+Pick one or more of these roles, carefully read its documentation, and ask for clarifications in the appropriate channel in Discord.
+Each role provides guidance on how to get started.
 
 # 4. Join a team
 

@@ -1,26 +1,33 @@
-There are several key principles we expect all contributors to follow when contributing:
-
 > [!NOTE]
 Don't skim these. They're the most essential part of contributing.
 
-Let's start with expectations. These are important because they set norms for behavior, communication, and conduct in this community. Please read each one carefully, and make sure to do each of them.
+All communities need guidelines for behavior to keep them safe and welcoming. Here are ours:
 
-- [ ] **Communicate**. The success of a software project depends on individuals communicating their progress, needs, and knowledge frequently and clearly. All communication related to issues should be in GitHub, the corresponding GitHub issue, so any future contributor (and even yourself) can see the history of discussion and dialog. If you need to communicate about something unrelated to an issue (e.g., coordinating with collaborators), a group chat on Discord is best for more temporary collaborations and a channel for more permanent groups. When someone asks you about something, please reply within a few weekdays—ghosting is highly damaging to collaboration and the project. You can set practices to regularly check your GitHub and Discord notifications so you can reply to people trying to reach you.
+- [ ] **💬 Communicate**. Our success depends on talking to each other in shared spaces and responding when someone needs help or information. This means:
+  * Responding with "I don't know" or "I can't do this after all" instead of ghosting
+  * Commenting on GitHub issues or pull request when you have an update
+  * Writing in appropriate Discord channel for anything else
+  * Avoiding communicating or creating content on other platforms, which fragments our communication
 
-- [ ] **Learn**. Making software requires learning. Learning counts as progress in this community, even if it doesn't immediately translate into contributions. Find others to learn with and get feedback and help from others who know skills. This also means asking for help, which can be scary: it's a signal that you don't know something, and we understand why you might fear being judged for not knowing something. But with software design and development, not knowing something is _normal_. Start with documentation, then contributors, and especially maintainers, who know more about the project's implementation than others. If it's about a particular issue on GitHub, tag someone in a comment. If it's about something more general, post it on the appropriate channel in Discord. Default to posting publicly because it's almost certain that someone else has the same question. Only use private questions if it is a confidential topic.
+- [ ] **🤗 Care**. It is essential that everyone in the community lead with love. That can mean:
+  * Affirming help seeking
+  * Encouraging and supporting learning
+  * Supporting someone who is struggling
+  * Teach someone who needs help learning
+  * Congratulating someone on their accomplishments
+  * Respecting each others' identities and preventing bullying
 
-- [ ] **Read documentation**. This wiki has documents nearly every aspect of this project; most of the technologies we use have extensive documentation. Read it all carefully; if it doesn't answer your question, use the #chat channel on Discord to get help.
+- [ ] **📚 Learn**. Making software requires learning. This can mean:
+  * Finding others to learn with
+  * Getting help from others who know a bit more
+  * Being vulnerable enough to ask for help when you're stuck
 
-- [ ] **Protect each other**. If you're ill, don't come to meetups. If you see bullying of any kind, stop it. If you see someone attacking another student for their identity, call them in and hold them accountable. This has to be a place where everyone is safe, physically and emotionally.
+- [ ] **🙋🏻 Critique**. This project only improves if you report things that aren't working. This can mean:
+  * Reporting things that seem confusing or broken
+  * Finding accessibility and language problems that might prevent use or contribution
+  * Doing work that strives for excellence
 
-- [ ] **Keep everything in GitHub (eventually)**. You're welcome to use other platforms and tools to do your work, but a GitHub issue should represent all work, and all work should eventually end up in GitHub. Create topics to describe your work, assign yourself to issues, and keep your work embedded using GitHub markdown. There should be no external links to content hosted elsewhere; such links break or become inaccessible, making them useless for future contributors.
-
-- [ ] **Engage**. If you're a student at UW, I expect you to be an engaged part of the community. For those who signed up for credit at UW, we expect attendance at the weekly meetup. Join the [UW CREATE](https://create.uw.edu/) and [DUB](https://dub.washington.edu) mailing lists, attend our seminars and learn more about accessible computing and HCI. Maybe even fall in love with HCI, computing education, and accessibility research!
-
-- [ ] **Be precise**. Don't take shortcuts or ignore design details; work on them or detail the work to be done later. This is important in any engineering and design work, which demands detail in both building and verification. Still, it also matters greatly for our project goals of decolonization, justice, and equity in programming. Details of the mundane are where many injustices often live because they are easiest to ignore.
-
-- [ ] **Be consistent**. This project has a large number of established architectural and interaction design patterns. Most were consciously chosen to support some design goal; some may have been accidents or poorly thought through. Before you begin design or engineering work, study how things have been done and do them like that. If you want to deviate from things' work, pause, talk to others, and ensure that deviation is a good idea. Don't deviate just because it's the easier path.
-
-- [ ] **Be critical**. This project only improves if you report things that aren't working. That includes things you think are design flaws, usability and accessibility problems, defects, complexities, and even this documentation. It's up to all of us to notice when something could be better. [Report all issues](https://github.com/wordplaydev/wordplay/issues) here in GitHub.
-
-- [ ] **Be you**. The most important value of this community is that you are yourself. That can require some courage! And it can mean many things. Be honest with yourself and others about your goals, your limits, and your fears. It also means bringing your own ideas, knowledge, and values. It means *not* using generative language models (LLMs, GenAI, ChatGPT, etc.) to avoid generating ideas or communicating your ideas. We want to learn from you, not from likely sequences of tokens on the public internet.
+- [ ] **🌎 Be you**. Diversity is our community's greatest asset. That can me:
+  * Be your authentic self
+  * Have pride in the unique perspectives that you bring to this community
+  * Creating things yourself, rather than delegating them to generative AI, which is the voice of others

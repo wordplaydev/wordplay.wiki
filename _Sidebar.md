@@ -2,7 +2,6 @@
 
 * [Contribute](contribute)
 * [Code of Conduct](conduct)
-* [Governance](governance)
 
 ### Roles
 

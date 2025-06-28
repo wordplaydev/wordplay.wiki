@@ -10,7 +10,7 @@ Welcome! Our vision is to make programming accessible to everyone, regardless of
 * Moderating in our online community
 * Teaching peers, including programming, testing, software engineering, and design skills
 
-Anyone in the world, at any level of experience, is welcome to help, as long as they share our mission and follow our [/conduct](code of conduct).
+Anyone in the world, at any level of experience, is welcome to help, as long as they share our mission and follow our [code of conduct](conduct).
 
 
 # Why contribute?

@@ -3,8 +3,6 @@
 * [Contribute](contribute)
 * [Code of Conduct](conduct)
 * [Governance](governance)
-* [Setup](setup)
-* [Pull Requests](pull-requests)
 
 ### Roles
 
@@ -16,6 +14,11 @@
 * [Curate](curate)
 * [Research](research)
 * [Maintain](maintain)
+
+### Tips
+
+* [How to set up local development](setup)
+* [How to submit a pull request](pull-requests)
 
 ### Infrastructure
 

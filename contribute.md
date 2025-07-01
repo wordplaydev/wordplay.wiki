@@ -80,6 +80,10 @@ Be responsive to GitHub comments, especially if someone tags you. Try to reply w
 
 ## Meetups
 
+
+> [!IMPORTANT]
+Summer meetups are on hold due to a bike injury on June 29th that Amy is recovering from. We will update here again when they resume, possibly July 9th, 2025.
+
 > [!NOTE]
 Summer 2025 meetups are online on [Zoom](https://washington.zoom.us/my/amyjko), **Wednesdays 5:00-6:00pm**. Our first day is June 18th and our last is August 27th. See Discord #announcements for day-of updates.
 

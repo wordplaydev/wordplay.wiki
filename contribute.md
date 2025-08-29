@@ -81,11 +81,8 @@ Be responsive to GitHub comments, especially if someone tags you. Try to reply w
 ## Meetups
 
 
-> [!IMPORTANT]
-Summer meetups are on hold due to a bike injury on June 29th that Amy is recovering from. We will update here again when they resume, possibly July 9th, 2025.
-
 > [!NOTE]
-Summer 2025 meetups are online on [Zoom](https://washington.zoom.us/my/amyjko), **Wednesdays 5:00-6:00pm**. Our first day is June 18th and our last is August 27th. See Discord #announcements for day-of updates.
+Autumn 2025 meetups are online are **Wednesdays 5:30-6:30pm** on the University of Washington, Seattle campus in Lowe 102. Our first day is September 24th and our last is December 10th. See Discord #announcements for day-of updates. If you cannot make it to the Seattle campus, you can also join on [Zoom]([Zoom](https://washington.zoom.us/my/amyjko). In-person is preferred if you're in Puget Sound, as its much easier to collaborate, but we're always excited to welcome remote contributors to the meetup.
 
 <!-- # The library has restricted access; for non-UW visitors, you'll need to [fill out this form](https://forms.gle/3Bhw4MXJpe7Qrvr19) on the Thursday before the meetup in order to have access. -->
 

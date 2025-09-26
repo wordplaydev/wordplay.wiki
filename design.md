@@ -45,6 +45,8 @@ Which tools to use to do design depends on what you are designing. Some designs 
 
 All design proposals should be embedded in an GitHub issue comment. If you need to include an image, include a description so contributors who rely on descriptions of visuals can understand what you're proposing.
 
+It is okay to use external tools to do your design work, and collaborate on it. However, all design proposals must be in GitHub and included as text as images with image descriptions.
+
 > [!IMPORTANT]
 **Do not link to PDFs**. PDFs are not accessible to people who use screen readers without significant effort, so anyone trying to read your design with a screen reader will be unable to. Please don't link to external web links, as links bit rot and have permissions barriers. Everything must be embedded as accessible text and images.
 

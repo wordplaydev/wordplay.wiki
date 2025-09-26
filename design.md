@@ -49,7 +49,7 @@ All design proposals should be embedded in an GitHub issue comment. If you need 
 **Do not link to PDFs**. PDFs are not accessible to people who use screen readers without significant effort, so anyone trying to read your design with a screen reader will be unable to. Please don't link to external web links, as links bit rot and have permissions barriers. Everything must be embedded as accessible text and images.
 
 > [!IMPORTANT]
-**Do not link to Fimga designs unless you include screenshots from GitHub**. It's okay to create interface designs in Figma, and include them as images with alt text, but we do not want external links in issues, as permissions change, designs get deleted. We need a self-contained archive of the proposal in an issue.
+**Do not link to Figma designs unless you include screenshots from GitHub**. It's okay to create interface designs in Figma, and include them as images with alt text, but we do not want external links in issues, as permissions change, designs get deleted. We need a self-contained archive of the proposal in an issue.
 
 > [!IMPORTANT]
 **Do not link to Google Docs**. All text and content should be in GitHub issues so everyone has full context for the discussion and proposals. The communication can't count on random Google Docs linked to your accounts to be available in the future, but we can count on GitHub comments being available.

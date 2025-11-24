@@ -82,7 +82,7 @@ Be responsive to GitHub comments, especially if someone tags you. Try to reply w
 
 
 > [!NOTE]
-Autumn 2025 meetups are online are **Wednesdays 5:30-6:50pm** on the University of Washington, Seattle campus in [Loew 102](https://uw.edu/maps/?low). Our first day is September 24th and our last is December 10th. See Discord #announcements for day-of updates. If you cannot make it to the Seattle campus, you can also join on [Zoom]([Zoom](https://washington.zoom.us/my/amyjko). In-person is preferred if you're in Puget Sound, as its much easier to collaborate, but we're always excited to welcome remote contributors to the meetup.
+Autumn 2025 meetups are online are **Wednesdays 5:30-6:50pm** on the University of Washington, Seattle campus in [Loew 102](https://uw.edu/maps/?low). Our first day is September 24th and our last is December 10th; there is no meetup on November 26th due to Thanksgiving. See Discord #announcements for day-of updates. If you cannot make it to the Seattle campus, you can also join on [Zoom](https://washington.zoom.us/my/amyjko). In-person is preferred if you're in Puget Sound, as its much easier to collaborate, but we're always excited to welcome remote contributors to the meetup.
 
 <!-- # The library has restricted access; for non-UW visitors, you'll need to [fill out this form](https://forms.gle/3Bhw4MXJpe7Qrvr19) on the Thursday before the meetup in order to have access. -->
 

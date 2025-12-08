@@ -147,7 +147,7 @@ You might work solo on an issue, or you could consider joining or creating a tea
 * *How to team* (Discord #how-to-guide). There is a how to guide on the platform that contains simple example tutorials for common, reusable design patterns in Wordplay projects. This supplements the tutorial and language code, bridging the gap between core language and API features and full projects. Joining this team means becoming an expert on the Wordplay language and writing content for the how to guide to teach others.
 * *Accessibility team*. There’s a growing list of defects to resolve to move towards full WCAG 2.1 AA compliance. Join this team to become an expert at accessibility and screen readers, and help us find and fix accessibility defects.
 * *Localization team*. We aspire to support all of the world's languages, at reading levels appropriate for 11-15 year olds. Join this team if you have a non-English language you want to make great on the platform!
-* *Mobile team*. This team's goal is to make the Wordplay interaction design function well on phones and tablets. We have many issues labeled `mobile`; join the developer team and let's fix these.
+* *Mobile team*. This team's goal is to make the Wordplay interaction design function well on phones and tablets. We have many issues labeled `mobile`. Join the developer team and let's fix these.
 * *Programming language team*. Interested in helping develop the programming language itself? Join this developer team and work with Amy to help close out language bugs and features.
 
 # ✅ Get compensated
@@ -161,7 +161,7 @@ If you're a University of Washington student, we can offer you credit. Choose on
 * **INFO 494** Research Studio *Justice-Centered Programming Languages*. Receive 2
  credits of elective credit as compensation for 6 hours/week of
  volunteer effort. Includes some minor additional work for credit.
-* **CSE 499** *Independent Study*. If you are a CSE student and do not want to register for INFO 494, you may register for 2-4 credits. Use the [https://www.cs.washington.edu/academics/ugrad/research#registration](CSE registration process] and just refer to the Wordplay application you filled out.
+* **CSE 499** *Independent Study*. If you are a CSE student and do not want to register for INFO 494, you may register for 2-4 credits. Use the [499 registration form](https://www.cs.washington.edu/academics/ugrad/research#registration) and just refer to the Wordplay application you filled out.
 
 ## Get a recommendation letter
 

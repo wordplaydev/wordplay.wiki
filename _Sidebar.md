@@ -1,7 +1,8 @@
-### Getting started
+### Engage
 
 * [Contribute](contribute)
 * [Code of Conduct](conduct)
+* [Meetups](meetups)
 
 ### Roles
 

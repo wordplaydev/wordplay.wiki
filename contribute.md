@@ -74,6 +74,7 @@ Don't use other platforms (e.g., some other Discord server, Slack, Teams, group 
 **GitHub** is where we discuss issues. All new problems, design proposals, and discussions about specific topics should go there, so there's a record of decisions for everyone to review, enabling newcomers to have all the context necessary to contribute to the problem.
 
 - [ ] If you don't have a GitHub account, [create one](https://github.com/), and make a note of your username, and include it in your Discord server profile, as noted in the Discord section above.
+- [ ] Make sure to set [notifications in GitHub](https://docs.github.com/en/subscriptions-and-notifications/get-started/configuring-notifications) so that you know when someone is trying to reach you about an issue. Email, mobile push, or whatever ensures that you remember to reply to any questions that people have about your contributions.
 
 > [!IMPORTANT]
 Be responsive to GitHub comments, especially if someone tags you. Try to reply within a few weekdays, even if it's just to say that you'll reply with more detail soon. Ghosting breaks collaboration and makes other sad :(

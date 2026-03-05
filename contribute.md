@@ -77,7 +77,7 @@ Don't use other platforms (e.g., some other Discord server, Slack, Teams, group 
 - [ ] Make sure to set [notifications in GitHub](https://docs.github.com/en/subscriptions-and-notifications/get-started/configuring-notifications) so that you know when someone is trying to reach you about an issue. Email, mobile push, or whatever ensures that you remember to reply to any questions that people have about your contributions.
 
 > [!IMPORTANT]
-Be responsive to GitHub comments, especially if someone tags you. Try to reply within a few weekdays, even if it's just to say that you'll reply with more detail soon. Ghosting breaks collaboration and makes other sad :(
+Be responsive to GitHub comments, especially if someone tags you. Try to reply within a few weekdays, even if it's just to say that you'll reply with more detail soon. Ghosting breaks collaboration and makes others sad :(
 
 ## Meetups
 

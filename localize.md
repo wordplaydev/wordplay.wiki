@@ -163,6 +163,41 @@ In the locale and tutorial files, you can also separate paragraphs by using an a
 
 Code that is alone in a paragraph shows its output. Code that is inline in a paragraph just shows the code. Create multiline code either by using `\n` in a string, or for better readability, as an array of strings, where each string is on a line: `["a: 'line one'", "b: a + 'line two'"]`.
 
+## Writing in RTL languages
+
+If you're localizing Wordplay into Arabic, Hebrew, Persian, or any other right-to-left (RTL) language, there are some important things to know before you start writing. VSCode alongside other coding softwares are left-to-right (LTR) editors by default, which means it wasn't designed with RTL text in mind. This doesn't mean you can't use it, but it does mean you need to know what to expect and be careful about.
+
+### How VSCode handles RTL text
+
+VSCode will automatically flip its text direction for you but in a confusing way. Here is what that means in practice:
+
+- **Cursor jumping at direction boundaries.** VSCode does follow Arabic text direction when navigating with arrow keys, but when a line contains both Arabic and English (which is very common in UI strings), the cursor can jump or teleport unexpectedly at the point where the text switches direction. This is normal behavior. It's VSCode switching between RTL and LTR segments. It's also worth knowing that in bilingual bidi text, an English word embedded inside an RTL sentence is still read left to right for that word only. VSCode may not always respect this and can incorrectly flip the text that follows it, even though the surrounding Arabic should continue right to left.
+- **Mixed RTL/LTR strings.** If you type an English word in the middle of an Arabic sentence, VSCode may scramble the visual order of the line. The text in the file itself is correct, but the editor displays it confusingly. Always verify mixed-direction strings in the browser preview, not by how they look in the editor.
+- **Copy-paste.** Copying Arabic text from another app (a browser, Word, etc.) can silently embed invisible left-to-right markers into your string. These don't show up visually but can corrupt how the text renders. If something looks off after pasting, try retyping the text manually instead.
+- **No per-file direction setting.** There is no built-in VSCode toggle to treat a single file as RTL. The editor will always display text LTR-first, so some things will simply look odd on screen even when they are correct.
+
+> **Note**
+> If your text looks jumbled or reversed inside VSCode, take a deep breath, and open the browser preview before assuming something is broken. VSCode's LTR bias often misrepresents RTL strings visually, but the rendered output in Wordplay itself may be perfectly correct. Fixing something that only looks wrong in the editor is one of the most common RTL translation mistakes.
+
+### Making it easier with extensions
+
+If you find VSCode's default RTL behavior too difficult to work with, there are extensions that can help. To find one:
+
+1. Open VSCode and click the **Extensions** icon in the left sidebar (or press `Ctrl+Shift+X` / `Cmd+Shift+X`)
+2. Search for **Arabic** or **RTL** in the search bar
+3. Look for an extension that adds RTL text direction support, such as **Arabic Support** or similar
+4. Click **Install** and reload VSCode when prompted
+
+Alternatively, some contributors find it easier to draft their RTL translations in a native RTL app like Microsoft Word or Notepad, where bidi text behaves naturally, and then paste the finished strings into VSCode. If you do this, double-check for invisible bidi characters introduced during paste (see above).
+
+### Tips for RTL strings in Wordplay
+
+- Always test your strings in the browser preview (`npm run dev`) rather than relying on how they look in the editor
+- For strings that mix Arabic and English (such as a label containing a code keyword or brand name), check the rendered output carefully. These are the most likely to display incorrectly.
+- If a string looks correct in the browser but wrong in VSCode, trust the browser
+- Run `npm run locales` regularly to catch any formatting or syntax issues introduced during RTL editing
+
+
 # Machine translation
 
 Machine learning tools can be reasonable at providing a first draft of translations. If you're starting from scratch on a locale, you can use the following command to generate an initial translation. For example, if you wanted to generate Punjabi, you would find the locale and region for the language (`pa-IN`), then run:

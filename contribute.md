@@ -25,19 +25,19 @@ Git workflows, code reviews, testing, and programming language design and implem
 community.
   * If you're a student at the University of Washington, you can earn elective credit through directed research group INFO 494 credit.
 * If you're a **👩🏾‍🏫 teacher**...
-  * Can can shape a platform to work better for your and your students.
+  * Can shape a platform to work better for your and your students.
   * You can engage your students in shaping the platform as well, giving them a chance to guide the community's work and shape platforms that are responsive to their interests, needs, and goals.
 * If you're a **👾 developer**...
   * Advance a not-for-profit, justice-centered open source project that supports teachers, students, and schools.
   * Tackle challenging design and engineering challenges at the intersection of programming languages, tools, and learning.
 
-There many ways to contribute! You can:
+There are many ways to contribute! You can:
 
 * 🎨 Design and redesign the language and platform
 * 🖱️ Implement and refining user interfaces
 * 🐞 Test and verify features, accessibility, and content
 * ✍️ Localize the language and platform into the world's languages
-* 📄 Create Wordplay examples, document, and other content to inspire youth and support teachers
+* 📄 Create Wordplay examples, documentation, and other content to inspire youth and support teachers
 * 💭 Moderate Discord and published Wordplay content
 * 🤝 Organize and support contributors to help them succeed
 * 👩🏻‍🏫 Serve as a maintainer
@@ -64,7 +64,7 @@ We review these roughly once a week.
 We encourage you to create dedicated channels for issues (named [issue]-description, in the "Issues" category) to coordinate and collaborate as long as you ensure that critical insights and decisions are captured on GitHub. Archive the channel once the issue is closed.
 
 - [ ] Join the [Wordplay Discord](https://discord.gg/Jh2Qq9husy) and make sure you're on the #chat channel. 
-- [ ] In Discord, update your server nickname in _"Edit Server Profile"_ to `"Your Name (GitHub-username)"` (e.g., Amy's is `"Amy J. Ko (amyjko)` so people can find you on each platform.
+- [ ] In Discord, update your server nickname in _"Edit Server Profile"_ to `"Your Name (GitHub-username)"` (e.g., Amy's is `"Amy J. Ko (amyjko)"` so people can find you on each platform).
 
 > [!IMPORTANT]
 Don't use other platforms (e.g., some other Discord server, Slack, Teams, group chats, etc.) to communicate. Discord is where our community is; if you talk elsewhere, it fragments it. If you have ideas for how to make Discord better support your work, suggest ideas in Discord #chat.
@@ -94,7 +94,7 @@ Contributing to this project will require lots of learning. Don't be surprised i
 Here are some of the things you might need to learn:
 
 * Git and GitHub functionality. (_Need to learn? See the [GitHub tutorial](https://docs.github.com/en/get-started/start-your-journey/about-github-and-git)_).
-* VS Code functionality. (_Need to learn? See the [VS Code tutorial](https://code.visualstudio.com/docs/introvideos/basics)_.
+* VS Code functionality. (_Need to learn? See the [VS Code tutorial](https://code.visualstudio.com/docs/introvideos/basics)_).
 * Details of JavaScript, HTML, and CSS syntax and semantics. (_Need to learn? See the [Modern JavaScript tutorial](https://javascript.info/)_).
 * TypeScript and the more general concept of static typing. (_Need to learn? See the [TypeScript tutorial](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html)_).
 * Svelte and SvelteKit concepts and tools. (_Need to learn? See the [Svelte tutorial](https://learn.svelte.dev/tutorial/welcome-to-svelte)_).

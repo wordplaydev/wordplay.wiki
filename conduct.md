@@ -7,7 +7,7 @@ All communities need guidelines for behavior to keep them safe and welcoming. He
 Our success depends on talking to each other in shared spaces and responding when someone needs help or information. This means:
 
 * Responding with "I don't know" or "I can't do this after all" instead of ghosting
-* Commenting on GitHub issues or pull request when you have an update
+* Commenting on GitHub issues or pull requests when you have an update
 * Writing in appropriate Discord channel for anything else
 * Avoiding communicating or creating content on other platforms, which fragments our communication
 
@@ -17,9 +17,9 @@ It is essential that everyone in the community lead with love. That can mean:
 * Affirming help seeking
 * Encouraging and supporting learning
 * Supporting someone who is struggling
-* Teach someone who needs help learning
+* Teaching someone who needs help learning
 * Congratulating someone on their accomplishments
-* Respecting each others' identities and preventing bullying
+* Respecting each other's identities and preventing bullying
 
 # 📚 Be *curious*
 
@@ -39,7 +39,7 @@ This project only improves if you report things that aren't working. This can me
 
 # 🌎 Be *you*
 
-Diversity is our community's greatest asset. That can me:
+Diversity is our community's greatest asset. That can mean:
 
 * Be your authentic self
 * Have pride in the unique perspectives that you bring to this community

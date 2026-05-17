@@ -41,7 +41,7 @@ With localization mode on, translator-facing text on every page becomes editable
 - **Mode rows** (the segmented buttons in Settings, the editor toolbar, etc.) — each option has its own label and tooltip you can edit independently.
 - **Tutorial text** on `/learn` — act and scene titles, scene subtitles, and dialog bubbles. Dialog uses a rich-text editor because the body can contain markup (links, concept references, code samples); the editor warns you if any `@Concept` links don't resolve in the current locale.
 
-Edits are scoped to your device until you submit. You can keep going across sessions; the workspace page (next) shows your queued bundle.
+Edits are scoped to your device **and to the locale you were viewing when you made them**. Switching the application's locale switches which queued edits you see; edits made under each locale are kept separately, so you can have an in-progress fr-FR bundle and an in-progress de-DE bundle at the same time without one overwriting the other. You can keep going across sessions; the workspace page (next) shows your queued bundle for the active locale.
 
 ## The workspace page (`/[locale]/localize`)
 
@@ -70,8 +70,9 @@ For tuple-typed fields (Mode `labels` and `tips`, for example), an additional ro
 
 ### Submit
 
-Appears only when your bundle contains at least one edit. It has:
+Appears only when your bundle contains at least one edit for the active locale. It has:
 
+- A note reminding you that **each submission targets one locale at a time**, naming the locale this bundle will be submitted under. If you have queued edits under a different locale, switch to that locale and submit them separately.
 - A free-text **description** field — the rationale that will appear in your PR body. Required.
 - A **"not spam"** checkbox confirming the edits are good-faith. Required.
 - A **bundle viewer** showing one edit at a time, with prev/next arrows. The path is shown as a `code` block, and the source text appears alongside your override (strikethrough → arrow → new value). Clicking the edit jumps back to the editor with that string selected.
@@ -82,9 +83,10 @@ What the function does:
 1. Validates your bundle.
 2. Fetches the current `[locale].json` and (if applicable) `[locale]-tutorial.json` from `main`.
 3. Applies your edits in place.
-4. Backtranslates each edited string from your target locale into English using Google Translate, so a maintainer who doesn't speak the language can sanity-check the meaning.
-5. Opens a branch and a PR on `wordplaydev/wordplay`. The PR title includes your locale and the edit count; the body includes your displayed name, your rationale, and a table of `Key | Original English | Edited | Backtranslation`.
-6. Returns the PR URL.
+4. Re-serializes the result with Prettier (matching the repo's `.prettierrc.json`), so the PR diff only shows your text changes — not whitespace churn from the JSON round trip.
+5. Backtranslates each edited string from your target locale into English using Google Translate, so a maintainer who doesn't speak the language can sanity-check the meaning.
+6. Opens a branch and a PR on `wordplaydev/wordplay`. The PR title includes your locale and the edit count; the body includes your displayed name, your rationale, and a table of `Key | Original English | Edited | Backtranslation`.
+7. Returns the PR URL.
 
 The success notice on the page links to your new PR — open it to follow review, respond to feedback, or add detail.
 

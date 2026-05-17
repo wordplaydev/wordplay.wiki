@@ -29,7 +29,7 @@ For most edits — fixing a typo, replacing a machine-translated line with a flu
 ## Turn on localization mode
 
 1. Sign in. Submissions require an account so the resulting pull request can credit you.
-2. Open **Settings** (the gear in the page footer) and toggle the **✎** switch on. _(Currently this toggle is shown only when running a local development build; broader availability will come in a future release.)_
+2. Open **Settings** (the gear in the page footer) and toggle the **✎** switch on.
 3. A small header appears at the top of every page indicating localization mode is on, with a 🔗 link to the workspace page (see below).
 
 ## Editing inline

@@ -170,7 +170,7 @@ If you (can) hover over any of the terms in this file, you may see some descript
 
 You'll see different sections of this file:
 
--   `term` includes terminology that's frequently used. Wordplay will use these as headers, but you can also reuse them in other text in this file with the format `$[term]`. For example, suppose you want wanted to reuse the same word "código" everywhere. Rather than writing "código" in some other text, you can just type "$code" and it will be replaced with "código" in the interfaces. This helps ensure consistency everywhere, and makes it easy to change your mind later about what word to use, rather than having to search and replace it.
+-   `glossary` includes widely-used terms that aren't already defined by a concept. Each entry has a `word` (the localized term) and a `definition` (a short, learner-facing explanation). Wordplay uses these as headers, and you can also reference a term elsewhere in your writing with `@` followed by its id. For example, type `@code` and it renders your localized word (say, "código") and links to its glossary definition. This keeps terminology consistent everywhere and lets you change a word in one place rather than searching and replacing it. (Glossary terms share the `@` syntax with concept links — see Formatting below.)
 
 -   `token` includes descriptions of every kind of symbol in a Wordplay program. These appear when selecting a token in the Wordplay editor, and are also given to screen readers to read when selected.
 
@@ -196,7 +196,7 @@ All strings in the locale file support a **template** syntax, which allows for a
 -   **Unwritten**. To indicate that the string has not yet been written, write an `"$?"` at the beginning of it. This will help you keep track of what's not yet written.
 -   **Revised**. To indicate that the string was revised, meaning that other strings need to be re-translated with respect to other translations, write an `"$!"` at the beginning of it. This will indicate that other locales may need to be revised.
 -   **Inputs**. Some strings take inputs, as noted in their documentation. To refer to an input value, use a $, followed by the number of the input desired, starting from 1. For example, if a string took one input, and that input happened to be `Amy` you could say `"Hello, my name is $1"` and that would generate the text `"Hello, my name is Amy"` at runtime.
--   **Terminology** Remember the `term` field above? To refer to a term, `$` followed by any number of word characters (in regex, `/\$\w/`). `"To create a new $program, click here."`
+-   **Terminology** Remember the `glossary` field above? To refer to a term, write `@` followed by its id (e.g. `@code`). For example, `"To create a new @project, click here."` renders the localized word for `project` and links to its glossary definition. Glossary terms share the `@` syntax with concept links (an `@id` resolves to a concept when the id is a concept's, otherwise to a glossary term), and like concepts the ids themselves are not translated. (Earlier locales used `$term` for this; it is now `@term`, so `$` is only for inputs.)
 -   **Conditions** To conditionally select a string, use `??`, followed by an input that is either a boolean or possibly undefined value, and true and false cases:
     -   `"I received $1 ?? [$1 | nothing]"` Would check the value of $1 and if its true or not undefined, show the value of `$1`, and show the text `nothing` otherwise
     -   `"I received $1 ?? [$2 ?? [$1 | $2] | nothing]"` Does the same, but also does a check on the value of $2 inside.
@@ -260,6 +260,7 @@ All `doc` fields in the locale (and all dialog) can use the following formatting
 | **Extra bold** | `^I am extra bold^`                                  |
 | Underline      | `_I am underlined_`                                  |
 | Concept link   | `I am a concept link to @Text`. Concept names can refer to a `node`, `input`, `output`, or `basis` key (e.g. `@FunctionDefinition`), a UI key via `@UI/...`, a how-to via `@HowTo/...`, a Unicode codepoint via its hex (e.g. `@1F4AC`), or a character. Concept names themselves are not translated. |
+| Glossary term  | `I am a @value`. A bare lowercase `@id` refers to a glossary term (from the `glossary` field), rendered as its localized word and linked to its definition. Ids are not translated. |
 | Web link       | `I am a web link to <wordplay@https://wordplay.dev>` |
 | New paragraph  | `\n\n`                                               |
 | Wordplay code  | `\1 + 1\`                                            |

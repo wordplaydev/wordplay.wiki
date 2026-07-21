@@ -41,6 +41,17 @@ With localization mode on, translator-facing text on every page becomes editable
 - **Mode rows** (the segmented buttons in Settings, the editor toolbar, etc.) — each option has its own label and tooltip you can edit independently.
 - **Tutorial text** on `/learn` — act and scene titles, scene subtitles, and dialog bubbles. Dialog uses a rich-text editor because the body can contain markup (links, concept references, code samples); the editor warns you if any `@Concept` links don't resolve in the current locale.
 
+## Guidance for your language
+
+The localization-mode header has a **Guidance** switch (📕/📖) that shows and hides guidance for the language you're working in, and the same guidance appears at the top of the workspace page. It holds the conventions specific to your locale — how to address the reader, how formal to be, what to do about gendered forms when you don't know someone's gender, and terminology choices the `glossary` doesn't cover.
+
+Guidance is unlike every other string in the locale file: it is **written in your language, not translated from English**, so there's no English original to compare it to and it's never machine translated. It can also be empty, which is a fine state for a locale that hasn't settled on anything yet.
+
+You edit it the way you edit anything else in localization mode, and it travels in the same pull request as your other edits. Two things to keep in mind:
+
+- If the guidance carries the machine-translated badge, it was **inferred from the locale's existing translations** rather than written by a fluent speaker. Read it critically and correct it — that's exactly what it's there for.
+- Add to it whenever you make a judgment call the next contributor would otherwise have to make from scratch. "We chose X over Y because Z" is worth one line here and saves an argument later.
+
 Edits are scoped to your device **and to the locale you were viewing when you made them**. Switching the application's locale switches which queued edits you see; edits made under each locale are kept separately, so you can have an in-progress fr-FR bundle and an in-progress de-DE bundle at the same time without one overwriting the other. You can keep going across sessions; the workspace page (next) shows your queued bundle for the active locale.
 
 ## The workspace page (`/[locale]/localize`)

@@ -7,7 +7,7 @@ Please do each of these steps carefully, reading every prompt and error message.
 
 - [ ] **Install Node**. If you don't have `node` installed, [install it](https://nodejs.org/en/download). And if you don't know if you do, you probably don't. It won't hurt to install it again. This allows you to install all the packages that Wordplay depends on to run. Ensure you give Node proper permissions to update and delete packages as necessary; read each prompt carefully.
 - [ ] **Install VS Code**. If you don't have VS Code installed, [install it](https://code.visualstudio.com/). It's a popular code editor and the one we most recommend for contributing. It also has the best support for TypeScript and Svelte of any editor.
-- [ ] **Install VS Code Extensions**. At a minimum, you'll want "Prettier" (which ensures consistent code formatting) and "Svelte for VS Code" (which adds Svelte language features to VS Code). 
+- [ ] **Install VS Code Extensions**. When you first open the project, VS Code will offer its recommended extensions — accept them. "Prettier" (consistent code formatting) and "Svelte for VS Code" (Svelte language features) are the important ones. Prettier is genuinely required, not just recommended: the project formats on save, and without it VS Code falls back to its own built-in JSON formatter, which expands every inline array. One save reformats roughly ten thousand lines of a locale file, and from then on your branch conflicts with every change anyone else makes to it.
 
 # Learn about Pull Requests
 
@@ -51,15 +51,15 @@ npm ci
 
 The first command pulls new Wordplay code from GitHub and ensures your fork has its updates. (Think of this like a software update). The second command installs any new library updates that Wordplay depends on locally on your machine. Do this regularly (e.g., every time you do some work), so you don't fall so far behind that you have many conflicts between your code and the main repository.
 
-If you made a local branch in your fork for the issue you're working on, then you'll likely also want to rebase your branch on `main`:
+If you made a local branch in your fork for the issue you're working on, then you'll also want to bring `main`'s changes into it:
 
 ```
-git rebase main
+git merge main
 ```
 
-This will replay commits since the last time you fetched from the main. If you change something, someone else changes, and you might have conflicts. Talk to the person you had a conflict with to figure out how to resolve the conflict. (Don't just revert all their changes; you might break something).
+This integrates all of the new commits in `main` into your branch. If you changed something that someone else also changed, you might have conflicts. Talk to the person you had a conflict with to figure out how to resolve it. (Don't just revert all their changes; you might break something).
 
-If you've **published** your branch, do not use `rebase`. Instead, merge `main` into your branch by checking out your break, and doing `github merge main`. This will integrate all of the new commits in `main` into your local branch.
+You may see `git rebase main` recommended elsewhere. It replays your commits on top of `main` and keeps history tidy, but only use it on a branch you have **not** published — rebasing rewrites commits, so it breaks anyone who has already pulled your branch. Two more reasons to prefer merging: rebase stops once per conflicting commit rather than once in total, and it swaps the sides, so VS Code labels the project's content "Current" and your own commit "Incoming" — the reverse of what you'd expect. If you're working on locale files, see [localize](localize#stay-in-sync); merging is clearly the better choice there.
 
 Finally, don't do a `npm update`: that will change the versions of installed dependencies, and we want to do that intentionally. `npm ci` is the only way to preserve dependencies.
 

@@ -122,6 +122,8 @@ The rest of this guide describes the file-based workflow, which is what maintain
 
 Follow the [setup](setup) instructions to configure VS Code and other tools so that you can contribute localizations.
 
+When VS Code offers the project's recommended extensions, **accept them** — Prettier in particular. The project formats on save, and without the Prettier extension VS Code falls back to its own built-in JSON formatter, which expands every inline array. One save reformats roughly ten thousand lines of a locale file, and from then on your branch conflicts with every change anyone else makes to it.
+
 # Choose a locale
 
 Wordplay's localization is organized pairs of languages and regions, which we call **locales**. For example, a locale might be `es-MX`, which means "Mexican Spanish". What language and locale do you want to work on? Ideally, it's one you're fluent in, so you can write high quality labels, documentation, and tutorial content.
@@ -162,7 +164,7 @@ These are separate files primarily for efficiency: because tutorial can be large
 You may not see a folder for the language code you want to work on.
 That means you're the first to work on it!
 
--   Ask Amy to generate the language files for the language, and a draft machine translation from English. She'll use the `npm run translate` command to do that, but using her Google account, which pays for the translation.
+-   Ask Amy to generate the language files for the language, and a draft machine translation from English. She'll use the `npm run locales-translate` command to do that, using an account that pays for the translation.
 -   Find `SupportedLocales.ts` and find the `DraftLocales` variable. Add the locale code you're working on to that list; make sure it matches the name and region you give for the locale file. This will make it so that you can switch to the locale locally, even though the locale isn't supported yet.
 
 The recommended editing setup is as follows:
@@ -206,16 +208,23 @@ All strings in the locale file support a **template** syntax, which allows for a
 
 -   **Unwritten**. To indicate that the string has not yet been written, write an `"$?"` at the beginning of it. This will help you keep track of what's not yet written.
 -   **Revised**. To indicate that the string was revised, meaning that other strings need to be re-translated with respect to other translations, write an `"$!"` at the beginning of it. This will indicate that other locales may need to be revised.
--   **Inputs**. Some strings take inputs, as noted in their documentation. To refer to an input value, use a $, followed by the number of the input desired, starting from 1. For example, if a string took one input, and that input happened to be `Amy` you could say `"Hello, my name is $1"` and that would generate the text `"Hello, my name is Amy"` at runtime.
+-   **Machine translated**. A `"$~"` at the beginning marks text that came from a machine translation and still needs a fluent speaker to review it.
+-   **Inputs**. Some strings take inputs, as noted in their documentation. Inputs are always referred to **by name**, never by number: write `$` followed by the input's name. For example, a string that takes a `name` input can say `"Hello, my name is $name"`, which generates `"Hello, my name is Amy"` at runtime. (Older locales used numbered inputs like `$1`; those are gone. Numbered placeholders slip past the verifier's checks and get mangled by the auto-translator, so never introduce one.)
+-   **Counts**. If a noun's form depends on a number, the input is declared as a count and written `$#count[…|…]`, with one arm per plural form your language has, in CLDR order (zero, one, two, few, many, other) filtered to the forms your language actually uses — two for English, one for Japanese, four for Polish, six for Arabic. Write `"$#count[one value|many values]"` rather than a bare `$count` next to a noun, which would read "1 values".
 -   **Terminology** Remember the `glossary` field above? To refer to a term, write `@` followed by its id (e.g. `@code`). For example, `"To create a new @project, click here."` renders the localized word for `project` and links to its glossary definition. Glossary terms share the `@` syntax with concept links (an `@id` resolves to a concept when the id is a concept's, otherwise to a glossary term), and like concepts the ids themselves are not translated. (Earlier locales used `$term` for this; it is now `@term`, so `$` is only for inputs.)
 -   **Conditions** To conditionally select a string, use `??`, followed by an input that is either a boolean or possibly undefined value, and true and false cases:
-    -   `"I received $1 ?? [$1 | nothing]"` Would check the value of $1 and if its true or not undefined, show the value of `$1`, and show the text `nothing` otherwise
-    -   `"I received $1 ?? [$2 ?? [$1 | $2] | nothing]"` Does the same, but also does a check on the value of $2 inside.
+    -   `"I received $value ?? [$value | nothing]"` Would check the value of `$value` and if it's true or not undefined, show the value of `$value`, and show the text `nothing` otherwise
+    -   `"I received $value ?? [$other ?? [$value | $other] | nothing]"` Does the same, but also does a check on the value of `$other` inside.
 -   **Escapes** To use a reserved symbol, just use two of them. Hopefully these aren't too common in your writing...
     -   `"$$"`
     -   `"[["`
     -   `"]]"`
     -   `"||"`
+
+> [!IMPORTANT]
+> **Delete the `$?`, `$!`, or `$~` prefix whenever you write a string by hand.** Each of those marks the string as the tooling's to rewrite, and an unmarked string is never touched. If you write or improve the text but leave the prefix, your wording gets overwritten the next time translations run — and for `$?` and `$!` that happens on an ordinary translation pass, not just a full re-translation. This applies to the most common contribution of all: filling in a `$?` string. Translate the text, then delete the `$?`.
+>
+> (The in-app workflow handles this for you; it only matters when you're editing the JSON files directly.)
 
 ## Tagging convention
 
@@ -320,7 +329,7 @@ Alternatively, some contributors find it easier to draft their RTL translations 
 Machine learning tools can be reasonable at providing a first draft of translations. If you're starting from scratch on a locale, you can use the following command to generate an initial translation. For example, if you wanted to generate Punjabi, you would find the locale and region for the language (`pa-IN`), then run:
 
 ```
-npm run translate pa-IN
+npm run locales-translate pa-IN
 ```
 
 For this to work, you need to download Google Cloud command line tools, create an account, link a credit card, log in on the command line, and then run the command above. The script will attempt to translate any unwritten strings `$?` from English into the target locales. It's far from perfect; not only is the writing often above the reading level we intend, but it also breaks our template syntax occasionally. Think of this is as a first draft, which you then heavily edit it. We tag all machine translated text with `$~`, so anything with that prefix should be reviewed and edited by someone fluent in the language. Expect many errors as well, as sometimes Google Translate mangles the syntax of our markup language.
@@ -334,10 +343,14 @@ _(This section applies to the file-based workflow only — in-app submissions au
 As you write, there may be changes to the `main` branch, and others may contribute commits to your locale's branch.
 
 * Regularly run `git pull` in your branch, to pull in changes from your collaborators.
-* Regularly run `git rebase main` while in your branch. This will replay your edits on the latest `main` branch, so that you have the latest code. This is key, as new features often generate new keys that need translation.
+* Regularly run `git merge main` while in your branch, so you have the latest code. This is key, as new features often generate new keys that need translation.
 * Run `npm run locales` in a terminal in VS Code and for yellow squiggles in VS code, to ensure you aren't violating any of the localization rules. Don't submit a locale for merging that has errors.
 * Commit and push frequently to your branch, so others can pull in your changes.
 * Coordinate with your collaborators on which sections each person is working on; use the keys in the JSON file (e.g. "I'm working on `ui > page > login`")
+
+**Merge rather than rebase**, and sync often. Locale files change constantly on `main`, and unlike ordinary code they get re-translated in bulk, so a branch that sits for a couple of months will conflict on most of the strings it touches. Merging stops once, no matter how many commits you've made; rebasing stops once per commit and replays the same conflict each time. Merging also keeps the sides the right way round: in a merge, `HEAD` is *your* work, whereas during a rebase VS Code labels the project's content "Current" and your own commit "Incoming", which reads backwards from what you'd expect.
+
+When you do hit a conflict, you'll see three sections rather than two, because `npm install` configures `merge.conflictstyle=zdiff3` for this repository. The middle section is the common ancestor — the string as it was before either side touched it. Compare your version against it: if your line matches the ancestor exactly, you didn't write it, and you can safely take `main`'s version. If both differ, you and a re-translation genuinely changed the same string, and you'll need to decide which reads better.
 
 # Verifying
 

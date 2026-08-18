@@ -43,4 +43,4 @@ Diversity is our community's greatest asset. That can mean:
 
 * Be your authentic self
 * Have pride in the unique perspectives that you bring to this community
-* Creating things yourself, rather than delegating them to generative AI, which is the voice of others
+* Write things yourself, rather than delegating writing to generative AI, which is the voice of others. It's okay if your English isn't perfect. Write in your first language if you like, we can always translate!

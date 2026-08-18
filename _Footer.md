@@ -1,1 +1,1 @@
-Do you find something confusing on this page? Submit a [worklow issue](https://github.com/wordplaydev/wordplay/issues/new?template=workflow.yml), so we can improve it! Every contribution counts.
+Do you find something confusing on this page? Submit a [workflow issue](https://github.com/wordplaydev/wordplay/issues/new?template=workflow.yml), so we can improve it! Every contribution counts.

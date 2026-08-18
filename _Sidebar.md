@@ -19,8 +19,14 @@
 
 * [How to set up local development](setup)
 * [How to submit a pull request](pull-requests)
+* [How issues are triaged](triage)
+
+### Reference
+
+* [Locale file reference](locale-reference)
 
 ### Infrastructure
 
 * [Discord](discord)
 * [Firebase](Firebase)
+* [Backups](backups)

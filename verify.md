@@ -11,7 +11,7 @@ Here's our verification process.
 
 Our current verification priorities are:
 
-* [WCAG 2.2](https://www.w3.org/TR/WCAG22/) compliance. Every user interface in the application should comply with every WCAG guideline.
+* [WCAG 2.2](https://www.w3.org/TR/WCAG22/) Level AA compliance. Every user interface in the application should comply with every WCAG guideline. This is not just a goal — it's enforced automatically, as described in the accessibility section below.
 * Performance. Wordplay should be reasonably performant, even on older devices and slow internet connections.
 
 Based on the priorities above, discuss with maintainers and the rest of the verification contributors where to focus your verification efforts. Identify a specific functionality to test, either at the _unit_ level (e.g., a particular function or component in the implementation) or at the _end-to-end_ level (a specific case of use that a creator might follow that we want to ensure works). Work with your manager to coordinate with others and avoid duplicating work. Think of yourself as part of a larger testing team.
@@ -20,8 +20,8 @@ Based on the priorities above, discuss with maintainers and the rest of the veri
 
 For the functionality you've chosen, identify any existing tests. Unit or end-to-end tests:
 
-* Our unit tests end with the `.test.ts` extension in the repository. 
-* Our end-to-end tests are stored in `/tests` and end with the `.spec.ts` extension. 
+* Our unit tests end with the `.test.ts` extension and live next to the code they test, scattered throughout `src`.
+* Our end-to-end tests live in `tests/end2end` and end with the `.spec.ts` extension.
 
 Based on these, identify some important but not yet tested aspects of the unit or activity. 
 
@@ -33,7 +33,7 @@ If you don't find an issue, create a `defect` issue to represent the set of test
 
 # Set up a draft pull request for the issue
 
-Please follow the [pull request](pull-request) instructions to get ready to work on the issue.
+Please follow the [pull request](pull-requests) instructions to get ready to work on the issue.
 
 # Design a test
 
@@ -64,13 +64,35 @@ You can read more about [automated testing](https://www.atlassian.com/continuous
 
 We use [Playwright](https://playwright.dev/) to automate user experience tests. These are typically called "end-to-end" tests because they test the full user experience and all the code involved in it. Unlike unit tests, these tests aren't a simple series of raw inputs and verified outputs but rather a series of user interactions and some expected output provided to the user.
 
-Playwright runs these tests in real Chromium, Firefox, and WebKit browser engines, helping to find cross-browser issues.
+All end-to-end tests live in the `tests/end2end` folder and must end with the extension `.spec.ts` to be recognized by Playwright as tests. Write new ones there, and give each file a coherent scope of functionality that it's testing. There are dozens of existing ones to read as examples.
 
-All end-to-end tests are stored in `/tests` and must end with the extension `test.ts` to be recognized by Playwright as tests. Write new ones there, and ensure that the latest files you create have some coherent scope of functionality that they're testing.
+Playwright can drive several different browser engines. We currently run them in two:
 
-Learn Playwright by reading its [getting started](https://playwright.dev/docs/writing-tests) guide and also its [best practices](https://playwright.dev/docs/best-practices) guide. You can also review the tests already written in `/tests` as examples.
+* **Chromium** (the engine behind Chrome and Edge) runs on every pull request. This is the one your work has to pass.
+* **WebKit** (the engine behind Safari) runs overnight rather than on pull requests, because it's slow and flaky enough that it would block everyone's work. Safari-specific bugs therefore turn up the next morning rather than in your PR.
 
-To run tests, use `npm run end2end`, which will run all Playwright tests. This is also run when a pull request on the main is submitted or a branch is merged into the main. Please take a look at the docs for instructions on how to run specific tests.
+There's no Firefox run today. If you find a Firefox-specific bug, report it as an issue.
+
+Learn Playwright by reading its [getting started](https://playwright.dev/docs/writing-tests) guide and its [best practices](https://playwright.dev/docs/best-practices) guide.
+
+**Before you can run them**, you need the Firebase command line tools and Java installed, because these tests run against a local stand-in for our database. See the [setup](setup#if-youll-work-with-accounts-galleries-or-end-to-end-tests) instructions if you haven't done that yet.
+
+To run them, use `npm run end2end`. This builds Wordplay, starts the emulator, and runs every Playwright test, so it takes several minutes — much longer than the unit tests. Playwright's docs explain how to run just one file or one test while you're working, which you'll want to do.
+
+## Database rules tests
+
+Our database has **security rules** that decide who is allowed to read and write what — for example, that you can edit your own projects but not someone else's. These have their own tests, run with `npm run test:rules`. They also need the Firebase tools and Java. If you change anything about who can access what, these are the tests that need to grow.
+
+## Accessibility tests
+
+Accessibility isn't only a priority here, it's a gate: a pull request that introduces an accessibility violation fails automatically and can't be merged. Four kinds of check enforce that, and it's worth knowing which one will catch what.
+
+* **Automated scans.** `tests/end2end/accessibility.spec.ts` and `accessibility-authed.spec.ts` run a tool called [axe](https://github.com/dequelabs/axe-core) over every page of the application, in both light and dark color schemes, checking it against the WCAG 2.2 Level AA rules. *Any* violation fails the build. If you add a new page to Wordplay, you must add it to the list of pages these scan, and give it a page title.
+* **Keyboard and structure.** `keyboard-navigation.spec.ts` checks that everything is reachable and operable with a keyboard alone, and `aria-snapshots.spec.ts` checks the structure a screen reader sees.
+* **Announcements.** `announcer.spec.ts` checks that the app's spoken announcements actually reach a screen reader.
+* **Compiler warnings.** Our type checker runs with accessibility warnings treated as errors, so many problems are caught before you even run a test.
+
+What automation *can't* check is whether the result actually makes sense to a person using a screen reader. That still requires someone turning on VoiceOver or NVDA and trying it, which is some of the most valuable verification work in this project.
 
 As with unit testing, our goal is coverage of all possible inputs. But rather than think about inputs to low-level functions, for end-to-end tests, coverage is about UX coverage: we want tests that cover everything a creator can do on the platform.
 

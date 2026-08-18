@@ -20,7 +20,7 @@ There are many things you need to know before you can contribute to the platform
 * Svelte/SvelteKit ([learn](https://learn.svelte.dev/tutorial/welcome-to-svelte))
 * Git ([learn](https://gitimmersion.com/))
 
-You'll also need to learn how Wordplay is architected. To do that, read [ARCHITECTURE.md](https://github.com/amyjko/wordplay/blob/main/ARCHITECTURE.md), which overviews all the significant components in the Wordplay implementation—and critical dependencies. If you're working on a specific part of Wordplay's implementation, just reading the relevant subsections is okay. 
+You'll also need to learn how Wordplay is architected. To do that, read [ARCHITECTURE.md](https://github.com/wordplaydev/wordplay/blob/main/ARCHITECTURE.md), which overviews all the significant components in the Wordplay implementation—and critical dependencies. If you're working on a specific part of Wordplay's implementation, just reading the relevant subsections is okay. 
 
 Finally, you'll want to learn the [GitHub Flow](https://docs.github.com/en/get-started/quickstart/github-flow) branching strategy since that is how we organize our work. The gist is that we organize our work around issues. We create a branch for the issue we're working on, and when the branch is ready for production, you'll submit a pull request to merge the branch into our `main` branch for release. (We'll cover this in more detail below.)
 
@@ -30,16 +30,27 @@ Learning all of the above takes time, and that's okay! You've got a whole commun
 
 Once you feel like you've learned the basics — you don't have to have mastered everything — you'll want to set up your VS Code work environment.
 
-When developing, you should have at least four terminals open, each running a specific command:
+When developing, you should have at least four terminals open, each running a specific command. Each of these keeps running and re-checks your work every time you save a file, so you find out about a mistake seconds after you make it rather than hours later.
 
-* `npm run dev`. This launches Vite, a tool for running Wordplay locally. Changes you make to code are reflected immediately in your browser.
-* `npm run check`. This shows you any TypeScript or Svelte errors you've introduced in code globally (not just in the editor in VS Code). Never commit code with any errors.
-* `npm run test`. This runs **test**, running all our unit tests on our code. This ensures you know when you've broken something that our tests cover. (You can still break things our tests don't cover, so don't rely on these to thoroughly verify your code!)
-* `npm run locales`. This checks the code against our localization rules. You will see warnings about unwritten strings in other locales; that just means the localization team has some work to do. If you change anything about localization types or strings, run `npm run schemas` to update the schemas to reflect the changes.
+* `npm run dev`. This launches Vite, a tool for running Wordplay locally. It prints a URL like `http://localhost:5173` to open in your browser, and changes you make to code appear there immediately.
+* `npm run check`. This shows you any TypeScript or Svelte errors you've introduced anywhere in the project, not just in the file you have open in VS Code. It also treats accessibility warnings as errors, so it will stop you from shipping an inaccessible interface. Never commit code with any errors. (If you just want to check once and stop, rather than watch, use `npm run check:now`.)
+* `npm test`. This runs all of our unit tests, so you know when you've broken something the tests cover. (You can still break things our tests *don't* cover, so don't rely on these to thoroughly verify your code!)
+* `npm run locales`. This checks the project against our localization rules. You will see warnings about unwritten strings in other locales; that just means the localization team has work to do, and it isn't your fault. Errors, though, you need to fix. If you change anything about localization types or strings, run `npm run create-schemas` to update the schemas to reflect the changes.
+
+# Learn our conventions
+
+Wordplay has a number of conventions that aren't obvious from reading the code, and breaking one is the most common reason a pull request needs another round of review. Four documents in the repository capture them. You don't need to memorize them, but you should know they exist and skim the parts relevant to what you're changing:
+
+* [CLAUDE.md](https://github.com/wordplaydev/wordplay/blob/main/CLAUDE.md) is the project's conventions document: how immutability works, how localized text must be rendered, how screen reader announcements are made, how accessibility is enforced, and which parts of the codebase are generated rather than written by hand. Read the section that covers whatever you're touching. (It's written to instruct AI coding assistants, but everything in it applies to people too.)
+* [ARCHITECTURE.md](https://github.com/wordplaydev/wordplay/blob/main/ARCHITECTURE.md) explains how Wordplay is put together, component by component.
+* [LANGUAGE.md](https://github.com/wordplaydev/wordplay/blob/main/LANGUAGE.md) is the specification of the Wordplay programming language itself. If you change anything about how the language parses or evaluates, this has to change with it.
+* [CONTRIBUTING.md](https://github.com/wordplaydev/wordplay/blob/main/CONTRIBUTING.md) covers code formatting, which is automated — you shouldn't have to think about it, but our automated checks will reject a pull request that isn't formatted.
+
+One convention deserves calling out here, because it's easy to violate by accident: **several parts of the project are generated by a script, not written by hand**, including the fonts, the logo and icons, the instrument recordings, the emoji data, and the VS Code theme. Editing one of those files directly will look like it works and then fail our tests, because a test compares the committed file against what the generator produces. Each has a command that regenerates it (`npm run fonts-fix`, `npm run logo-fix`, `npm run instruments-build`, `npm run emoji-update`, `npm run vscode-theme`), and CLAUDE.md explains when to run them.
 
 # Choose an issue
 
-Review [available issues](https://github.com/amyjko/wordplay/issues). Look for issues with these labels:
+Review [available issues](https://github.com/wordplaydev/wordplay/issues). Look for issues with these labels:
 
 * `buildable`: This label indicates that someone has done approved design work and is ready to develop. Some issues may unintentionally lack this tag; if you spot one, tag Amy in a comment to see if it is buildable.
 * `starter`: This label indicates that the issue should be manageable relative to other topics. 
@@ -59,7 +70,7 @@ It's important to fully understand how everything is built _before_ you start wr
 
 # Set up a draft pull request for the issue
 
-Follow the [pull request](pull requests) instructions to prepare to work on the issue.
+Follow the [pull request](pull-requests) instructions to prepare to work on the issue.
 
 # Test
 
@@ -74,6 +85,8 @@ If you feel you've made progress as you work, make a commitment that describes y
 Ensure you regularly pull updates into your fork, following the [synchronization guidelines](https://github.com/wordplaydev/wordplay/wiki/setup#stay-in-sync).
 
 Some issues involve adding or modifying localization strings. If that applies to your issue, [localize](localize) guide so that you properly mark strings in other locales as outdated or unwritten.
+
+If your change is something a creator would notice — a new feature, a changed interface, a fixed bug they'd have run into — add a line describing it to [CHANGELOG.md](https://github.com/wordplaydev/wordplay/blob/main/CHANGELOG.md), written plainly enough that a middle schooler would understand it. Follow the style of the entries already there. Changes nobody would notice, like refactoring or new tests, don't need one.
 
 Ensure your final commit has `Fixed #[issue number]`, so GitHub will automatically close the issue when it is merged into `main`.
 

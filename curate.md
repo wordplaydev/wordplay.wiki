@@ -20,11 +20,11 @@ We want to create rich Wordplay examples that inspire students to create their o
 
 Creating performances entails:
 
-- [ ] Think of something you'd like to make, alone or with others, and create a GitHub `enhancement` issue describing what you'd like to make. If you can't think of something, check for issues with the label `example` for ideas to work on.
+- [ ] Think of something you'd like to make, alone or with others, and create a GitHub `improvement` issue describing what you'd like to make. If you can't think of something, check for issues with the label `example` for ideas to work on.
 - [ ] Request to be assigned the issue.
 - [ ] Add the `needs design` label and draft your design concept for the example. 
 - [ ] Tag a [maintainer](maintain) when you're ready for design review.
-- [ ] Implement, document, and debug it! The best way to do this is to use [wordplay.dev](https://wordplay.dev), as any other creator would. This is also a good way for us to regularly test the experience of using Wordplay. As you work, file any issues for defects or enhancement ideas you find. (You're in the best position to tell us what could be improved).
+- [ ] Implement, document, and debug it! The best way to do this is to use [wordplay.dev](https://wordplay.dev), as any other creator would. This is also a good way for us to regularly test the experience of using Wordplay. As you work, file any issues for defects or improvement ideas you find. (You're in the best position to tell us what could be improved).
 - [ ] When you have a prototype, make it public and post a link to it in #curate on Discord. Get feedback from the community and improve it!
 - [ ] Make sure your project has a name, that each of its source files has a reasonable name, and that it has language tags in at least one one language.
 - [ ] Comment functions, structures, and names using the `\`\`` syntax, explaining how each line works so that newcomers can use your example to learn.
@@ -32,11 +32,16 @@ Creating performances entails:
 
 After you're done sharing your project, your last step is to archive it in the GitHub repository. We do this primarily to gather test cases: we analyze all example projects as part of our verification step, and so if someone introduces a defect that breaks your project, this is how we'll know. To archive it:
 
-- [ ] Complete the [setup](setup) steps to configure your local environment.
-- [ ] Find `static/examples` and you'll see a set of example files. Open any of them, and you'll see that the first line of the file is the project name, and the rest of the lines are source files and code. Refer to other examples in the `static/examples` folder to see the structure of the file. Make a new file that mimics this structure and copy i
-- [ ] Create a branch off `main` to store your example and its edits. It should be formatted to include the issue number and a descriptive name, e.g., `234-playful-example`
-n our program from online.
-- [ ] Commit your example to your branch, and submit your branch as a pull request, proposing to merge it with main. We will review and give feedback, and we'll iterate until your branch is ready to merge. You can see instructions for pull requests in the [develop](develop) guidelines.
+- [ ] **Set up your computer.** Complete the [setup](setup) steps, which install everything you need and give you your own copy of the repository to work in.
+- [ ] **Make a branch.** Following the [pull request](pull-requests) instructions, create a branch off `main` to hold your example. Name it with the issue number and a short description, like `234-playful-example`.
+- [ ] **Look at an existing example first.** Open the folder `static/examples` in VS Code and open any file in it, such as `AnimatedName.wp`. Reading one before you write one is the fastest way to see the format. A `.wp` example file has three parts, in this order:
+    - An optional first line holding a **single character** (an emoji or letter) used as the project's preview image in galleries. If you skip it, Wordplay generates a preview by running your project instead.
+    - The **project name**, which can be written in several languages.
+    - The **source files** of the project and their code.
+- [ ] **Copy your project out of the browser.** On [wordplay.dev](https://wordplay.dev), open your project and copy the code out of each source file. Create a new file in `static/examples` named after your project with no spaces, ending in `.wp` (for example, `PlayfulExample.wp`), and paste your project into it, following the structure you saw above.
+- [ ] **Register your example.** A file in `static/examples` does nothing until it's listed. Open `src/examples/examples.ts` and find the `createGallery(...)` calls. Each one is a gallery (`Games`, `Visualizations`, `Motion`, `Music`, `AV`, `Stories`, `Tools`) followed by a list of example names. Add your file's name **without the `.wp`** to whichever list fits your project best. If you skip this step, your example won't appear anywhere and won't be tested.
+- [ ] **Check that it works.** Run `npm run dev` in a terminal, open the URL it prints, and visit the gallery you added your example to. You should see it there, and it should run.
+- [ ] **Submit it.** Commit your example to your branch and submit a pull request, proposing to merge it into `main`. We'll review it and give feedback, and we'll go back and forth until it's ready to merge. The [pull request](pull-requests) page walks through how to do this.
 
 # Moderate content
 
@@ -52,7 +57,7 @@ To get moderator privileges, DM your Wordplay username to Amy in Discord, and sh
 
 We want Discord to be a lively and welcoming place.
 
-* Join the [Discord](https://discord.gg/bz8hXDq3TE)
+* Join the [Discord](https://discord.gg/Jh2Qq9husy)
 * Request the `moderator` role so people know your role on the Discord.
 * Regularly monitor channels, checking for affirming pro-social behavior and checking for rule violations.
 * Identify needs for new channels or other ways for contributors to engage.

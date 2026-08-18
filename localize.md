@@ -155,7 +155,7 @@ To prepare to work on the issue, follow the [pull request](pull-requests) instru
 Until we manage to build some better web-based tools for localization, contributing localizations currently requires using the tools that software developers use to build Wordplay.
 This isn't ideal, so hopefully these instructions make it as easy as possible.
 
-Wordplay localization files life in the folder `static/locales` -- with one exception, which is English. You'll find that in `src/locale/en-US.json`, because it's imported as a default locale, since it has several symbolic names for things.
+Wordplay localization files live in the folder `static/locales` -- with one exception, which is English. You'll find that in `src/locale/en-US.json`, because it's imported as a default locale, since it has several symbolic names for things.
 Inside the `static/locales` folder are folders that are named using [ISO 639-1 language codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes).
 And inside each of those folders are two files: a `[language].json` file that has all of the text and templates for the Wordplay user interface, and then separately, a `[language]-tutorial.json` file, which has the tutorial in that language.
 
@@ -172,157 +172,18 @@ The recommended editing setup is as follows:
 -   Have VS Code open with the locale file you're editing
 -   Open a terminal and run `npm run dev`; this will show a link like `http://localhost:5173`. Open that link in a web browser and you'll see the Wordplay application. Position the browser window side by side with VS Code.
 -   Edit your locale file. Every time you save (`cmd/ctrl + s`), the browser tab will refresh. This will let you iteratively write, save, and check formatting and appearance.
--   Find the concept you're editing in the documentation panel by searching for it's name. That'll help you see live updates on each save. For conflict messages, you should be able to find code examples that produce the conflict in the tooltips of the message.
+-   Find the concept you're editing in the documentation panel by searching for its name. That'll help you see live updates on each save. For conflict messages, you should be able to find code examples that produce the conflict in the tooltips of the message.
 
-Now, let's talk about how these files are structured!
+Now, what actually goes *in* those files?
 
-## Locale files
+That's a lot of detail — what each section of the locale file is for, what the `$` and `@` symbols mean, how the tutorial is structured, and how to format rich text — so it lives on its own page: **[locale reference](locale-reference)**. Open it in a second tab and keep it there while you write; you'll be looking things up in it constantly at first, and hardly at all after a week.
 
-The `[language].json` file mostly refers to text that appears in the Wordplay interface.
-If you (can) hover over any of the terms in this file, you may see some description of what the text should contain — and a tag that indicates whether the value is plain text, rich markup, a Wordplay name, or an emotion identifier (see the [Tagging convention](#tagging-convention) section below). If a field is missing a description or a tag, we're still working on writing those.
+If you're writing in a right-to-left language such as Arabic, Hebrew, or Persian, read [that page's RTL section](locale-reference#writing-in-rtl-languages) before you write anything. Code editors handle right-to-left text badly, and knowing what's a real problem and what's just the editor lying to you will save you a lot of frustration.
 
-You'll see different sections of this file:
-
--   `glossary` includes widely-used terms that aren't already defined by a concept. Each entry has a `word` (the localized term) and a `definition` (a short, learner-facing explanation). Wordplay uses these as headers, and you can also reference a term elsewhere in your writing with `@` followed by its id. For example, type `@code` and it renders your localized word (say, "código") and links to its glossary definition. This keeps terminology consistent everywhere and lets you change a word in one place rather than searching and replacing it. (Glossary terms share the `@` syntax with concept links — see Formatting below.)
-
--   `token` includes descriptions of every kind of symbol in a Wordplay program. These appear when selecting a token in the Wordplay editor, and are also given to screen readers to read when selected.
-
--   `node` includes many things about all of the parts of a Wordplay program that exist.
-
-    -   `names` is one or more valid Wordplay names for the node; it appears in the documentation and in the editor and describes what kind of content it is, like `token` descriptions.
-    -   `description` may be the same text, or if there's some way of describing an instance of content in more specific way, this is better. (For example, rather than describing a function as just "function", the description might be the name of the function).
-    -   `emotion` is the default emotion that nodes are given when they appear in the interface to speak. This determines their animation and the screen reader description of their emotion.
-    -   `doc` is the documentation that appears for the node. It should thoroughly explain how to use the node, in a consistent voice for the node's emotion and personality.
-    -   Nodes that can be evaluated have a `start` and `finish`, which appear in the interface during step by step evaluation, and describe what the node is doing to start evaluation and finish it. Some nodes only have a `start`, because `finish` would be redundant. Some nodes also have additional phrases for intermediate steps, which appear when the node is evaluating those intermediate steps while stepping.
-    -   Some nodes have additional descriptions for details they contain, like a list's "item". These appear in placeholders and autocomplete.
-    -   Some nodes have a set of `conflict` phrases. These are essentially error messages that appear when there is an inconsistency on that particular kind of program content. Each conflict's `primary` text is written in the voice of the node on which the conflict occurs. If there is a `secondary`` phrase, it should be written in a generic voice, and generally be the opposite of the primary statement. This allows for the portrayal of a conflict between the two nodes.
-    -   Some nodes have a set of `exception` phrases. These are shown when the node halts a program unexpectedly, usually due to a conflict. They are shown inside of program output. They should be phrased consistently with conflicts that create them, and in the voice of the node.
-
--   `basis` describes the basic data types in Wordplay, including `names` and `doc`, just as in the `node` section. They also include `names` and `doc` for any functions and conversions that they have.
-
--   `input` and `output` describes input streams available in Wordplay, including their `names`, `doc`, and any `names` and `doc` for inputs that they take.
-
--   `ui` are phrases that appear in tooltips, screen reader descriptions, and headers in the interface. These are the easiest to find.
-
-All strings in the locale file support a **template** syntax, which allows for a few kinds of dynamic behavior.
-
--   **Unwritten**. To indicate that the string has not yet been written, write an `"$?"` at the beginning of it. This will help you keep track of what's not yet written.
--   **Revised**. To indicate that the string was revised, meaning that other strings need to be re-translated with respect to other translations, write an `"$!"` at the beginning of it. This will indicate that other locales may need to be revised.
--   **Machine translated**. A `"$~"` at the beginning marks text that came from a machine translation and still needs a fluent speaker to review it.
--   **Inputs**. Some strings take inputs, as noted in their documentation. Inputs are always referred to **by name**, never by number: write `$` followed by the input's name. For example, a string that takes a `name` input can say `"Hello, my name is $name"`, which generates `"Hello, my name is Amy"` at runtime. (Older locales used numbered inputs like `$1`; those are gone. Numbered placeholders slip past the verifier's checks and get mangled by the auto-translator, so never introduce one.)
--   **Counts**. If a noun's form depends on a number, the input is declared as a count and written `$#count[…|…]`, with one arm per plural form your language has, in CLDR order (zero, one, two, few, many, other) filtered to the forms your language actually uses — two for English, one for Japanese, four for Polish, six for Arabic. Write `"$#count[one value|many values]"` rather than a bare `$count` next to a noun, which would read "1 values".
--   **Terminology** Remember the `glossary` field above? To refer to a term, write `@` followed by its id (e.g. `@code`). For example, `"To create a new @project, click here."` renders the localized word for `project` and links to its glossary definition. Glossary terms share the `@` syntax with concept links (an `@id` resolves to a concept when the id is a concept's, otherwise to a glossary term), and like concepts the ids themselves are not translated. (Earlier locales used `$term` for this; it is now `@term`, so `$` is only for inputs.)
--   **Conditions** To conditionally select a string, use `??`, followed by an input that is either a boolean or possibly undefined value, and true and false cases:
-    -   `"I received $value ?? [$value | nothing]"` Would check the value of `$value` and if it's true or not undefined, show the value of `$value`, and show the text `nothing` otherwise
-    -   `"I received $value ?? [$other ?? [$value | $other] | nothing]"` Does the same, but also does a check on the value of `$other` inside.
--   **Escapes** To use a reserved symbol, just use two of them. Hopefully these aren't too common in your writing...
-    -   `"$$"`
-    -   `"[["`
-    -   `"]]"`
-    -   `"||"`
+One rule from that page is worth learning before you write your first line, because it's the one people lose work to:
 
 > [!IMPORTANT]
-> **Delete the `$?`, `$!`, or `$~` prefix whenever you write a string by hand.** Each of those marks the string as the tooling's to rewrite, and an unmarked string is never touched. If you write or improve the text but leave the prefix, your wording gets overwritten the next time translations run — and for `$?` and `$!` that happens on an ordinary translation pass, not just a full re-translation. This applies to the most common contribution of all: filling in a `$?` string. Translate the text, then delete the `$?`.
->
-> (The in-app workflow handles this for you; it only matters when you're editing the JSON files directly.)
-
-## Tagging convention
-
-Every translator-facing string field in the TypeScript type declarations (under `src/locale/*.ts` and each route's `PageText.ts`) carries a TSDoc comment with one of four tags. The tag determines which editor the in-app workspace shows, and a missing tag means the field is hidden from contributors entirely.
-
-| Tag | When to use | Type alias |
-|-----|-------------|------------|
-| `[plain]` | a single label, tooltip, or aria description | `string` |
-| `[formatted]` | rich markup rendered via `<MarkupHTMLView>` | `FormattedText` |
-| `[name]` | a valid Wordplay identifier or list of names | `NameText` |
-| `[emotion]` | an emotion identifier | `string` |
-
-If you add a new locale field while contributing structural work, include both a description and a tag, for example:
-
-```ts
-/** [plain] Tooltip shown when the contributor hovers the publish button */
-publishHint: string;
-```
-
-After editing locale type declarations, run `npm run create-schemas` to regenerate the JSON schema that powers VS Code's autocomplete _and_ the in-app workspace's editor selection.
-
-## Tutorial files
-
-The `[language]-tutorial.json` file refers exclusively to the structure of the tutorial. There is no template for this, as tutorials will likely reflect the structure of the English tutorial, which is about 20,000 words of English. Therefore, it's best to copy and paste it or another translation and start from it. You could write an entirely different play, and for some languages and cultures, that might make sense! That said, the structure, content, and sequence of the play was carefully constructed to teach the Wordplay programming language, so it's best to think carefully about how to deviate from its structure.
-
-The tutorial is structured as a sequence of **Acts**, which are a sequence of **Scenes**, which are a sequence of **Lines**. Acts and scenes have a `name`, which appears on their introductory screens, as well as a `performance`, which is a Wordplay program to show on those introductory screens. Scenes also have an optional `concept`, which is one of the keys in the `node`, `input`, `output`, or `basis` sections in the locale file.
-
-There are five kinds of performance commands, each of which are a list of strings, the first of which is the mode in which to show the program, and the remaining of which are lines of the program to show.
-
--   **Output (fit)** `["fit", "code", ... ]` Program output is shown and fit to the window. Code is hidden.
--   **Output (fixed)** `["fix", "code", ... ]` Program output is shown, but not fit to the window. Code is hidden.
--   **Edit** `["edit", "code", ... ]` Both program output and code are shown. Output is fit.
--   **Conflict** `["conflict", "code", ... ]` Both program output and code are shown, and any conflicts in the code are intentional. This is important to note, since as you'll see below, we check tutorial programs for unintentional conflicts.
--   **Use** `["use", "fit|fix|edit|edit|conflict", "name", "input1" ... "input-n" ]` This special performance refers to predefined performances in [Performances.ts](https://github.com/wordplaydev/wordplay/blob/main/src/tutorial/Performances.ts). You might find that you want to reuse programs written in other translations, rather than copying them into a translation. In that case, you can move them to `Performances.ts` and then everyone can reuse it. The programs in `Performances.ts` can all optionally take inputs, allowing them to be customized to a language, so when using one, be sure to check what inputs it requires.
-
-Finally, a scenes `lines`: this is a list of one of three kinds of things:
-
--   **Pause** `null`, which represents a "pause" in a scene, which breaks up dialog into a separate screen.
--   **Dialog** (e.g., `["concept", "emotion", "dialog", ...]`).
-    -   The first item in the list is the name of a `node`, `input`, `output`, or `basis` in the locale file, a how-to ID, or the special character names `⊤` / `⊥` (true / false).
-    -   The second item is an emotion. VS Code will autocomplete the allowed emotions (though let us know if you want to create a new one!).
-    -   All remaining items are individual paragraphs that appear in a character's speech bubble. So if you want a new paragraph, add a separate string in the list. **Note**: all dialog is treated the same as `doc` fields in the locale, so you can format text in all the same ways, including rich text formatting, web links, concept links, and code examples. In localization mode you can edit these inline by clicking the speech bubble; the editor warns if any `@Concept` links don't resolve.
--   **Performance** Just like the performances in the `acts` and `scenes`. The key difference, however, is that these persist: whatever performance is included as a line will be shown until a new performance is reached in the play.
-
-## Rich text
-
-All `doc` fields in the locale (and all dialog) can use the following formatting syntax:
-
-| Format         | Example                                              |
-| -------------- | ---------------------------------------------------- |
-| **Bold**       | `*I am bold*`                                        |
-| _Italic_       | `/I am italic/`                                      |
-| **Extra bold** | `^I am extra bold^`                                  |
-| Underline      | `_I am underlined_`                                  |
-| Concept link   | `I am a concept link to @Text`. Concept names can refer to a `node`, `input`, `output`, or `basis` key (e.g. `@FunctionDefinition`), a UI key via `@UI/...`, a how-to via `@HowTo/...`, a Unicode codepoint via its hex (e.g. `@1F4AC`), or a character. Concept names themselves are not translated. |
-| Glossary term  | `I am a @value`. A bare lowercase `@id` refers to a glossary term (from the `glossary` field), rendered as its localized word and linked to its definition. Ids are not translated. |
-| Web link       | `I am a web link to <wordplay@https://wordplay.dev>` |
-| New paragraph  | `\n\n`                                               |
-| Wordplay code  | `\1 + 1\`                                            |
-
-In the locale and tutorial files, you can also separate paragraphs by using an array of strings, where, each string is a paragraph: `["Paragraph one", "Paragraph two"]`.
-
-Code that is alone in a paragraph shows its output. Code that is inline in a paragraph just shows the code. Create multiline code either by using `\n` in a string, or for better readability, as an array of strings, where each string is on a line: `["a: 'line one'", "b: a + 'line two'"]`.
-
-## Writing in RTL languages
-
-If you're localizing Wordplay into Arabic, Hebrew, Persian, or any other right-to-left (RTL) language, there are some important things to know before you start writing. VSCode alongside other coding softwares are left-to-right (LTR) editors by default, which means it wasn't designed with RTL text in mind. This doesn't mean you can't use it, but it does mean you need to know what to expect and be careful about.
-
-### How VSCode handles RTL text
-
-VSCode will automatically flip its text direction for you but in a confusing way. Here is what that means in practice:
-
-- **Cursor jumping at direction boundaries.** VSCode does follow Arabic text direction when navigating with arrow keys, but when a line contains both Arabic and English (which is very common in UI strings), the cursor can jump or teleport unexpectedly at the point where the text switches direction. This is normal behavior. It's VSCode switching between RTL and LTR segments. It's also worth knowing that in bilingual bidi text, an English word embedded inside an RTL sentence is still read left to right for that word only. VSCode may not always respect this and can incorrectly flip the text that follows it, even though the surrounding Arabic should continue right to left.
-- **Mixed RTL/LTR strings.** If you type an English word in the middle of an Arabic sentence, VSCode may scramble the visual order of the line. The text in the file itself is correct, but the editor displays it confusingly. Always verify mixed-direction strings in the browser preview, not by how they look in the editor.
-- **Copy-paste.** Copying Arabic text from another app (a browser, Word, etc.) can silently embed invisible left-to-right markers into your string. These don't show up visually but can corrupt how the text renders. If something looks off after pasting, try retyping the text manually instead.
-- **No per-file direction setting.** There is no built-in VSCode toggle to treat a single file as RTL. The editor will always display text LTR-first, so some things will simply look odd on screen even when they are correct.
-
-> **Note**
-> If your text looks jumbled or reversed inside VSCode, take a deep breath, and open the browser preview before assuming something is broken. VSCode's LTR bias often misrepresents RTL strings visually, but the rendered output in Wordplay itself may be perfectly correct. Fixing something that only looks wrong in the editor is one of the most common RTL translation mistakes.
-
-### Making it easier with extensions
-
-If you find VSCode's default RTL behavior too difficult to work with, there are extensions that can help. To find one:
-
-1. Open VSCode and click the **Extensions** icon in the left sidebar (or press `Ctrl+Shift+X` / `Cmd+Shift+X`)
-2. Search for **Arabic** or **RTL** in the search bar
-3. Look for an extension that adds RTL text direction support, such as **Arabic Support** or similar
-4. Click **Install** and reload VSCode when prompted
-
-Alternatively, some contributors find it easier to draft their RTL translations in a native RTL app like Microsoft Word or Notepad, where bidi text behaves naturally, and then paste the finished strings into VSCode. If you do this, double-check for invisible bidi characters introduced during paste (see above).
-
-### Tips for RTL strings in Wordplay
-
-- Always test your strings in the browser preview (`npm run dev`) rather than relying on how they look in the editor
-- For strings that mix Arabic and English (such as a label containing a code keyword or brand name), check the rendered output carefully. These are the most likely to display incorrectly.
-- If a string looks correct in the browser but wrong in VSCode, trust the browser
-- Run `npm run locales` regularly to catch any formatting or syntax issues introduced during RTL editing
-
+> **When you write a string by hand, delete the `$?`, `$!`, or `$~` at the front of it.** Those marks tell our tooling "nobody has written this yet, feel free to overwrite it." If you write a beautiful translation but leave the mark in place, the next translation pass will throw your writing away and replace it with a machine's. This applies to the single most common contribution there is: filling in a `$?` string. Write the text, then delete the `$?`. (The in-app editor handles this for you — it only matters when you're editing the JSON files directly.)
 
 # Machine translation
 
@@ -332,9 +193,11 @@ Machine learning tools can be reasonable at providing a first draft of translati
 npm run locales-translate pa-IN
 ```
 
-For this to work, you need to download Google Cloud command line tools, create an account, link a credit card, log in on the command line, and then run the command above. The script will attempt to translate any unwritten strings `$?` from English into the target locales. It's far from perfect; not only is the writing often above the reading level we intend, but it also breaks our template syntax occasionally. Think of this is as a first draft, which you then heavily edit it. We tag all machine translated text with `$~`, so anything with that prefix should be reviewed and edited by someone fluent in the language. Expect many errors as well, as sometimes Google Translate mangles the syntax of our markup language.
+This translates every unwritten string (the ones marked `$?`) from English into the language you named. If you have a lot of strings to get through, `npm run locales-translate-parallel pa-IN` does the same work several strings at a time and finishes much faster.
 
-Want some help setting up Google Cloud? Ask a maintainer.
+For this to work, the machine translator needs an account of its own to talk to. We use Claude, which needs an API key set in an environment variable called `ANTHROPIC_API_KEY`. **You probably shouldn't set this up yourself** — the key costs money to use, and a maintainer likely already has one. Ask in Discord and someone will either run the translation for you or help you get set up.
+
+Whatever produces it, treat the result as a rough first draft and nothing more. The writing often lands above the reading level we're aiming for, it sometimes mangles our template syntax, and it makes cultural choices a fluent speaker wouldn't. That's expected. Every machine-translated string is tagged `$~` precisely so a person can find it and rewrite it — that rewriting is the actual work of localization, and it's why we need you.
 
 # Stay in sync
 
@@ -368,17 +231,28 @@ In the terminal, just type
 And a little program will run (and re-run) every time you save your locale or tutorial files, and tell you about any problems, including unwritten strings, code with errors, invalid formatting, invalid concept links, and more.
 Keep chipping away at your translation until there are no more problems.
 
+Two kinds of message deserve explaining, because they confuse everyone the first time:
+
+* **Warnings (marked `!`) don't have to be fixed to submit; errors (marked `✗`) do.** You'll see a great many warnings about strings nobody has written yet in other people's locales. Those aren't yours and aren't your problem.
+* **Some problems the tool can fix itself.** Run `npm run locales-fix` and it will repair the mechanical ones — formatting, padding, invalid names — and rebuild the files it generates. Run it, then run `npm run locales` again to see what's left for a human.
+
+That second point matters more than it sounds. A couple of files in `static/locales` aren't written by anyone — they're **built** from the locale files: `names.json` (the index that lets the language chooser search for a language by name) and each locale's `<code>-how.json` (built from the `how` folder's text files). If you rename something and don't rebuild them, our automated checks fail, and they fail on *everyone's* work, not just yours. `npm run locales-fix` rebuilds both. If you ever see a confusing failure mentioning one of those files, that's the fix.
+
 Finally, part of fully testing your localization is checking strings in the application itself. View them as a creator would and ensure they make sense in context, and don't have layout issues. Correcting these may require changing the application, so either identify and make the needed change yourself or recruit a developer to collaborate with.
 
 # Fonts
 
 An important part of supporting a language is finding fonts that support the language. Unfortunately, there aren't many outside the Latin character set. Fortunately, there are Noto fonts for most scripts. Find multiple open and free fonts that are appropriate, including the Noto font that supports the script, and any others you can find. The best place for these is [Google Fonts](https://fonts.google.com).
 
-If you're comfortable with it, download the font, add the metadata to `Fonts.ts`, and set the font as the default face for the locale.
+**Finding good fonts is the part only you can do**, and it's genuinely useful even if you never touch the code: gather several open, freely licensed fonts that cover your script, note their names, and post them on your issue. A developer can take it from there.
 
--   Download the font files and rename them according to the schemes you see in other font folders. Font names can have spaces in the metadata, but not in the folder or file names. The basic syntax for files is `name-weight[-italic]`, and if the font is a variable with font, then just `name-all`.
--   Be sure to note in the metadata which font weights are supported and whether italics are supported.
--   Once you've updated the metadata and included the font files in the `/static` folder, test them to make sure they appear in the palette and render correctly once chosen.
+If you'd like to add them yourself, here's how it works. Every font Wordplay ships is declared in one file, `src/basis/faces/fonts.manifest.ts`. You describe the font there — its name, which scripts it covers, which weights it has, whether it has italics — and then run a command that does everything else, including working out which characters the font actually contains. **Don't edit any of the other font files**; most of them are generated by that command, and a test will fail if you change one by hand.
+
+-   Add an entry for your font to `src/basis/faces/fonts.manifest.ts`, copying the shape of an entry that's already there. Each field has a comment above it explaining what it's for.
+-   If the font comes from [Google Fonts](https://fonts.google.com), run `npm run fonts-download`, which fetches the font files and generates everything else.
+-   If you have the font files from somewhere else, put them in `static/fonts` following the naming you see there, and run `npm run fonts-fix`.
+-   Run `npm run dev` and check that your font appears in the font chooser and renders your language correctly once chosen.
+-   Set it as the default face for your locale.
 
 If the above is outside your skillset, ask someone else to do it before submitting your locale for final revision. We don't want to launch a locale without proper font support!
 

@@ -128,13 +128,7 @@ Browse the roles above and ask for clarifications in the appropriate channel in 
 
 Start by picking one of the roles above and carefully reading its guide to get started.
 
-You might work solo on an issue, or you could consider joining or creating a team to work on one of the project's current priorities. The current priorities are:
-
-* *How to team* (Discord #how-to-guide). There is a how to guide on the platform that contains simple example tutorials for common, reusable design patterns in Wordplay projects. This supplements the tutorial and language code, bridging the gap between core language and API features and full projects. Joining this team means becoming an expert on the Wordplay language and writing content for the how to guide to teach others.
-* *Accessibility team*. There’s a growing list of defects to resolve to move towards full WCAG 2.1 AA compliance. Join this team to become an expert at accessibility and screen readers, and help us find and fix accessibility defects.
-* *Localization team*. We aspire to support all of the world's languages, at reading levels appropriate for 11-15 year olds. Join this team if you have a non-English language you want to make great on the platform!
-* *Mobile team*. This team's goal is to make the Wordplay interaction design function well on phones and tablets. We have many issues labeled `mobile`. Join the developer team and let's fix these.
-* *Programming language team*. Interested in helping develop the programming language itself? Join this developer team and work with Amy to help close out language bugs and features.
+From there, your role's guide will walk you through finding an issue to work on. You might work on one solo, or team up with other contributors — many issues are easier and a lot more fun with a partner. If you're not sure what to pick up first, ask in Discord #chat and someone will help you find something that fits what you want to learn.
 
 # ✅ Get compensated
 

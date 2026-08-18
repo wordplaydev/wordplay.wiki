@@ -1,21 +1,35 @@
-We're currently using a public (alpha) preview of [Firestore backups](https://firebase.google.com/docs/firestore/backups) on the production database. It requires the [Google Cloud CLI](https://cloud.google.com/sdk/docs/install), so install that if you haven't yet.
+# Backups
 
-Amy is currently the only person with permissions to manage backups, but we will grow this team eventually. See the Firebase backups link page for more details on what permissions are required to manage backups.
+This page is a summary for maintainers. It exists so you know what protection the database has and where to look in an emergency — it deliberately does **not** repeat the recovery commands, because those live with the code and would drift out of date here.
 
-We've configured them as daily backups, retained for one week, with the following command. It sets the selected project to the production Wordplay project, logins in if necessary, and then creates the database backup schedule.
+> [!IMPORTANT]
+> The authoritative runbook is [RECOVERY.md](https://github.com/wordplaydev/wordplay/blob/main/RECOVERY.md) in the main repository. In an incident, go straight there.
 
-`
-gcloud config set project wordplay-prod
-gcloud auth login
-gcloud alpha firestore backups schedules create --database='(default)' --recurrence=daily --retention=7d
-`
+## What's protected
 
-To do a restore, first list the available backups:
+Our production database, `wordplay-prod`, has three overlapping protections:
 
-`gcloud alpha firestore backups list --format="table(name, database, state)"`
+| Mechanism | What it can restore to | How far back |
+| --- | --- | --- |
+| Point-in-time recovery (PITR) | any single minute | the last 7 days |
+| Daily backups | one snapshot per day | the last 7 days |
+| Weekly backups (Sundays) | one snapshot per week | the last 14 weeks |
 
-Then restore based on the information in the listing:
+Our development database, `wordplay-dev`, has **no backups at all**, on purpose. Nothing in it is irreplaceable, and if you lose it, there is no way to get it back. Don't put anything there you'd be sad to lose.
 
-`gcloud alpha firestore databases restore source-backup=projects/wordplay-prod/locations/us-central1/backups/BACKUP_ID --destination-database='(default)'`
+These schedules live in Google Cloud, not in `firebase.json`, which has no way to express them. They're codified in [scripts/firestore-backups.sh](https://github.com/wordplaydev/wordplay/blob/main/scripts/firestore-backups.sh).
 
-The restore via this method is comprehensive; we don't yet do any point-in-time recovery of data.
+## What you need to work with them
+
+Only maintainers with Google Cloud permissions on `wordplay-prod` can restore anything. Amy currently holds those permissions; the exact roles required are listed in [RECOVERY.md](https://github.com/wordplaydev/wordplay/blob/main/RECOVERY.md).
+
+You'll also need the [Google Cloud CLI](https://cloud.google.com/sdk/docs/install), a command line tool for managing Google Cloud services, since all of the recovery tooling is built on it.
+
+## The one thing to know before restoring anything
+
+Restoring is not as simple as "put the old data back", and doing it carelessly can make an incident worse. Two constraints cause most of the danger:
+
+* **Restoring never deletes.** It puts old documents back and overwrites changed ones, but it cannot remove documents that were created after the snapshot.
+* **Restoring works on whole collections, not single documents.** Restoring a snapshot of `projects` rolls back *everyone's* projects, not just the one you're trying to rescue. Recovering one person's data means restoring into a separate scratch database first and then copying only the affected documents across.
+
+[RECOVERY.md](https://github.com/wordplaydev/wordplay/blob/main/RECOVERY.md) walks through this as a decision tree, scenario by scenario. Read it before touching production.

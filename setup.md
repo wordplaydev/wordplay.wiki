@@ -5,9 +5,22 @@ This page is for anyone in a **develop**, **verify**, or **localize** roles, as 
 >[!NOTE]
 Please do each of these steps carefully, reading every prompt and error message. Don't rush. Developer tools tend to be poorly designed and assume much prior knowledge, so it's essential to understand each step and decision in these setups.
 
-- [ ] **Install Node**. If you don't have `node` installed, [install it](https://nodejs.org/en/download). And if you don't know if you do, you probably don't. It won't hurt to install it again. This allows you to install all the packages that Wordplay depends on to run. Ensure you give Node proper permissions to update and delete packages as necessary; read each prompt carefully.
+- [ ] **Install Node**. Node is what runs Wordplay's build tools and installs the libraries it depends on. Wordplay needs **Node 22**. To find out whether you already have it, open a terminal (on macOS, the Terminal app; on Windows, PowerShell) and type `node --version`. If it prints something starting with `v22`, you're set. If it prints an older version, or says the command isn't found, [install Node 22](https://nodejs.org/en/download) — reinstalling won't hurt anything. Give Node proper permissions to update and delete packages when it asks; read each prompt carefully.
 - [ ] **Install VS Code**. If you don't have VS Code installed, [install it](https://code.visualstudio.com/). It's a popular code editor and the one we most recommend for contributing. It also has the best support for TypeScript and Svelte of any editor.
 - [ ] **Install VS Code Extensions**. When you first open the project, VS Code will offer its recommended extensions — accept them. "Prettier" (consistent code formatting) and "Svelte for VS Code" (Svelte language features) are the important ones. Prettier is genuinely required, not just recommended: the project formats on save, and without it VS Code falls back to its own built-in JSON formatter, which expands every inline array. One save reformats roughly ten thousand lines of a locale file, and from then on your branch conflicts with every change anyone else makes to it.
+
+## If you'll work with accounts, galleries, or end-to-end tests
+
+Most of Wordplay runs on your computer without any of this, so **skip this section for now if you're just getting started** and come back when you need it.
+
+Wordplay stores accounts and projects in a Google service called Firebase. To try out anything that needs an account — logging in, galleries, sharing — or to run our end-to-end tests, you run a local stand-in for that service called the **emulator**. It pretends to be Firebase on your own machine, so you can experiment without touching real people's data.
+
+Two more installs make that possible:
+
+- [ ] **Install the Firebase command line tools**. These start and stop the emulator. Follow [Firebase's install instructions](https://firebase.google.com/docs/cli). To check whether you already have them, type `firebase --version` in a terminal; if it prints a version number, you're set.
+- [ ] **Install Java**. The emulator is written in Java, so it won't start without it, and the error message it gives you when Java is missing is not obvious. To check, type `java -version` in a terminal. If it says the command isn't found, install a [Java Development Kit](https://adoptium.net/) (any recent version is fine) and then check again.
+
+Once both are installed, see the [Firebase](Firebase) page for how to start the emulator and what behaves differently when you're using it.
 
 # Learn about Pull Requests
 
@@ -28,7 +41,7 @@ Git and GitHub are overly complicated, but you'll get it once you go through a f
 
 # Fork Wordplay and install its dependencies
 
-- [ ] **Fork the Wordplay repository**. The easiest way to do this is to go to the GitHub website, make sure you're logged in, visit the [Wordplay repository](https://github.com/amyjko/wordplay) in a browser, and then find the "Fork" drop-down button. You'll see a command called `+ Create a new fork...` in the drop-down. You'll see a dialog asking what you want to name your fork; all defaults are fine unless you're picky about what it's called. Press the `Create a fork` button to create the fork in your own personal account.
+- [ ] **Fork the Wordplay repository**. The easiest way to do this is to go to the GitHub website, make sure you're logged in, visit the [Wordplay repository](https://github.com/wordplaydev/wordplay) in a browser, and then find the "Fork" drop-down button. You'll see a command called `+ Create a new fork...` in the drop-down. You'll see a dialog asking what you want to name your fork; all defaults are fine unless you're picky about what it's called. Press the `Create a fork` button to create the fork in your own personal account.
 - [ ] **Clone your fork to your computer**. Open VS Code, then find the toolbar icon called "Source Control." Click it, and make sure you're logged in to GitHub. Then, you'll see a panel with a few buttons, one labeled "Clone Repository." Click it, choose "Clone from GitHub," and then find the name of the fork you created. Choose a place on your computer where you want to store it. Remember that this is just a local copy of the repository; any changes you make are local until you push them to the cloud, and all changes are specific to your fork until you create a pull request that's successfully merged into the Wordplay repository.
 - [ ] **Open a terminal**. Now that you have a copy of your fork on your computer and it's open in VS Code, we want to do some commands in the terminal. Find the menu item `Terminal > New Terminal` to open up a command line so we can work with some commands. Keep this open; you'll be using it later. You may have many open at once.
 - [ ] **Install dependencies**. Wordplay requires a few other libraries to run locally. Type `npm ci`. This will install all of the code that Wordplay needs to run. If you run into problems, it's likely an issue with how Node was installed and, quite often, permissions issues. Many things can go wrong here, so web search on the error you're seeing, or write in #chat for help.
@@ -38,7 +51,7 @@ Once everything above is installed, try this command in a terminal to run Wordpl
 
 `npm run dev`
 
-That should start a local Vite web server and give you a URL like `https://localhost:5173` to visit in your browser. You should now see the Wordplay website running on your device. If you don't, there's either a problem with your setup above or Wordplay. Don't worry; it's not your fault. Read any error messages you see, and ask if you need help.
+That should start a local Vite web server and give you a URL like `http://localhost:5173` to visit in your browser. You should now see the Wordplay website running on your device. If you don't, there's either a problem with your setup above or Wordplay. Don't worry; it's not your fault. Read any error messages you see, and ask if you need help.
 
 # Stay in Sync
 

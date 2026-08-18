@@ -10,7 +10,7 @@ The project maintains an ever evolving group of student researchers that meet as
 
 # Communicate
 - [ ] Attend the weekly team huddle. In the first huddle of the quarter, we review this page; in the remaining, we review the project backlog and milestones, and discuss broader design and architectural issues in the project.
-- [ ] Post weekly progress reports on the [https://lcicenter.slack.com](LCI Slack) #research channel, as part of the broader LCI research community
+- [ ] Post weekly progress reports on the [LCI Slack](https://lcicenter.slack.com) #research channel, as part of the broader LCI research community
 
 # Inclusion
 

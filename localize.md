@@ -236,7 +236,15 @@ Two kinds of message deserve explaining, because they confuse everyone the first
 * **Warnings (marked `!`) don't have to be fixed to submit; errors (marked `✗`) do.** You'll see a great many warnings about strings nobody has written yet in other people's locales. Those aren't yours and aren't your problem.
 * **Some problems the tool can fix itself.** Run `npm run locales-fix` and it will repair the mechanical ones — formatting, padding, invalid names — and rebuild the files it generates. Run it, then run `npm run locales` again to see what's left for a human.
 
-That second point matters more than it sounds. A couple of files in `static/locales` aren't written by anyone — they're **built** from the locale files: `names.json` (the index that lets the language chooser search for a language by name) and each locale's `<code>-how.json` (built from the `how` folder's text files). If you rename something and don't rebuild them, our automated checks fail, and they fail on *everyone's* work, not just yours. `npm run locales-fix` rebuilds both. If you ever see a confusing failure mentioning one of those files, that's the fix.
+That second point matters more than it sounds. Some files aren't written by anyone — they're **built** from the locale files:
+
+* `static/locales/names.json`, the index that lets the language chooser search for a language by name.
+* Each locale's `static/locales/<code>/<code>-how.json`, built from that locale's `how` folder of text files.
+* Each locale's `static/manifests/<code>.webmanifest`, which is what names Wordplay when someone installs it as an app on their phone, tablet, or computer. It takes the app's name from your locale's `wordplay` glossary word, its description from `system.appDescription`, and whether it reads left-to-right or right-to-left from your language's script.
+
+If you rename something and don't rebuild them, our automated checks fail, and they fail on *everyone's* work, not just yours. `npm run locales-fix` rebuilds all of them. If you ever see a confusing failure mentioning one of those files, that's the fix.
+
+One consequence worth knowing: `system.appDescription` is read outside the app, by the phone or computer someone is installing onto, so it has to make sense with no Wordplay around it to explain it. Keep it to one short sentence.
 
 Finally, part of fully testing your localization is checking strings in the application itself. View them as a creator would and ensure they make sense in context, and don't have layout issues. Correcting these may require changing the application, so either identify and make the needed change yourself or recruit a developer to collaborate with.
 

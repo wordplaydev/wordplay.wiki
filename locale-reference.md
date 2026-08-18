@@ -33,6 +33,8 @@ You'll see different sections of this file:
 
 -   `ui` are phrases that appear in tooltips, screen reader descriptions, and headers in the interface. These are the easiest to find.
 
+-   `system` is the handful of strings that appear *outside* the running app, where there is no Wordplay around them to give them context: the message shown when JavaScript is off, the message shown when a browser is too old, the description of the sharing image, and `appDescription`, the one-line description a phone, tablet, or computer shows when someone installs Wordplay as an app. Along with your `wordplay` glossary word, `appDescription` is built into `static/manifests/<code>.webmanifest` — see [Localize](localize) for how those files are generated.
+
 All strings in the locale file support a **template** syntax, which allows for a few kinds of dynamic behavior.
 
 -   **Unwritten**. To indicate that the string has not yet been written, write an `"$?"` at the beginning of it. This will help you keep track of what's not yet written.

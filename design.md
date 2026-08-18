@@ -56,6 +56,11 @@ It is okay to use external tools to do your design work, and collaborate on it. 
 > [!IMPORTANT]
 **Do not link to Google Docs**. All text and content should be in GitHub issues so everyone has full context for the discussion and proposals. The communication can't count on random Google Docs linked to your accounts to be available in the future, but we can count on GitHub comments being available.
 
+One thing that's easy to forget while sketching: **Wordplay isn't always in a web browser.** Anyone can install it as an app — on an iPad or Chromebook that's often how a classroom uses it — and an installed Wordplay opens in its own window with no address bar, no browser back button, and no browser tabs. So a design can't rely on any of those to work. Two consequences come up often:
+
+* If a step in your design says "go back" or "open this in another tab", say how someone does that inside Wordplay itself.
+* On an iPhone or iPad, the installed app stores projects **separately** from the web browser, so someone who worked in Safari and then installed sees an empty app. Designs that involve a creator's saved work should account for that, usually by suggesting they sign in.
+
 When you have a design sketch, consult with developers (including Amy) on its feasibility. They may have perspectives on what is and isn't possible or questions that your sketch does not yet answer.
 
 # Iterate

@@ -197,6 +197,8 @@ This translates every unwritten string (the ones marked `$?`) from English into 
 
 For this to work, the machine translator needs an account of its own to talk to. We use Claude, which needs an API key set in an environment variable called `ANTHROPIC_API_KEY`. **You probably shouldn't set this up yourself** — the key costs money to use, and a maintainer likely already has one. Ask in Discord and someone will either run the translation for you or help you get set up.
 
+At the end of a translation run, the command prints how much work it did and roughly what it cost in dollars, so whoever ran it can see the bill before it arrives. Most of the translating is done by a less expensive model; a stronger, pricier one is reserved for the strings the first model got wrong and for names, where a mistake matters more.
+
 Whatever produces it, treat the result as a rough first draft and nothing more. The writing often lands above the reading level we're aiming for, it sometimes mangles our template syntax, and it makes cultural choices a fluent speaker wouldn't. That's expected. Every machine-translated string is tagged `$~` precisely so a person can find it and rewrite it — that rewriting is the actual work of localization, and it's why we need you.
 
 # When English changes underneath you

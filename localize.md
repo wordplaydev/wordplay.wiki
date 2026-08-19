@@ -199,6 +199,49 @@ For this to work, the machine translator needs an account of its own to talk to.
 
 Whatever produces it, treat the result as a rough first draft and nothing more. The writing often lands above the reading level we're aiming for, it sometimes mangles our template syntax, and it makes cultural choices a fluent speaker wouldn't. That's expected. Every machine-translated string is tagged `$~` precisely so a person can find it and rewrite it — that rewriting is the actual work of localization, and it's why we need you.
 
+# When English changes underneath you
+
+A translation can be finished, fluent, and still wrong — because the English sentence it was translating got rewritten afterwards. Nothing about the translation itself looks broken, so nobody notices. That had been happening quietly since 2023, and by the time we went looking there were about eight thousand of them across the thirty languages.
+
+There is a command that finds them:
+
+```
+npm run locales-drift
+```
+
+It doesn't translate anything and it doesn't cost money. It reads this repository's own history, which already records when every single string last changed. If the English changed *after* the translation did, the translation is describing an older sentence. That's it — that's the whole idea.
+
+It prints a line per language, like this:
+
+```
+de-DE: 497 stale — 491 markable (477 machine, 14 human), 6 name path(s) to review by hand
+```
+
+Add `--details` and it shows you each one: what the English used to say, what it says now, and what the translation currently says. That last part is the useful bit — you can usually tell in a second whether the translation still works.
+
+A maintainer then runs `npm run locales-drift -- --mark`, which puts a `$!` in front of each stale translation. `$!` is the mark that means "the English behind this changed; translate it again," so the ordinary translation pass picks them up. Nothing new to learn — it's the same `$?`/`$!`/`$~` system described above.
+
+## This one can fail the build
+
+This check runs on every pull request, and again before anything is deployed. If your change rewrites an English string and leaves the translations behind, the build goes red and tells you so. That's deliberate: out-of-date text in thirty languages is exactly the kind of thing that never gets noticed unless something insists.
+
+To make it pass, run `npm run locales-drift -- --mark` and commit the result. That doesn't translate anything — it just marks the affected strings so the next translation pass knows to redo them. You are not expected to translate thirty languages yourself.
+
+## Two things it deliberately won't do
+
+* **It won't touch names.** Re-translating the *name* of something — `Phrase`, `Group`, a list function like `sans` — through a machine tends to make two different things end up with the same word in a language, which breaks projects that use those names in code. Those are listed for a person to look at instead, and they never fail the build, because there's no button that fixes them.
+* **It won't guess about your own language's wording.** It only compares against English. If you improved a Spanish sentence and English never changed, that is not drift and it stays exactly as you wrote it.
+
+## The heads-up when you commit
+
+You'll also see this in your terminal when you commit a change to the English file:
+
+```
+! 3 en-US string(s) changed meaning in this commit; their translations are now behind.
+```
+
+That's a warning, not an error — your commit goes through. It's telling you that thirty translations just fell out of date, so you'll want to run the marking command before you open your pull request.
+
 # Stay in sync
 
 _(This section applies to the file-based workflow only — in-app submissions automate this for you by always operating on the latest `main`.)_

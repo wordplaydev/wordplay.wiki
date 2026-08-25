@@ -51,6 +51,16 @@ When creators create projects, they can make them public or put them in public g
 
 Moderation involves going to the [moderate page](https://wordplay.dev/moderate), which will show unmoderated public content. Review the content and decide whether it violates any of the content moderation guidelines, then submit, and you'll see the next unmoderated project. We don't yet have any procedures for doing this work regularly, so reach out to Amy to help set some up.
 
+Two things affect the order you'll see things in, and what your decision does.
+
+**Reported content comes first.** Anyone with an account can press the report button on a public project to ask for it to be looked at. When there is a report waiting, the moderate page shows that project before anything else, and tells you it was reported. Nobody but a moderator can see reports, and they're marked as handled as soon as you decide — whichever way you decide.
+
+**A decision can carry a warning.** If you check any of the guidelines, the project stops being public, and you'll be asked whether to warn the creator. Warning them is the default, and the page tells you which warning this would be for that person before you confirm it. Leave it unchecked when the content broke a rule but a warning isn't warranted — a young creator who clearly didn't understand, say.
+
+Warnings add up. After three, that creator can still make projects and still share them with people they choose, but they can no longer make anything public, and anything they had already made public is taken down. That's a real consequence for a real person, so take the warning checkbox seriously, and skip anything you're unsure about — skipping costs nothing and the project stays in the queue.
+
+If someone writes in asking for their public sharing back, that goes to Amy for now.
+
 To get moderator privileges, DM your Wordplay username to Amy in Discord, and she will add you.
 
 # Moderate Discord

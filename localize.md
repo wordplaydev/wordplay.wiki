@@ -56,7 +56,7 @@ Edits are scoped to your device **and to the locale you were viewing when you ma
 
 ## The workspace page (`/[locale]/localize`)
 
-Open it from the **🔗** in the localization-mode header, or by typing the URL. It has two sections.
+Open it from the **🔗** in the localization-mode header, or by typing the URL. It has five tabs across the top: **About** (how localizing works, plus your language's guidance), **Text**, **Terms**, **Glossary**, and **Submit**. The Submit tab shows a count of the edits you have waiting.
 
 ### Text to write or review
 
@@ -78,6 +78,24 @@ Below the filters: prev/next arrows to step through the filtered list, a grouped
 The original English text appears below the editor as a reference. As you type, a one-second delayed check flags words in your draft that occur only once across the entire locale — a hint that you may have introduced a typo or a unique-to-this-string usage.
 
 For tuple-typed fields (Mode `labels` and `tips`, for example), an additional row of prev/next arrows lets you step through the tuple's elements without leaving the editor.
+
+### Glossary
+
+The glossary explains the words learners meet — "value", "parameter", "loop". Each term has one main word, which you translate on the **Text** tab like any other string. This tab is for something different: the **other written forms** of that word in your language.
+
+Here is why they matter. When someone writes documentation, they can link a glossary word by putting `@` in front of it, like `@parameter`. A link stops at the end of the word, so in English `@parameters` would not find anything — "parameters" is not the term's word, "parameter" is. Adding `parameters` as a written form makes the whole word one link.
+
+Every language needs different forms, and that is the point: English mostly needs plurals, while a language with cases or conjugations may need several forms for one word, and some languages need none at all. Nobody translates these for you, and no other language's list is copied into yours — you write the ones your language actually uses.
+
+Each term on this tab shows:
+
+- Its **word and definition** in your language. With localization mode on, both have a ✎ beside them, so you can fix a term's wording right here instead of hunting for it on the Text tab. (They are the same strings either way — an edit made here and an edit made there go to the same place.) You can also edit them from the glossary in the **guide**, where learners read them.
+- The **English forms**, as a reference. These are only a hint about what kinds of forms English needed; do not translate them one for one.
+- The forms you have added, each with a **✕** to remove it, and a field with a **+** to add another.
+
+If a form would not work, the tab says so before you submit: a word that is already another term's word, or a word the documentation already defines, would make a link ambiguous, so those are refused. A form containing a space or a hyphen is allowed, but a note tells you it will only help searching, since a link stops at the space.
+
+Each term's whole list counts as a single edit in your bundle, so removing a form and adding two more is one line on the Submit tab, not three.
 
 ### Submit
 

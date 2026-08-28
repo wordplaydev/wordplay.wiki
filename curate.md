@@ -28,7 +28,7 @@ Creating performances entails:
 - [ ] When you have a prototype, make it public and post a link to it in #curate on Discord. Get feedback from the community and improve it!
 - [ ] Make sure your project has a name, that each of its source files has a reasonable name, and that it has language tags in at least one one language.
 - [ ] Comment functions, structures, and names using the `\`\`` syntax, explaining how each line works so that newcomers can use your example to learn.
-- [ ] When you think it's ready for sharing, find or create a gallery in which to share it. We can create new public galleries for everyone's work.
+- [ ] When you think it's ready for sharing, find or create a gallery in which to share it. We can create new public galleries for everyone's work. Note that making a gallery public is a *request*: a moderator reads it first, and it only appears on the [galleries page](https://wordplay.dev/galleries) once they approve it. Your gallery page tells you whether it's waiting, approved, or turned down, and you get a notification when that changes.
 
 After you're done sharing your project, your last step is to archive it in the GitHub repository. We do this primarily to gather test cases: we analyze all example projects as part of our verification step, and so if someone introduces a defect that breaks your project, this is how we'll know. To archive it:
 
@@ -51,7 +51,9 @@ When creators create projects, they can make them public or put them in public g
 
 Moderation involves going to the [moderate page](https://wordplay.dev/moderate), which will show unmoderated public content. Review the content and decide whether it violates any of the content moderation guidelines, then submit, and you'll see the next unmoderated project. We don't yet have any procedures for doing this work regularly, so reach out to Amy to help set some up.
 
-Two things affect the order you'll see things in, and what your decision does.
+The moderate page has two queues, and a switch at the top to move between them: **projects**, described below, and **galleries**, described further down.
+
+Two things affect the order you'll see projects in, and what your decision does.
 
 **Reported content comes first.** Anyone with an account can press the report button on a public project to ask for it to be looked at. When there is a report waiting, the moderate page shows that project before anything else, and tells you it was reported. Nobody but a moderator can see reports, and they're marked as handled as soon as you decide — whichever way you decide.
 
@@ -60,6 +62,20 @@ Two things affect the order you'll see things in, and what your decision does.
 Warnings add up. After three, that creator can still make projects and still share them with people they choose, but they can no longer make anything public, and anything they had already made public is taken down. That's a real consequence for a real person, so take the warning checkbox seriously, and skip anything you're unsure about — skipping costs nothing and the project stays in the queue.
 
 If someone writes in asking for their public sharing back, that goes to Amy for now.
+
+## Approving public galleries
+
+A gallery being public is its curator asking to be listed on the [galleries page](https://wordplay.dev/galleries) — it isn't listed until a moderator says yes. The **galleries** queue on the moderate page shows the ones that are waiting, along with the projects each one holds.
+
+You're deciding two different things, and they have different consequences.
+
+**Is it finished enough to show everyone?** This is the main question, and it isn't about rules. A half-built gallery with one unfinished project in it isn't ready, and "don't list it" is the right answer without checking any guideline. The gallery stays exactly where it was — its curator can still open it and still share the link — it just doesn't appear on the galleries page. They can keep working and make it public again to ask a second time.
+
+**Does it break a rule?** If you check any of the guidelines, the gallery also stops being public, so the link stops working for anyone who isn't in it. Check a guideline only when a rule was actually broken; the curator sees which one you checked, in the same words the guidelines use.
+
+Approving isn't permanent, in either direction. An approved gallery comes back to this queue on its own whenever its curator renames it, rewrites its description, or adds or removes a project — an approval is of what the gallery was, not of whatever it becomes. And you can take a listed gallery down at any time, for any reason; the galleries page says so.
+
+Galleries don't carry warnings the way projects do. If a gallery is full of content that breaks the rules, moderate the projects in it through the projects queue — that's what counts against a creator.
 
 To get moderator privileges, DM your Wordplay username to Amy in Discord, and she will add you.
 

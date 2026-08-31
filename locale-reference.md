@@ -110,7 +110,7 @@ All `doc` fields in the locale (and all dialog) can use the following formatting
 | _Italic_       | `/I am italic/`                                      |
 | **Extra bold** | `^I am extra bold^`                                  |
 | Underline      | `_I am underlined_`                                  |
-| Concept link   | `I am a concept link to @Text`. Concept names can refer to a `node`, `input`, `output`, or `basis` key (e.g. `@FunctionDefinition`), a UI key via `@UI/...`, a how-to via `@HowTo/...`, a Unicode codepoint via its hex (e.g. `@1F4AC`), or a character. Concept names themselves are not translated. |
+| Concept link   | `I am a concept link to @Text`. Concept names can refer to a `node`, `input`, `output`, or `basis` key (e.g. `@FunctionDefinition`), a UI key via `@UI/...`, one of the project view's interface tours via `@Tour/...` (`stage`, `source`, `docs`, `palette`, `collaborate`, `project`), a how-to via `@HowTo/...`, a Unicode codepoint via its hex (e.g. `@1F4AC`), or a character. Concept names themselves are not translated. |
 | Glossary term  | `I am a @value`. A bare lowercase `@id` refers to a glossary term (from the `glossary` field), rendered as its localized word and linked to its definition. Ids are not translated. |
 | Web link       | `I am a web link to <wordplay@https://wordplay.dev>` |
 | New paragraph  | `\n\n`                                               |

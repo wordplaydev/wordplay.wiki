@@ -73,7 +73,17 @@ You're deciding two different things, and they have different consequences.
 
 **Does it break a rule?** If you check any of the guidelines, the gallery also stops being public, so the link stops working for anyone who isn't in it. Check a guideline only when a rule was actually broken; the curator sees which one you checked, in the same words the guidelines use.
 
-Approving isn't permanent, in either direction. An approved gallery comes back to this queue on its own whenever its curator renames it, rewrites its description, or adds or removes a project — an approval is of what the gallery was, not of whatever it becomes. And you can take a listed gallery down at any time, for any reason; the galleries page says so.
+Approving isn't permanent, in either direction. An approved gallery comes back to this queue on its own whenever its curator renames it, rewrites its description, or adds or removes a project or a character — an approval is of what the gallery was, not of whatever it becomes. And you can take a listed gallery down at any time, for any reason; the galleries page says so.
+
+## Reviewing characters
+
+A gallery can hold **characters** — the little drawings creators make on the [characters page](https://wordplay.dev/characters) — as well as projects. Anyone in a gallery can see the characters shared there, use one in their own project by copying its reference, or make their own version of it.
+
+That means a character can be seen by a whole class, or by everyone if the gallery is public, so anyone who can see one can ask for it to be reviewed with the ⚑ button on it. Those requests arrive in the same queue as reported chat messages and how-tos, and the queue shows you the drawing itself rather than its name — a picture has to be looked at.
+
+Who reviews one depends on where it is, the same way it does for everything else. A character shared in a gallery is that gallery's curators' to review; a character its creator made public is also the platform's. A character nobody else can see isn't anyone's to review, so it has no report button at all.
+
+Deciding to remove a character does two things: it stops being public, **and** it comes out of the gallery it was in. That second part matters, because most reported characters were never public in the first place — they were shared with a class — so taking it out of the gallery is the only thing that changes what anyone can see. The character itself stays with its creator, who can change it and share it again.
 
 Galleries don't carry warnings the way projects do. If a gallery is full of content that breaks the rules, moderate the projects in it through the projects queue — that's what counts against a creator.
 

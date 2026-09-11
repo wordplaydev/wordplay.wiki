@@ -10,6 +10,7 @@ Our success depends on talking to each other in shared spaces and responding whe
 * Commenting on GitHub issues or pull requests when you have an update
 * Writing in appropriate Discord channel for anything else
 * Avoiding communicating or creating content on other platforms, which fragments our communication
+* Communicate to others through your words, not the generated words of an LLM.
 
 # 🤗 Be *caring*
 It is essential that everyone in the community lead with love. That can mean:
@@ -36,6 +37,7 @@ This project only improves if you report things that aren't working. This can me
 * Reporting things that seem confusing or broken
 * Finding accessibility and language problems that might prevent use or contribution
 * Doing work that strives for excellence
+* If you use an LLM to write or debug code, author prompts thoroughly, precisely, and skeptically, and evaluate the code it generates carefully and throughly. Never assume it got it right; AI-assisted developer tools often get much wrong.
 
 # 🌎 Be *you*
 

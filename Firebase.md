@@ -2,6 +2,15 @@ We use [Firebase](https://firebase.google.com/), a set of Google services, for o
 
 Most of Wordplay runs on your computer without Firebase at all, so most contributors never have to think about it. There are a few cases where you do, and they're covered below.
 
+# Our two Firebase projects
+
+There are two separate Firebase projects. They have their own databases, their own accounts, and their own files; nothing crosses between them.
+
+* **Production** is the real one, behind [wordplay.dev](https://wordplay.dev). Real creators, real projects, real email.
+* **The test project** is a copy for trying things out, behind [test.wordplay.dev](https://test.wordplay.dev). Nothing there belongs to anyone, so it is safe to break.
+
+There is also the emulator, described next, which is a third stand-in running on your own computer. Reach for it first whenever it can answer your question: it is faster, it needs no permissions, and it cannot affect anybody else.
+
 # Using the emulator
 
 The **emulator** is a stand-in for Firebase that runs entirely on your own computer. It lets you try out anything that needs an account or a database — logging in, saving projects, galleries, sharing — without touching real people's data. It's also what our end-to-end tests run against.
@@ -28,8 +37,47 @@ Two of our test commands start the emulator for you, so you don't need `npm run 
 
 # Backups
 
-Our production database is backed up, and dev is not. See [backups](backups) for what's protected and where the recovery instructions live.
+Our production database is backed up, and the test project is not. See [backups](backups) for what's protected and where the recovery instructions live.
 
-# Releasing
+# Putting new versions online
 
-We have a few `npm` scripts in `package.json` for putting new versions of Wordplay online: `npm run stage` publishes to our development site, and `npm run release` publishes to [wordplay.dev](https://wordplay.dev). These require permission to access our Firebase projects, which is restricted to maintainers, so you won't be able to run them (and shouldn't need to). We'll add more documentation on these as necessary.
+**wordplay.dev updates itself.** Every time a change lands on the `main` branch, a GitHub Action named "Verify and deploy to Firebase" runs the tests, and publishes the site if they pass. Nobody types a command to release. If you want to watch it happen, open the repository on GitHub and choose the **Actions** tab; each run shows its steps as they finish.
+
+**The test site is updated by hand, when somebody needs it.** It does not follow `main`, so it shows whatever was last deployed to it, which may be old. Deploying it needs permission to our Firebase projects, which is restricted to maintainers.
+
+# Using the test site
+
+Most questions are best answered by the emulator on your own computer. A few cannot be, because they depend on things that only exist once a site is really on the internet:
+
+* whether a real browser passes the automated check we use to keep bots from creating accounts
+* whether email actually arrives
+* whether our database security rules behave for a really signed-in account
+* whether pages that are assembled by the server, such as link previews, come out right
+
+Those are what the test site is for.
+
+## Deploying to it
+
+If you are a maintainer, the friendliest way is through GitHub in your browser:
+
+- [ ] Open the repository on GitHub and choose the **Actions** tab.
+- [ ] In the list on the left, choose **Deploy to Firebase dev**.
+- [ ] Press **Run workflow**. You can pick any branch here, not only `main`, which is what makes it useful for trying a change before it is merged.
+- [ ] Choose what to deploy, then press the green **Run workflow** button. It takes about five minutes.
+
+The "what to deploy" choice is there to save time. **everything** is the right answer unless you know otherwise; **hosting** publishes only the website itself, which is quicker when your change is only to what people see.
+
+If you prefer the terminal and have [GitHub's `gh` command](https://cli.github.com) installed, the same thing is:
+
+```
+gh workflow run deploy-dev.yml --ref your-branch-name
+```
+
+Two things to know before you use it:
+
+* **The test site is shared.** Deploying replaces what is there for everyone, so say so in #contributors if somebody else might be relying on it.
+* **Some scheduled jobs deliberately do nothing there.** Jobs that reach outside the project — commenting on GitHub issues, sending digest email — are written to run only in production, so that having a second copy of Wordplay cannot double up on what production already does. You can still trigger those by hand on the test site when you want to watch them work.
+
+## Deploying from your own computer
+
+There are also `npm run stage` and `npm run release` scripts, which deploy from your computer to the test site and to production. Prefer the GitHub Action for the test site. A deploy from your own computer runs with your own permissions, which are broader than the ones the automated deploy uses, so it can quietly succeed at something the real deploy would fail at — which is exactly how the test site drifted out of step with production before.

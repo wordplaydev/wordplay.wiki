@@ -106,6 +106,8 @@ The major downside of manual testing is that it's not repeatable: every time Wor
 
 To write a manual test, create a branch for your test(s), create a `.md` text file in `tests/manual/` in the central repository, and follow the template in the `README.md` file in that folder.
 
+A few manual tests can't be run on your own computer at all, because what they check only exists once a site is really on the internet — whether email actually arrives, for example, or whether a real browser passes the check that keeps bots from creating accounts. Those are run against our test site instead; the [Firebase](Firebase#using-the-test-site) page explains what it is and how a maintainer puts a branch on it.
+
 # Fix bugs
 
 If your tests are successful, they may reveal bugs. Your job is to diagnose and fix them, per the [develop](develop) role guidelines. Please help if you get stuck debugging them or need more knowledge about how Wordplay is architected to identify a fix.

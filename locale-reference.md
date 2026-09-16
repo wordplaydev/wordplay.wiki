@@ -4,7 +4,7 @@ If you're writing in a right-to-left language like Arabic, Hebrew, or Persian, r
 
 # Locale files
 
-The `[language].json` file mostly refers to text that appears in the Wordplay interface.
+The files in a locale's `sections` folder hold the text that appears in the Wordplay interface. They are eight slices of one document — `node.json` holds everything under `node`, `ui-page.json` everything under `ui.page`, and so on — so a path like `ui.dialog.share.header` tells you both what the text is and which file it lives in. The sections below describe that one document; see [Localize](localize) for which file each piece is in.
 If you (can) hover over any of the terms in this file, you may see some description of what the text should contain — and a tag that indicates whether the value is plain text, rich markup, a Wordplay name, or an emotion identifier (see [Tagging convention](#tagging-convention) below). If a field is missing a description or a tag, we're still working on writing those.
 
 You'll see different sections of this file:

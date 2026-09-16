@@ -110,7 +110,7 @@ Appears only when your bundle contains at least one edit for the active locale. 
 What the function does:
 
 1. Validates your bundle.
-2. Fetches the current `[locale].json` and (if applicable) `[locale]-tutorial.json` from `main`.
+2. Fetches the section files your edits touch — for example `sections/ui.json` — and (if applicable) `[locale]-tutorial.json`, from `main`.
 3. Applies your edits in place.
 4. Re-serializes the result with Prettier (matching the repo's `.prettierrc.json`), so the PR diff only shows your text changes — not whitespace churn from the JSON round trip.
 5. Backtranslates each edited string from your target locale into English using Google Translate, so a maintainer who doesn't speak the language can sanity-check the meaning.
@@ -173,11 +173,38 @@ To prepare to work on the issue, follow the [pull request](pull-requests) instru
 Until we manage to build some better web-based tools for localization, contributing localizations currently requires using the tools that software developers use to build Wordplay.
 This isn't ideal, so hopefully these instructions make it as easy as possible.
 
-Wordplay localization files live in the folder `static/locales` -- with one exception, which is English. You'll find that in `src/locale/en-US.json`, because it's imported as a default locale, since it has several symbolic names for things.
-Inside the `static/locales` folder are folders that are named using [ISO 639-1 language codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes).
-And inside each of those folders are two files: a `[language].json` file that has all of the text and templates for the Wordplay user interface, and then separately, a `[language]-tutorial.json` file, which has the tutorial in that language.
+Wordplay localization files live in the folder `static/locales` -- with one exception, which is English. You'll find that in `src/locale/en-US/`, because English is imported as a default locale, since it has several symbolic names for things.
 
-These are separate files primarily for efficiency: because tutorial can be large, Wordplay only loads it when it needs to, even if it's loaded all of the other text for a localization.
+Inside the `static/locales` folder are folders that are named using [ISO 639-1 language codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes). Inside each of those you'll find a `sections` folder, plus a few files that stand on their own:
+
+| What | What's in it |
+| --- | --- |
+| `sections/` | The interface text, split across eight files. This is what you edit. |
+| `[language]-tutorial.json` | The tutorial in that language. |
+| `[language]-tutorial-quick.json` | The shorter tutorial. |
+| `[language]-how.json` | The how-to answers, built from that locale's `how` folder. |
+| `[language]-emojis.json` | Names for emoji. |
+| `[language]-updates.json` | Translations of the updates page. |
+| `[language]-datetimes.json` | Date and time formats. |
+
+Inside `sections` are eight files. Together they hold exactly what the one big file used to:
+
+| File | What's in it |
+| --- | --- |
+| `ui.json` | Most of the interface — dialogs, buttons, the palette, the editor. |
+| `ui-page.json` | Text belonging to a particular page, like the landing page or login. |
+| `node.json` | Explanations of each piece of the Wordplay language. |
+| `basis.json` | Documentation for the built-in types, like numbers and lists. |
+| `input.json` | Documentation for inputs, like the keyboard and the camera. |
+| `output.json` | Documentation for output, like phrases and shapes. |
+| `token-keyword.json` | The names of symbols and keywords. |
+| `locale.json` | Everything else: your language's name, the glossary, moderation text. |
+
+**Why they're split up.** They used to be one file of about a megabyte. That meant every person working on a translation was editing the same file at the same time, and if you worked on a branch for more than a few days, merging it back was painful — git would report conflicts all through the file, even where two people had changed completely different things. Eight smaller files means your change usually touches one of them, and someone else's touches another, so there's nothing to conflict.
+
+If you ever want to see the whole locale as one file the way it used to be, you still can: Wordplay builds one at `static/locales/<code>/<code>.json` when you run `npm install` or `npm run build`. **Don't edit that file.** It's rebuilt from the `sections` folder every time, so anything you type into it is thrown away. It isn't stored in git for the same reason.
+
+The tutorial is a separate file for a different reason: it can be very large, so Wordplay only loads it when someone actually opens the tutorial.
 
 You may not see a folder for the language code you want to work on.
 That means you're the first to work on it!
@@ -301,6 +328,7 @@ Two kinds of message deserve explaining, because they confuse everyone the first
 
 That second point matters more than it sounds. Some files aren't written by anyone — they're **built** from the locale files:
 
+* Each locale's `static/locales/<code>/<code>.json`, the whole locale assembled from its `sections` folder. This is the one Wordplay actually loads.
 * `static/locales/names.json`, the index that lets the language chooser search for a language by name.
 * Each locale's `static/locales/<code>/<code>-how.json`, built from that locale's `how` folder of text files.
 * Each locale's `static/manifests/<code>.webmanifest`, which is what names Wordplay when someone installs it as an app on their phone, tablet, or computer. It takes the app's name from your locale's `wordplay` glossary word, its description from `system.appDescription`, and whether it reads left-to-right or right-to-left from your language's script.

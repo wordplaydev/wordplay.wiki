@@ -63,6 +63,27 @@ One thing that's easy to forget while sketching: **Wordplay isn't always in a we
 
 When you have a design sketch, consult with developers (including Amy) on its feasibility. They may have perspectives on what is and isn't possible or questions that your sketch does not yet answer.
 
+## Designing a season
+
+Wordplay has ten seasons (wet, dry, hot, cool, spring, summer, autumn, winter, polar day and polar night). Each one changes the site's colors and adds a few quiet glyphs to the edges of reading pages. They are refined by the community, and designing for a season you know well is a good first design contribution.
+
+To propose a change, use the feedback button in Wordplay's footer, or [open a new issue](https://github.com/wordplaydev/wordplay/issues/new/choose) with the enhancement template. Say:
+
+1. **Which season**, and where you have lived it.
+2. **Colors**, if you want to change them, as hex values for both light and dark mode. You can see every season's current colors on the `/design` page, and switch the whole site to any season there to try it.
+3. **Figures**: which glyphs or emoji, how they move (fall, pour, drift, rise, sway, bob, orbit, glow, or stay still), how many per screenful, how faint, and where (the sky, the ground, or along the margins). A season can have many figures if they are faint, like light rain, but only a few if they are bold. The tests measure this as an attention budget.
+4. **Easter eggs**: a glyph or emoji that would surprise someone from a particular region, and which region.
+
+A few rules every season follows, so check your idea against them before posting:
+
+* **Glyphs and emoji only, never images.** A glyph needs no image description, and it keeps the site about type.
+* **Nature, weather, everyday life and writing systems.** No holidays, flags, religious symbols or national emblems.
+* **Plants and animals only where they actually live.** No cactus in Africa, no penguins in the Arctic.
+* **Anything with cultural meaning needs review by people from that culture** before it ships.
+* **Calm.** Nothing flashes, and everything stays still for people who have asked for less motion.
+
+You don't need to check contrast yourself. Every palette is tested automatically, in both modes, before it can ship. If your colors don't pass, a developer will suggest the closest colors that do.
+
 # Iterate
 
 When you have a design ready for review, [tag Amy or other design leads](https://github.blog/2011-03-23-mention-somebody-they-re-notified/) for design review. 

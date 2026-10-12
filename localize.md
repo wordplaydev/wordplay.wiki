@@ -144,7 +144,7 @@ When VS Code offers the project's recommended extensions, **accept them** — Pr
 
 # Choose a locale
 
-Wordplay's localization is organized pairs of languages and regions, which we call **locales**. For example, a locale might be `es-MX`, which means "Mexican Spanish". What language and locale do you want to work on? Ideally, it's one you're fluent in, so you can write high quality labels, documentation, and tutorial content.
+Wordplay's localization is organized pairs of languages and regions, which we call **locales**. For example, a locale might be `es-MX`, which means "Mexican Spanish". Sometimes a language is written in more than one alphabet, called a **script**. When a locale uses a script that isn't its language's usual one, its name includes a four-letter script code in the middle. For example, `ur-Latn-PK` means "Urdu written in Latin letters, as in Pakistan", often called Roman Urdu. Most locales don't need a script code, so if you're not sure, leave it out. What language and locale do you want to work on? Ideally, it's one you're fluent in, so you can write high quality labels, documentation, and tutorial content.
 
 # Find collaborators
 

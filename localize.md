@@ -31,6 +31,7 @@ For most edits — fixing a typo, replacing a machine-translated line with a flu
 1. Sign in. Submissions require an account so the resulting pull request can credit you.
 2. Open **Settings** (the gear in the page footer) and toggle the **✎** switch on.
 3. A small header appears at the top of every page indicating localization mode is on, with a 🔗 link to the workspace page (see below).
+4. Localization mode stays on, on this device, until you turn it off. If you reload the page, you are still in localization mode and your edits are still showing.
 
 ## Editing inline
 
@@ -40,6 +41,8 @@ With localization mode on, translator-facing text on every page becomes editable
 - **💭 badges** — tooltips, aria-labels, and other text that normally only appears on hover or to screen readers. Click the badge to edit the underlying string.
 - **Mode rows** (the segmented buttons in Settings, the editor toolbar, etc.) — each option has its own label and tooltip you can edit independently.
 - **Tutorial text** on `/learn` — act and scene titles, scene subtitles, and dialog bubbles. Dialog uses a rich-text editor because the body can contain markup (links, concept references, code samples); the editor warns you if any `@Concept` links don't resolve in the current locale.
+
+**Where your edits go.** When you press **✓**, your edit is saved in this browser, on this device, and a note saying *Saved on this device* appears beside the text. Nobody else sees it yet. When you are ready, open the workspace (the 🔗 in the localization header) and send your edits from its **Submit** tab. The *saved* button at the bottom right of the page is about projects. It does not save or send localization edits.
 
 ## Guidance for your language
 

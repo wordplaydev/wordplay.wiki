@@ -163,7 +163,7 @@ There are three kinds of issues you can work on:
 
 * Find defects or unfinished work for the language and region that you want to work on. Search the issues to see if there is an issue already corresponding to the locale, or a specific issue marking an enhancement or defect. 
 
-* Run `npm run locales` to see if there are any unwritten strings for the locale you want to work on or other errors to fix. If there are, create an issue to represent your work, and then follow the steps below to write those missing or machine translated strings.
+* Run `npm run l10n -- status` (explained [below](#see-where-things-stand)) or `npm run locales` to see if there are any unwritten strings for the locale you want to work on or other errors to fix. If there are, create an issue to represent your work, and then follow the steps below to write those missing or machine translated strings.
 
 If you're working on an existing issue, be sure to check if there are other assignees already working on it and which fork they are working in. If there are none, write a comment on the issue, tagging a [maintainer](maintain) to request assignment.
 
@@ -284,13 +284,13 @@ To make it pass, run `npm run locales-drift -- --mark` and commit the result. Th
 
 ## The heads-up when you commit
 
-You'll also see this in your terminal when you commit a change to the English file:
+You'll also see this in your terminal when you commit a change to the English files (`src/locale/en-US/sections/`) or the English tutorials:
 
 ```
-! 3 en-US string(s) changed meaning in this commit; their translations are now behind.
+! l10n: 3 en-US string(s) changed meaning in this commit, so their translations now describe the old English:
 ```
 
-That's a warning, not an error — your commit goes through. It's telling you that thirty translations just fell out of date, so you'll want to run the marking command before you open your pull request.
+That's a warning, not an error. Your commit still goes through. It's telling you that thirty translations just fell out of date, so you'll want to run `npm run l10n -- fix` (which marks them) before you open your pull request. `npm run l10n -- status` shows the same thing at any time, in the **drift** column.
 
 # Stay in sync
 
@@ -316,6 +316,27 @@ First, you can rely on VS Code to catch some things.
 For example, it will do autocomplete and highlight any errors with your file's structure, using a schema that we wrote to specify what makes a valid locale or tutorial file.
 That should help with editing.
 
+## See where things stand
+
+Before you start, and whenever you're unsure what to do next, open a terminal in VS Code (the **Terminal** menu, then **New Terminal**) and type:
+
+```
+npm run l10n
+```
+
+This reads every locale and your branch. It costs nothing and changes nothing, and takes a few seconds. It shows a table with one row per locale, counting:
+
+* **unwritten `$?`**: strings nobody has translated yet. Readers see English for these.
+* **revised `$!`**: strings whose English changed, waiting to be translated again.
+* **machine `$~`**: strings a machine translated and no person has reviewed. These are fine to ship; reviewing them is a great way to help.
+* **drift**: strings whose English *you* changed on this branch, so their translations now describe the old English.
+
+Then it asks what you want to do: repair what can be repaired for free, check every locale, see what will happen when you commit, or have a check explained. Use the arrow keys to choose and Enter to confirm. Press Escape at any point to stop without doing anything. Whatever you choose, it prints the command it ran, so next time you can type that directly.
+
+If you ever don't understand a problem it reports, each one names the check that found it. Type `npm run l10n -- explain` followed by that name (for example `npm run l10n -- explain link-targets`) to see why the check exists and how to fix what it found. Every command, and every option, is described in [LOCALIZATION.md](https://github.com/wordplaydev/wordplay/blob/main/LOCALIZATION.md).
+
+## Find problems as you edit
+
 But VS Code can't check everything, so we wrote a little tool to help you find more subtle problems.
 In the terminal, just type
 
@@ -339,6 +360,20 @@ That second point matters more than it sounds. Some files aren't written by anyo
 If you rename something and don't rebuild them, our automated checks fail, and they fail on *everyone's* work, not just yours. `npm run locales-fix` rebuilds all of them. If you ever see a confusing failure mentioning one of those files, that's the fix.
 
 One consequence worth knowing: `system.appDescription` is read outside the app, by the phone or computer someone is installing onto, so it has to make sense with no Wordplay around it to explain it. Keep it to one short sentence.
+
+## What happens when you commit
+
+When you commit, git runs a short program first (a "pre-commit hook"). It always formats the files you're committing, so you never have to think about spacing. When you commit locale files, it also checks that the files built from them are still up to date, and stops the commit if they aren't. That can take from a few seconds to a few minutes, and it tells you why it's running before it starts.
+
+If it stops your commit, it says what's out of date and how to fix it. Almost always that's:
+
+```
+npm run l10n -- fix
+```
+
+Then add the files it changed (`git add` followed by their names, or the **+** button in VS Code's Source Control panel) and commit again. If you're in a hurry and want to commit anyway, `WORDPLAY_SKIP_SWEEP=1 git commit` skips these checks once. Our automated checks will still catch it later, so fix it before you ask for a review.
+
+To see what the hook will do *before* you commit, run `npm run l10n -- hook`.
 
 Finally, part of fully testing your localization is checking strings in the application itself. View them as a creator would and ensure they make sense in context, and don't have layout issues. Correcting these may require changing the application, so either identify and make the needed change yourself or recruit a developer to collaborate with.
 

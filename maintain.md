@@ -60,4 +60,4 @@ You are the last person to see this before creators do, so take it seriously:
 
 Merging publishes wordplay.dev. Afterwards, an automated job merges `main` back into `dev`, so the next release starts from what just shipped. If that merge has a conflict it can't resolve on its own, it opens a pull request from `main` into `dev` for you to resolve instead.
 
-**Urgent fixes go the same way.** Merge the fix into `dev`, then make a release. It takes a bit longer than merging straight to `main` used to, but there is only one path to production to keep working.
+**Urgent fixes go the same way.** Merge the fix into `dev`, then make a release with the **translate** box unchecked, so the run skips buying translations. Anything new then shows in English until the next release translates it. There is only one path to production to keep working.

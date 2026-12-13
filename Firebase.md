@@ -41,9 +41,12 @@ Our production database is backed up, and the test project is not. See [backups]
 
 # Putting new versions online
 
-**wordplay.dev updates itself.** Every time a change lands on the `main` branch, a GitHub Action named "Verify and deploy to Firebase" runs the tests, and publishes the site if they pass. Nobody types a command to release. If you want to watch it happen, open the repository on GitHub and choose the **Actions** tab; each run shows its steps as they finish.
+Wordplay has two branches that matter here, and each one feeds one site:
 
-**The test site is updated by hand, when somebody needs it.** It does not follow `main`, so it shows whatever was last deployed to it, which may be old. Deploying it needs permission to our Firebase projects, which is restricted to maintainers.
+* **`dev` feeds the test site, test.wordplay.dev.** Every pull request is merged into `dev`, and every merge updates the test site a few minutes later. So the test site always shows what the *next* release will look like.
+* **`main` feeds wordplay.dev.** It changes only when a maintainer makes a release (see [maintain](maintain#releasing)). A GitHub Action named "Verify and deploy to Firebase" then publishes it.
+
+This means **a merged pull request is not live yet.** It is on the test site, and it reaches wordplay.dev in the next release. If you want to watch either deploy happen, open the repository on GitHub and choose the **Actions** tab; each run shows its steps as they finish.
 
 # Using the test site
 
@@ -56,13 +59,13 @@ Most questions are best answered by the emulator on your own computer. A few can
 
 Those are what the test site is for.
 
-## Deploying to it
+## Deploying a branch to it
 
-If you are a maintainer, the friendliest way is through GitHub in your browser:
+The test site already follows `dev`, so most of the time there is nothing to do. When you want to try a branch that hasn't been merged yet, and you are a maintainer, the friendliest way is through GitHub in your browser:
 
 - [ ] Open the repository on GitHub and choose the **Actions** tab.
 - [ ] In the list on the left, choose **Deploy to Firebase dev**.
-- [ ] Press **Run workflow**. You can pick any branch here, not only `main`, which is what makes it useful for trying a change before it is merged.
+- [ ] Press **Run workflow**. You can pick any branch here, which is what makes it useful for trying a change before it is merged.
 - [ ] Choose what to deploy, then press the green **Run workflow** button. It takes about five minutes.
 
 The "what to deploy" choice is there to save time. **everything** is the right answer unless you know otherwise; **hosting** publishes only the website itself, which is quicker when your change is only to what people see.
@@ -75,9 +78,9 @@ gh workflow run deploy-dev.yml --ref your-branch-name
 
 Two things to know before you use it:
 
-* **The test site is shared.** Deploying replaces what is there for everyone, so say so in #contributors if somebody else might be relying on it.
+* **The test site is shared.** Deploying replaces what is there for everyone, so say so in #contributors if somebody else might be relying on it. Your branch also only stays there until the next merge into `dev`, which puts `dev` back.
 * **Some scheduled jobs deliberately do nothing there.** Jobs that reach outside the project — commenting on GitHub issues, sending digest email — are written to run only in production, so that having a second copy of Wordplay cannot double up on what production already does. You can still trigger those by hand on the test site when you want to watch them work.
 
 ## Deploying from your own computer
 
-There are also `npm run stage` and `npm run release` scripts, which deploy from your computer to the test site and to production. Prefer the GitHub Action for the test site. A deploy from your own computer runs with your own permissions, which are broader than the ones the automated deploy uses, so it can quietly succeed at something the real deploy would fail at — which is exactly how the test site drifted out of step with production before.
+There are also `npm run stage` and `npm run deploy:prod-local` scripts, which deploy from your computer to the test site and to production. They are for emergencies only: a release should always go through a release pull request, so that a person reviews it and the tests run on it. (`npm run release` is something else: it starts a release, as [maintain](maintain#releasing) describes.) A deploy from your own computer runs with your own permissions, which are broader than the ones the automated deploy uses, so it can quietly succeed at something the real deploy would fail at — which is exactly how the test site drifted out of step with production before.

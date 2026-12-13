@@ -1,8 +1,8 @@
 As described in the [contributor](contribute) guide, Wordplay uses a "fork and pull" workflow. That means for every issue you start working on, you should do the following:
 
-- [ ] Please make sure you've forked the repository and that it's in [sync with `main`](setup#stay-in-sync). You may need to resolve conflicts if someone else edited the same things you did; talk to them to figure out which changes to keep.
-- [ ] Create a branch in your fork from `main` to represent the work on your issue. Format the branch name as `[issue #]-[descriptive name]` so we know the branch's concerns. For example, if you were working on hypothetical issue number 27 concerning fancy colors, you might call your branch `27-fancy-colors`.
-- [ ] Create a draft pull request (PR) for your branch, filling out the details in the template on GitHub to capture your ongoing work on the issue. Associating the issue number with the PR will help others track your progress and optionally collaborate with you.
+- [ ] Please make sure you've forked the repository and that it's in [sync with `dev`](setup#stay-in-sync). `dev` is the branch everyone's work is merged into; `main` is only what is live on wordplay.dev, and changes only in a release. You may need to resolve conflicts if someone else edited the same things you did; talk to them to figure out which changes to keep.
+- [ ] Create a branch in your fork from `dev` to represent the work on your issue. Format the branch name as `[issue #]-[descriptive name]` so we know the branch's concerns. For example, if you were working on hypothetical issue number 27 concerning fancy colors, you might call your branch `27-fancy-colors`.
+- [ ] Create a draft pull request (PR) for your branch into `dev` (GitHub chooses `dev` for you), filling out the details in the template on GitHub to capture your ongoing work on the issue. Associating the issue number with the PR will help others track your progress and optionally collaborate with you.
 ## If we update your branch for you
 
 Once in a while we change how files are organized across the whole project — splitting a very large file into smaller ones, for example. When that happens, a branch written against the old arrangement can't be merged any more: git sees the old file as gone, and reports a conflict on every single line you changed, even the ones nobody else touched.

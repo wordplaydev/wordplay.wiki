@@ -22,7 +22,7 @@ There are many things you need to know before you can contribute to the platform
 
 You'll also need to learn how Wordplay is architected. To do that, read [ARCHITECTURE.md](https://github.com/wordplaydev/wordplay/blob/main/ARCHITECTURE.md), which overviews all the significant components in the Wordplay implementation—and critical dependencies. If you're working on a specific part of Wordplay's implementation, just reading the relevant subsections is okay. 
 
-Finally, you'll want to learn the [GitHub Flow](https://docs.github.com/en/get-started/quickstart/github-flow) branching strategy since that is how we organize our work. The gist is that we organize our work around issues. We create a branch for the issue we're working on, and when the branch is ready for production, you'll submit a pull request to merge the branch into our `main` branch for release. (We'll cover this in more detail below.)
+Finally, you'll want to learn the [GitHub Flow](https://docs.github.com/en/get-started/quickstart/github-flow) branching strategy since that is how we organize our work. The gist is that we organize our work around issues. We create a branch for the issue we're working on, and when the branch is ready, you'll submit a pull request to merge it into our `dev` branch. A maintainer then releases everything on `dev` to wordplay.dev together. (We'll cover this in more detail below.)
 
 Learning all of the above takes time, and that's okay! You've got a whole community of contributors who are here to help. Consider everyone a resource, and use Discord to ask questions to accelerate your learning.
 
@@ -80,21 +80,21 @@ If there is no automated test that verifies the defect is repaired, or you're ad
 
 Fix the defect or build the feature. Talk to everyone who might have a stake in the decision, including maintainers and other contributors, and make sure the design and implementation decisions you're making align with the project's existing patterns. If there is a designer who has worked on it and is still in the community, find them and collaborate with them to ensure your implementation meets their specifications.
 
-If you feel you've made progress as you work, make a commitment that describes your progress. It's okay to have multiple commits as long as the last one explicitly references the issue you worked on so that GitHub automatically closes the issue when your fix is merged. The `main` branch is likely to change as you work.
+If you feel you've made progress as you work, make a commitment that describes your progress. It's okay to have multiple commits as long as the last one explicitly references the issue you worked on so that GitHub automatically closes the issue when your fix is merged. The `dev` branch is likely to change as you work.
 
 Ensure you regularly pull updates into your fork, following the [synchronization guidelines](https://github.com/wordplaydev/wordplay/wiki/setup#stay-in-sync).
 
-Some issues involve adding or modifying localization strings. If that applies to your issue, [localize](localize) guide so that you properly mark strings in other locales as outdated or unwritten.
+Some issues involve adding or modifying localization strings. If that applies to your issue, follow the [localize](localize) guide so that you properly mark strings in other locales as outdated or unwritten. You only need to do the free part: `npm run l10n -- fix` gives every language a placeholder for your new text, which keeps those languages from crashing. You don't need to translate anything or pay for a machine translation; that happens when a maintainer makes a release.
 
-If your change is something a creator would notice — a new feature, a changed interface, a fixed bug they'd have run into — add a line describing it to [CHANGELOG.md](https://github.com/wordplaydev/wordplay/blob/main/CHANGELOG.md), written plainly enough that a middle schooler would understand it. Follow the style of the entries already there. Changes nobody would notice, like refactoring or new tests, don't need one.
+If your change is something a creator would notice — a new feature, a changed interface, a fixed bug they'd have run into — add a line describing it to [CHANGELOG.md](https://github.com/wordplaydev/wordplay/blob/dev/CHANGELOG.md), under the `## Unreleased` heading at the top, written plainly enough that a middle schooler would understand it. Follow the style of the entries already there. Don't change the version number or add a new version heading; the release does that. Changes nobody would notice, like refactoring or new tests, don't need one.
 
-Ensure your final commit has `Fixed #[issue number]`, so GitHub will automatically close the issue when it is merged into `main`.
+Ensure your final commit has `Fixed #[issue number]`, so GitHub will automatically close the issue when it is merged into `dev`.
 
 # Submit a pull request (PR)
 
-When you believe your work is done, submit your pull request, requesting your fork's branch be merged into the Wordplay `main` branch. Write a detailed explanation of the issue, the work you did, and any issues or decisions you had to make that the reviewer might need to consider. The reviewer may return feedback for you to address before your work is merged to `main.` This includes automated feedback, such as tests that have failed. You should expect to iterate several times before it's approved.
+When you believe your work is done, submit your pull request, requesting your fork's branch be merged into the Wordplay `dev` branch. Write a detailed explanation of the issue, the work you did, and any issues or decisions you had to make that the reviewer might need to consider. The reviewer may return feedback for you to address before your work is merged to `dev`. This includes automated feedback, such as tests that have failed. You should expect to iterate several times before it's approved.
 
-Once your work is done, we'll schedule it for the next weekly release to production.
+Once it's merged, your work appears on the test site, test.wordplay.dev, within a few minutes. It reaches wordplay.dev in the next release, when a maintainer translates everything waiting on `dev` and publishes it together. Releases happen regularly; if yours seems to be waiting a long time, ask in [Discord](discord).
 
 # Next steps
 

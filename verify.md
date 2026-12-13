@@ -46,7 +46,7 @@ It's essential to think of test design as a different activity than test impleme
 
 # Implement tests
 
-Create a branch of `main` representing the tests you want to write. Ensure you're running the `npm run test` in a terminal to monitor test passes and failures. Running end-to-end tests is a bit slower, so you'll want to manually run those with `npm run end2end`.
+Create a branch of `dev` representing the tests you want to write. Ensure you're running the `npm run test` in a terminal to monitor test passes and failures. Running end-to-end tests is a bit slower, so you'll want to manually run those with `npm run end2end`.
 
 ## Unit tests
 
@@ -68,7 +68,8 @@ All end-to-end tests live in the `tests/end2end` folder and must end with the ex
 
 Playwright can drive several different browser engines. We currently run them in two:
 
-* **Chromium** (the engine behind Chrome and Edge) runs on every pull request. This is the one your work has to pass.
+* **Chromium** (the engine behind Chrome and Edge) runs on every pull request. This is the one your work has to pass. A pull request that changes only prose documents, like `ARCHITECTURE.md`, skips it, since there's nothing for a browser to check. The unit tests still run.
+* The same suite runs once more on each release pull request into `main`, with one difference: there, every language must be fully translated. On a pull request into `dev`, an untranslated string is only a warning, because the release translates it. A missing string is an error everywhere, since it crashes the page in that language.
 * **WebKit** (the engine behind Safari) runs overnight rather than on pull requests, because it's slow and flaky enough that it would block everyone's work. Safari-specific bugs therefore turn up the next morning rather than in your PR.
 
 There's no Firefox run today. If you find a Firefox-specific bug, report it as an issue.

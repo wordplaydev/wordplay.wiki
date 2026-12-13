@@ -56,7 +56,7 @@ That should start a local Vite web server and give you a URL like `http://localh
 
 # Stay in Sync
 
-Wordplay's code and dependencies are constantly changing, so it's important to run these two commands every once in a while to make sure you're in sync with the `main` branch:
+Wordplay's code and dependencies are constantly changing, so it's important to run these two commands every once in a while to make sure you're in sync with the `dev` branch, which is where everyone's work is merged:
 
 ```
 git fetch upstream
@@ -65,15 +65,15 @@ npm ci
 
 The first command pulls new Wordplay code from GitHub and ensures your fork has its updates. (Think of this like a software update). The second command installs any new library updates that Wordplay depends on locally on your machine. Do this regularly (e.g., every time you do some work), so you don't fall so far behind that you have many conflicts between your code and the main repository.
 
-If you made a local branch in your fork for the issue you're working on, then you'll also want to bring `main`'s changes into it:
+If you made a local branch in your fork for the issue you're working on, then you'll also want to bring `dev`'s changes into it:
 
 ```
-git merge main
+git merge upstream/dev
 ```
 
-This integrates all of the new commits in `main` into your branch. If you changed something that someone else also changed, you might have conflicts. Talk to the person you had a conflict with to figure out how to resolve it. (Don't just revert all their changes; you might break something).
+This integrates all of the new commits in `dev` into your branch. If you changed something that someone else also changed, you might have conflicts. Talk to the person you had a conflict with to figure out how to resolve it. (Don't just revert all their changes; you might break something).
 
-You may see `git rebase main` recommended elsewhere. It replays your commits on top of `main` and keeps history tidy, but only use it on a branch you have **not** published — rebasing rewrites commits, so it breaks anyone who has already pulled your branch. Two more reasons to prefer merging: rebase stops once per conflicting commit rather than once in total, and it swaps the sides, so VS Code labels the project's content "Current" and your own commit "Incoming" — the reverse of what you'd expect. If you're working on locale files, see [localize](localize#stay-in-sync); merging is clearly the better choice there.
+You may see `git rebase` recommended elsewhere. It replays your commits on top of `dev` and keeps history tidy, but only use it on a branch you have **not** published — rebasing rewrites commits, so it breaks anyone who has already pulled your branch. Two more reasons to prefer merging: rebase stops once per conflicting commit rather than once in total, and it swaps the sides, so VS Code labels the project's content "Current" and your own commit "Incoming" — the reverse of what you'd expect. If you're working on locale files, see [localize](localize#stay-in-sync); merging is clearly the better choice there.
 
 Finally, don't do a `npm update`: that will change the versions of installed dependencies, and we want to do that intentionally. `npm ci` is the only way to preserve dependencies.
 

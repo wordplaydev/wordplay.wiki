@@ -12,7 +12,7 @@ To make one:
 - [ ] Create a file in `static/locales/en-US/how` (or any other locale if you want to create a locale-specific example). You'll need to choose a unique identifier for it.
 - [ ] Add that identifier to `HowTo.ts`, which has an object that should contain the ID. Specify a valid category for the design pattern.
 - [ ] Write the how to document in your text file. The first line should be a title, the last line one more or related how to IDs (at least one is required), and everything else in between should be Wordplay markdown syntax. Follow the other examples for the tone and content.
-- [ ] When you want feedback, submit a draft pull request and we can iterate on it until the content is ready.
+- [ ] When you want feedback, submit a draft pull request and we can iterate on it until the content is ready. You don't need to translate it into other languages: until the next release translates it, readers of other languages see your English version.
 
 # Create examples
 
@@ -33,7 +33,7 @@ Creating performances entails:
 After you're done sharing your project, your last step is to archive it in the GitHub repository. We do this primarily to gather test cases: we analyze all example projects as part of our verification step, and so if someone introduces a defect that breaks your project, this is how we'll know. To archive it:
 
 - [ ] **Set up your computer.** Complete the [setup](setup) steps, which install everything you need and give you your own copy of the repository to work in.
-- [ ] **Make a branch.** Following the [pull request](pull-requests) instructions, create a branch off `main` to hold your example. Name it with the issue number and a short description, like `234-playful-example`.
+- [ ] **Make a branch.** Following the [pull request](pull-requests) instructions, create a branch off `dev` to hold your example. Name it with the issue number and a short description, like `234-playful-example`.
 - [ ] **Look at an existing example first.** Open the folder `static/examples` in VS Code and open any file in it, such as `AnimatedName.wp`. Reading one before you write one is the fastest way to see the format. A `.wp` example file has three parts, in this order:
     - An optional first line holding a **single character** (an emoji or letter) used as the project's preview image in galleries. If you skip it, Wordplay generates a preview by running your project instead.
     - The **project name**, which can be written in several languages.
@@ -42,7 +42,7 @@ After you're done sharing your project, your last step is to archive it in the G
 - [ ] **Copy your project out of the browser.** On [wordplay.dev](https://wordplay.dev), open your project and copy the code out of each source file. Create a new file in `static/examples` named after your project with no spaces, ending in `.wp` (for example, `PlayfulExample.wp`), and paste your project into it, following the structure you saw above.
 - [ ] **Register your example.** A file in `static/examples` does nothing until it's listed. Open `src/examples/examples.ts` and find the `createGallery(...)` calls. Each one is a gallery (`Games`, `Visualizations`, `Motion`, `Music`, `AV`, `Stories`, `Tools`) followed by a list of example names. Add your file's name **without the `.wp`** to whichever list fits your project best. If you skip this step, your example won't appear anywhere and won't be tested.
 - [ ] **Check that it works.** Run `npm run dev` in a terminal, open the URL it prints, and visit the gallery you added your example to. You should see it there, and it should run.
-- [ ] **Submit it.** Commit your example to your branch and submit a pull request, proposing to merge it into `main`. We'll review it and give feedback, and we'll go back and forth until it's ready to merge. The [pull request](pull-requests) page walks through how to do this.
+- [ ] **Submit it.** Commit your example to your branch and submit a pull request, proposing to merge it into `dev`. We'll review it and give feedback, and we'll go back and forth until it's ready to merge. The [pull request](pull-requests) page walks through how to do this.
 
 # Moderate content
 

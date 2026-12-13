@@ -113,11 +113,11 @@ Appears only when your bundle contains at least one edit for the active locale. 
 What the function does:
 
 1. Validates your bundle.
-2. Fetches the section files your edits touch — for example `sections/ui.json` — and (if applicable) `[locale]-tutorial.json`, from `main`.
+2. Fetches the section files your edits touch — for example `sections/ui.json` — and (if applicable) `[locale]-tutorial.json`, from `dev`, the branch everyone's work is merged into.
 3. Applies your edits in place.
 4. Re-serializes the result with Prettier (matching the repo's `.prettierrc.json`), so the PR diff only shows your text changes — not whitespace churn from the JSON round trip.
 5. Backtranslates each edited string from your target locale into English using Google Translate, so a maintainer who doesn't speak the language can sanity-check the meaning.
-6. Opens a branch and a PR on `wordplaydev/wordplay`. The PR title includes your locale and the edit count; the body includes your displayed name, your rationale, and a table of `Key | Original English | Edited | Backtranslation`.
+6. Opens a branch and a PR into `dev` on `wordplaydev/wordplay`. The PR title includes your locale and the edit count; the body includes your displayed name, your rationale, and a table of `Key | Original English | Edited | Backtranslation`.
 7. Returns the PR URL.
 
 The success notice on the page links to your new PR — open it to follow review, respond to feedback, or add detail.
@@ -243,6 +243,8 @@ npm run locales-translate pa-IN
 
 This translates every unwritten string (the ones marked `$?`) from English into the language you named. If you have a lot of strings to get through, `npm run locales-translate-parallel pa-IN` does the same work several strings at a time and finishes much faster.
 
+**You don't need to do this for a pull request.** When a maintainer makes a release, the release machine translates everything still waiting in every language, so a new English string only needs a placeholder (`npm run l10n -- fix`) until then. This section is for starting a new language, or for when a maintainer wants a translation sooner.
+
 For this to work, the machine translator needs an account of its own to talk to. We use Claude, which needs an API key set in an environment variable called `ANTHROPIC_API_KEY`. **You probably shouldn't set this up yourself** — the key costs money to use, and a maintainer likely already has one. Ask in Discord and someone will either run the translation for you or help you get set up.
 
 At the end of a translation run, the command prints how much work it did and roughly what it cost in dollars, so whoever ran it can see the bill before it arrives. Most of the translating is done by a less expensive model; a stronger, pricier one is reserved for the strings the first model got wrong and for names, where a mistake matters more.
@@ -271,11 +273,11 @@ Add `--details` and it shows you each one: what the English used to say, what it
 
 A maintainer then runs `npm run locales-drift -- --mark`, which puts a `$!` in front of each stale translation. `$!` is the mark that means "the English behind this changed; translate it again," so the ordinary translation pass picks them up. Nothing new to learn — it's the same `$?`/`$!`/`$~` system described above.
 
-## This one can fail the build
+## Who takes care of it
 
-This check runs on every pull request, and again before anything is deployed. If your change rewrites an English string and leaves the translations behind, the build goes red and tells you so. That's deliberate: out-of-date text in thirty languages is exactly the kind of thing that never gets noticed unless something insists.
+Not you, in a pull request. Pull requests go into `dev`, and the checks there don't fail on out-of-date translations, because the release takes care of them: it marks every translation whose English changed since the last release, and machine translates them again, all in one pass. The release pull request into `main` is where this check fails the build, so nothing out of date can reach wordplay.dev without someone noticing.
 
-To make it pass, run `npm run locales-drift -- --mark` and commit the result. That doesn't translate anything — it just marks the affected strings so the next translation pass knows to redo them. You are not expected to translate thirty languages yourself.
+You can still run `npm run locales-drift -- --mark` and commit the result if you'd like your pull request to say which translations it left behind. That doesn't translate anything — it just marks the affected strings. You are not expected to translate thirty languages yourself.
 
 ## Two things it deliberately won't do
 
@@ -290,23 +292,23 @@ You'll also see this in your terminal when you commit a change to the English fi
 ! l10n: 3 en-US string(s) changed meaning in this commit, so their translations now describe the old English:
 ```
 
-That's a warning, not an error. Your commit still goes through. It's telling you that thirty translations just fell out of date, so you'll want to run `npm run l10n -- fix` (which marks them) before you open your pull request. `npm run l10n -- status` shows the same thing at any time, in the **drift** column.
+That's a warning, not an error. Your commit still goes through. It's telling you that thirty translations just fell out of date. Running `npm run l10n -- fix` marks them, which is welcome but not required; the release marks anything left. `npm run l10n -- status` shows the same thing at any time, in the **drift** column.
 
 # Stay in sync
 
-_(This section applies to the file-based workflow only — in-app submissions automate this for you by always operating on the latest `main`.)_
+_(This section applies to the file-based workflow only — in-app submissions automate this for you by always operating on the latest `dev`.)_
 
-As you write, there may be changes to the `main` branch, and others may contribute commits to your locale's branch.
+As you write, there may be changes to the `dev` branch, and others may contribute commits to your locale's branch.
 
 * Regularly run `git pull` in your branch, to pull in changes from your collaborators.
-* Regularly run `git merge main` while in your branch, so you have the latest code. This is key, as new features often generate new keys that need translation.
+* Regularly run `git fetch upstream` and then `git merge upstream/dev` while in your branch, so you have the latest code. This is key, as new features often generate new keys that need translation.
 * Run `npm run locales` in a terminal in VS Code and for yellow squiggles in VS code, to ensure you aren't violating any of the localization rules. Don't submit a locale for merging that has errors.
 * Commit and push frequently to your branch, so others can pull in your changes.
 * Coordinate with your collaborators on which sections each person is working on; use the keys in the JSON file (e.g. "I'm working on `ui > page > login`")
 
-**Merge rather than rebase**, and sync often. Locale files change constantly on `main`, and unlike ordinary code they get re-translated in bulk, so a branch that sits for a couple of months will conflict on most of the strings it touches. Merging stops once, no matter how many commits you've made; rebasing stops once per commit and replays the same conflict each time. Merging also keeps the sides the right way round: in a merge, `HEAD` is *your* work, whereas during a rebase VS Code labels the project's content "Current" and your own commit "Incoming", which reads backwards from what you'd expect.
+**Merge rather than rebase**, and sync often. Locale files change constantly on `dev`, and unlike ordinary code they get re-translated in bulk, so a branch that sits for a couple of months will conflict on most of the strings it touches. Merging stops once, no matter how many commits you've made; rebasing stops once per commit and replays the same conflict each time. Merging also keeps the sides the right way round: in a merge, `HEAD` is *your* work, whereas during a rebase VS Code labels the project's content "Current" and your own commit "Incoming", which reads backwards from what you'd expect.
 
-When you do hit a conflict, you'll see three sections rather than two, because `npm install` configures `merge.conflictstyle=zdiff3` for this repository. The middle section is the common ancestor — the string as it was before either side touched it. Compare your version against it: if your line matches the ancestor exactly, you didn't write it, and you can safely take `main`'s version. If both differ, you and a re-translation genuinely changed the same string, and you'll need to decide which reads better.
+When you do hit a conflict, you'll see three sections rather than two, because `npm install` configures `merge.conflictstyle=zdiff3` for this repository. The middle section is the common ancestor — the string as it was before either side touched it. Compare your version against it: if your line matches the ancestor exactly, you didn't write it, and you can safely take `dev`'s version. If both differ, you and a re-translation genuinely changed the same string, and you'll need to decide which reads better.
 
 # Verifying
 

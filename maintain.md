@@ -58,6 +58,6 @@ You are the last person to see this before creators do, so take it seriously:
 - [ ] Fix anything that needs it by pushing commits to the `release` branch. The tests run again on every push.
 - [ ] When the checks pass, merge it with **Create a merge commit**. Don't choose "Squash and merge": `dev` and `main` have to keep sharing history, or the next release will conflict everywhere.
 
-Merging publishes wordplay.dev. Afterwards, an automated job merges `main` back into `dev`, so the next release starts from what just shipped. If that merge has a conflict it can't resolve on its own, it opens a pull request from `main` into `dev` for you to resolve instead.
+Merging publishes wordplay.dev. Afterwards, an automated job merges `main` back into `dev`, so the next release starts from what just shipped. If that merge has a conflict it can't resolve on its own, it opens a pull request from `main` into `dev` for you to resolve instead. Another job publishes the release on the repository's [Releases](https://github.com/wordplaydev/wordplay/releases) page, with its changelog notes, so you don't need to make one by hand.
 
 **Urgent fixes go the same way.** Merge the fix into `dev`, then make a release with the **translate** box unchecked, so the run skips buying translations. Anything new then shows in English until the next release translates it. There is only one path to production to keep working.

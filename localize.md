@@ -42,6 +42,8 @@ With localization mode on, translator-facing text on every page becomes editable
 - **Mode rows** (the segmented buttons in Settings, the editor toolbar, etc.) — each option has its own label and tooltip you can edit independently.
 - **Tutorial text** on `/learn` — act and scene titles, scene subtitles, and dialog bubbles. Dialog uses a rich-text editor because the body can contain markup (links, concept references, code samples); the editor warns you if any `@Concept` links don't resolve in the current locale.
 
+**When a translation is already good.** Text with a 🤖 was translated by a machine, and nobody has checked it yet. Open it to read it. If you would not change anything, press **Looks good**. This tells us that a person has read it, so the 🤖 can be removed and the text is treated as if a person wrote it. Saving without changing anything does not do this, so please use the button. You won't see it on text that hasn't been translated yet, because that still needs to be written.
+
 **Where your edits go.** When you press **✓**, your edit is saved in this browser, on this device, and a note saying *Saved on this device* appears beside the text. Nobody else sees it yet. When you are ready, open the workspace (the 🔗 in the localization header) and send your edits from its **Submit** tab. The *saved* button at the bottom right of the page is about projects. It does not save or send localization edits.
 
 ## Guidance for your language
@@ -80,6 +82,8 @@ Below the filters: prev/next arrows to step through the filtered list, a grouped
 
 The original English text appears below the editor as a reference. As you type, a one-second delayed check flags words in your draft that occur only once across the entire locale — a hint that you may have introduced a typo or a unique-to-this-string usage.
 
+If a machine translation is already good, press **Looks good** below the editor. The workspace marks it and moves you to the next string, so you can read through a long list quickly. When a string has several parts, like a document with many paragraphs, the button covers **all** of them, so step through every part before you press it.
+
 For tuple-typed fields (Mode `labels` and `tips`, for example), an additional row of prev/next arrows lets you step through the tuple's elements without leaving the editor.
 
 ### Glossary
@@ -102,27 +106,28 @@ Each term's whole list counts as a single edit in your bundle, so removing a for
 
 ### Submit
 
-Appears only when your bundle contains at least one edit for the active locale. It has:
+Lists what you have waiting for the active locale: edits, and translations you marked as good. That includes work you did on `/learn` (the tutorial) and `/updates` (the changelog). It has:
 
 - A note reminding you that **each submission targets one locale at a time**, naming the locale this bundle will be submitted under. If you have queued edits under a different locale, switch to that locale and submit them separately.
 - A free-text **description** field — the rationale that will appear in your PR body. Required.
 - A **"not spam"** checkbox confirming the edits are good-faith. Required.
-- A **bundle viewer** showing one edit at a time, with prev/next arrows. The path is shown as a `code` block, and the source text appears alongside your override (strikethrough → arrow → new value). Clicking the edit jumps back to the editor with that string selected.
+- A **bundle viewer** showing one edit at a time, with prev/next arrows. The path is shown as a `code` block, and the source text appears alongside your override (strikethrough → arrow → new value). Clicking the edit jumps back to the editor with that string selected, or to the page where you can edit it if it's from the tutorial or the changelog.
+- A list of the **translations you marked as good**, each with a **↺** to change your mind.
 - A **Submit** confirm-button. Once both required fields are filled and you double-confirm, the backend runs.
 
 What the function does:
 
 1. Validates your bundle.
-2. Fetches the section files your edits touch — for example `sections/ui.json` — and (if applicable) `[locale]-tutorial.json`, from `dev`, the branch everyone's work is merged into.
-3. Applies your edits in place.
+2. Fetches the section files your edits touch — for example `sections/ui.json` — and (if applicable) `[locale]-tutorial.json`, `[locale]-tutorial-quick.json`, and `[locale]-updates.json`, from `dev`, the branch everyone's work is merged into.
+3. Removes the `$~` mark from each translation you marked as good, and applies your edits in place. If the official text changed after you saw it, that one is left out, so your work never lands on the wrong text. Edits that are left out stay on your device, and the page tells you.
 4. Re-serializes the result with Prettier (matching the repo's `.prettierrc.json`), so the PR diff only shows your text changes — not whitespace churn from the JSON round trip.
 5. Backtranslates each edited string from your target locale into English using Google Translate, so a maintainer who doesn't speak the language can sanity-check the meaning.
-6. Opens a branch and a PR into `dev` on `wordplaydev/wordplay`. The PR title includes your locale and the edit count; the body includes your displayed name, your rationale, and a table of `Key | Original English | Edited | Backtranslation`.
+6. Opens a branch and a PR into `dev` on `wordplaydev/wordplay`. The PR title includes your locale and the edit count; the body includes your displayed name, your rationale, a table of `Key | Original English | Edited | Backtranslation`, and a list of the translations you marked as good.
 7. Returns the PR URL.
 
 The success notice on the page links to your new PR — open it to follow review, respond to feedback, or add detail.
 
-If anything fails (auth, GitHub API, invalid path), the notice shows an error message and your edits remain on your device so you can retry. Bundles are capped at 1,000 edits each; very large efforts should use the file-based workflow below.
+If anything fails (auth, GitHub API, invalid path), the notice shows an error message and your edits remain on your device so you can retry. Bundles are capped at 1,000 edits and 5,000 translations marked as good; very large efforts should use the file-based workflow below.
 
 ## When to use file-based localization instead
 

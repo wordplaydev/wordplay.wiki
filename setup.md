@@ -19,7 +19,7 @@ Wordplay stores accounts and projects in a Google service called Firebase. To tr
 Two more installs make that possible:
 
 - [ ] **Install the Firebase command line tools**. These start and stop the emulator. Follow [Firebase's install instructions](https://firebase.google.com/docs/cli). To check whether you already have them, type `firebase --version` in a terminal; if it prints a version number, you're set.
-- [ ] **Install Java**. The emulator is written in Java, so it won't start without it, and the error message it gives you when Java is missing is not obvious. To check, type `java -version` in a terminal. If it says the command isn't found, install a [Java Development Kit](https://adoptium.net/) (any recent version is fine) and then check again.
+- [ ] **Install Java**. The emulator is written in Java, so it won't start without it, and the error message it gives you when Java is missing is not obvious. To check, type `java -version` in a terminal. The first line shows your version, such as `openjdk version "25.0.5"`. You need version 25 or newer. If the first number is lower than 25, or it says the command isn't found, install a [Java Development Kit](https://adoptium.net/), version 25 or newer. Then open a new terminal and check again.
 
 Once both are installed, see the [Firebase](Firebase) page for how to start the emulator and what behaves differently when you're using it.
 

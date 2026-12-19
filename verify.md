@@ -95,6 +95,8 @@ Accessibility isn't only a priority here, it's a gate: a pull request that intro
 
 What automation *can't* check is whether the result actually makes sense to a person using a screen reader. That still requires someone turning on VoiceOver or NVDA and trying it, which is some of the most valuable verification work in this project.
 
+[ACCESSIBILITY.md](https://github.com/wordplaydev/wordplay/blob/main/ACCESSIBILITY.md) is the page we give the public: what we test, where to find the barriers we know about, and how to report one. If you find a new barrier, file it with the [accessibility barrier form](https://github.com/wordplaydev/wordplay/issues/new?template=accessibility.yml).
+
 As with unit testing, our goal is coverage of all possible inputs. But rather than think about inputs to low-level functions, for end-to-end tests, coverage is about UX coverage: we want tests that cover everything a creator can do on the platform.
 
 Writing end-to-end tests has its challenges, often stemming from re-creating an environment that mimics someone using a browser. The playwright has a lot of features to make this possible. Don't try to get creative; lean hard on its API, as they've probably thought of your use case before. Many people on the web have used it to verify web apps.
